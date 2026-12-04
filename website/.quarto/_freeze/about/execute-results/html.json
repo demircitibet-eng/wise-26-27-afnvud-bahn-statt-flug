@@ -1,0 +1,12 @@
+{
+  "hash": "4edd4ead36512a78e8d578fa48c99de8",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"About\"\n---\n\nThis website was created as part of the course **Aktuelle Forschungsthemen Nachhaltige\nVerkehrssysteme und Datenwissenschaften** (winter semester 2026/27).\n\n## Team\n\n- Name – role / focus\n- Name – role / focus\n\n## Source code\n\nThe code and data are available in the project's GitHub repository.\n\n",
+    "supporting": [
+      "about_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

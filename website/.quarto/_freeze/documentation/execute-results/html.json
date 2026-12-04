@@ -1,0 +1,12 @@
+{
+  "hash": "a0906f5ee2b16d7fdca5b4a184d24bda",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Documentation\"\nsubtitle: \"Data, methods and workflow behind the main figure\"\n---\n\n## Data\n\nWhere does the data come from, what time span and area does it cover, and what does one\nrow represent?\n\n::: {#documentation-02 .cell execution_count=1}\n``` {.python .cell-code}\n# Example: load and inspect the data (code is shown on this page)\n# import pandas as pd\n# df = pd.read_csv(\"data/data.csv\")\n# df.head()\n```\n:::\n\n\n## Methods\n\nWhich cleaning, aggregation and analysis steps were applied, and why?\n\n## Workflow\n\nThe step-by-step log of the project is kept in `documentation/history.md`.\n\n## Limitations\n\nWhat can the analysis *not* tell us?\n\n",
+    "supporting": [
+      "documentation_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
