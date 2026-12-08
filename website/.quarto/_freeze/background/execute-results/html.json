@@ -1,0 +1,12 @@
+{
+  "hash": "4a57c5d3635ad6f73a56d3b1e95f267a",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Background\"\nsubtitle: \"Context and related research\"\n---\n\n## Context\n\nWhy is the topic relevant for sustainable transport systems?\n\n## State of research\n\nWhat do existing studies say, and which gap does this project address?\n\n## References\n\n- Author, A. (Year). *Title*. Journal. https://doi.org/…\n\n",
+    "supporting": [
+      "background_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
