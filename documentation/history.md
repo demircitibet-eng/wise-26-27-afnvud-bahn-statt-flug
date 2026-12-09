@@ -14,6 +14,13 @@
 - **What (6.6):** Flüge (CAF_PAS) und Sitzplätze (ST_PAS) mit derselben Bereinigung als Funktion `bereinige()`; eigene Datei `data/strecken_angebot_2019_2024.csv` (+ Excel, Info). Begleitspalten heißen jetzt einheitlich `quelle_pax_…`, `quelle_fluege_…`, `quelle_sitze_…`.
 - **Result (6.6):** Alle Kontrollen bestanden. `bereinige()` liefert für Passagiere exakt die Tabelle aus 6.3 (15 Spalten). Flüge und Sitzplätze haben dieselben 48 Strecken und dieselben Lücken wie die Passagiere. Auslastung 31–81 %, Sitzplätze pro Flug 29–179 (alle Jahre).
 
+## 09./10.12.2026 (Nacht) – Vorlage Bahnfahrzeiten (Abschnitt 7)
+
+- **What:** `current.ipynb` Abschnitt 7: Bahnhof je Flughafen (DB-Schreibweise), 65 Messungen (Nr. 1–39 Stadt Hbf → Hbf, Nr. 40–65 Flughafen = Hbf der anderen Stadt → Bahnhof am Drehkreuz-Flughafen), Vergleichswert Berlin–Hannover aus dem Fahrplan 2019 (`fredlockheed/db-fv-gtfs`, CC BY 4.0, Dateien in `data/gtfs_db_fv_2019/`), Messvorschrift und Datei `data/bahnfahrzeiten_erhebung.csv` zum Ausfüllen in Excel (+ Info-Datei).
+- **Why:** Die Bahnfahrzeit (Stand 2024) gibt es nicht als fertige Tabelle; ein frei herunterladbarer GTFS-Stand 2024 wurde nicht gefunden (geprüft 10.12.2026). Deshalb Handerhebung im Fahrplan 2027 mit Rückrechnung auf 2024.
+- **Decisions:** Reisetag Di 26.01.2027 (Köln Hbf 08.–19.01.2027 gesperrt); Zugnummern je Messung; Direktverbindung nur bis 3 h erfasst; Rückrechnung ohne Vorzeichen (heute schneller / langsamer) mit Beleg, Verschlechterungen gezielt suchen; Stichprobe ≥ 5 gegen unabhängige Quelle; Frankfurt–München: Mittelwert der zwei Flughafen-Messungen, Robustheitsprüfung 2 zusätzlich getrennt nach Drehkreuz; Berlin–Lehrte-Umleitung über Vergleichswert 98 min abziehen, ±10 min als Sensitivität.
+- **Result:** Testlauf auf einer Kopie mit denselben Daten: alle Kontrollen bestanden, Vergleichswert 98 Minuten (Januar bis Juli 2019 wegen Bauarbeiten 115 Minuten). Lauf auf dem eigenen Rechner am 10.12.2026: alle 38 Code-Zellen ohne Fehler, dieselben Werte; Erhebungsdatei mit 65 leeren Messungen angelegt.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
