@@ -1,0 +1,40 @@
+nr,strecke,von,nach,direkt_2019_min
+1,Berlin–Frankfurt,Berlin Hbf,Frankfurt(Main)Hbf,232
+2,Berlin–München,Berlin Hbf,München Hbf,236
+3,Hamburg–München,Hamburg Hbf,München Hbf,337
+4,Düsseldorf–München,Düsseldorf Hbf,München Hbf,283
+5,Berlin–Köln,Berlin Hbf,Köln Hbf,258
+6,Frankfurt–Hamburg,Frankfurt(Main)Hbf,Hamburg Hbf,206
+7,Berlin–Stuttgart,Berlin Hbf,Stuttgart Hbf,339
+8,Berlin–Düsseldorf,Berlin Hbf,Düsseldorf Hbf,256
+9,Frankfurt–München,Frankfurt(Main)Hbf,München Hbf,190
+10,Köln–München,Köln Hbf,München Hbf,271
+11,Hamburg–Stuttgart,Hamburg Hbf,Stuttgart Hbf,311
+12,Hannover–München,Hannover Hbf,München Hbf,245
+13,Düsseldorf–Hamburg,Düsseldorf Hbf,Hamburg Hbf,189
+14,Hamburg–Köln,Hamburg Hbf,Köln Hbf,213
+15,Bremen–München,Bremen Hbf,München Hbf,323
+16,Düsseldorf–Frankfurt,Düsseldorf Hbf,Frankfurt(Main)Hbf,86
+17,Frankfurt–Hannover,Frankfurt(Main)Hbf,Hannover Hbf,128
+18,Dresden–Frankfurt,Dresden Hbf,Frankfurt(Main)Hbf,256
+19,Frankfurt–Stuttgart,Frankfurt(Main)Hbf,Stuttgart Hbf,77
+20,Bremen–Frankfurt,Bremen Hbf,Frankfurt(Main)Hbf,328
+21,Frankfurt–Leipzig,Frankfurt(Main)Hbf,Leipzig Hbf,176
+22,Frankfurt–Nürnberg,Frankfurt(Main)Hbf,Nürnberg Hbf,123
+23,München–Münster,München Hbf,Münster(Westf)Hbf,386
+24,Dresden–München,Dresden Hbf,München Hbf,
+25,München–Stuttgart,München Hbf,Stuttgart Hbf,131
+26,Dortmund–München,Dortmund Hbf,München Hbf,327
+27,Leipzig–München,Leipzig Hbf,München Hbf,189
+28,Bremen–Stuttgart,Bremen Hbf,Stuttgart Hbf,323
+29,Dresden–Düsseldorf,Dresden Hbf,Düsseldorf Hbf,418
+30,Hamburg–Nürnberg,Hamburg Hbf,Nürnberg Hbf,263
+31,Hannover–Stuttgart,Hannover Hbf,Stuttgart Hbf,234
+32,Frankfurt–Friedrichshafen,Frankfurt(Main)Hbf,Friedrichshafen Stadt,
+33,Düsseldorf–Nürnberg,Düsseldorf Hbf,Nürnberg Hbf,217
+34,Frankfurt–Münster,Frankfurt(Main)Hbf,Münster(Westf)Hbf,253
+35,Dresden–Köln,Dresden Hbf,Köln Hbf,446
+36,München–Nürnberg,München Hbf,Nürnberg Hbf,61
+37,München–Paderborn,München Hbf,Paderborn Hbf,253
+38,Düsseldorf–Stuttgart,Düsseldorf Hbf,Stuttgart Hbf,146
+39,Düsseldorf–Leipzig,Düsseldorf Hbf,Leipzig Hbf,342

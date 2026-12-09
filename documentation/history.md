@@ -21,6 +21,12 @@
 - **Decisions:** Reisetag Di 26.01.2027 (Köln Hbf 08.–19.01.2027 gesperrt); Zugnummern je Messung; Direktverbindung nur bis 3 h erfasst; Rückrechnung ohne Vorzeichen (heute schneller / langsamer) mit Beleg, Verschlechterungen gezielt suchen; Stichprobe ≥ 5 gegen unabhängige Quelle; Frankfurt–München: Mittelwert der zwei Flughafen-Messungen, Robustheitsprüfung 2 zusätzlich getrennt nach Drehkreuz; Berlin–Lehrte-Umleitung über Vergleichswert 98 min abziehen, ±10 min als Sensitivität.
 - **Result:** Testlauf auf einer Kopie mit denselben Daten: alle Kontrollen bestanden, Vergleichswert 98 Minuten (Januar bis Juli 2019 wegen Bauarbeiten 115 Minuten). Lauf auf dem eigenen Rechner am 10.12.2026: alle 38 Code-Zellen ohne Fehler, dieselben Werte; Erhebungsdatei mit 65 leeren Messungen angelegt.
 
+## 10.12.2026 (Nacht) – Entfernungen (Abschnitt 8)
+
+- **What:** `current.ipynb` Abschnitt 8: Koordinaten der 18 Flughäfen (OurAirports, Public Domain) und 18 Bahnhöfe (Fahrplan 2019, db-fv-gtfs), Luftlinie Flughafen–Flughafen (alle 48 Strecken) und Bahnhof–Bahnhof (39), schnellste Direktfahrt 2019 je Stadt-Messung, Reisegeschwindigkeits-Prüfung der Erhebung; Dateien `entfernungen.csv`, `flughaefen_koordinaten.csv`, `bahnhoefe_koordinaten.csv`, `bahn_direkt_2019.csv` + Info.
+- **Why:** Störgröße Entfernung, Robustheitsprüfung 3 (Reisegeschwindigkeit), automatische Gegenprobe für die Handerhebung (Baustellen, Tippfehler).
+- **Result:** Testlauf auf Kopie: alle Kontrollen bestanden (zweite Formel, Hbf ≤ 35 km vom eigenen Flughafen: 3–29 km, Dreiecksungleichung, Rücklesen). Flughafen-Entfernungen 137–600 km; Direktfahrten 2019 bei 37 von 39 Strecken, 52–147 km/h (Median 103). Lauf auf dem eigenen Rechner am 10.12.2026: alle 44 Code-Zellen ohne Fehler, dieselben Werte.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

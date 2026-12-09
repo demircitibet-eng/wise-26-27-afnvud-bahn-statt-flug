@@ -1,0 +1,49 @@
+strecke,flughafen_a,flughafen_b,in_auswahl,bahnhof_a,bahnhof_b,entfernung_flughafen_km,entfernung_bahnhof_km
+Berlin–Frankfurt,EDDB,EDDF,true,Berlin Hbf,Frankfurt(Main)Hbf,431.2420375909017,423.26086223541125
+Berlin–München,EDDB,EDDM,true,Berlin Hbf,München Hbf,461.95877492714993,504.24829633596846
+Hamburg–München,EDDH,EDDM,true,Hamburg Hbf,München Hbf,600.0206621055634,611.5808623836535
+Düsseldorf–München,EDDL,EDDM,true,Düsseldorf Hbf,München Hbf,485.82345364362175,484.3315949226315
+Berlin–Köln,EDDB,EDDK,true,Berlin Hbf,Köln Hbf,469.36409367794533,475.0467962485254
+Frankfurt–Hamburg,EDDF,EDDH,true,Frankfurt(Main)Hbf,Hamburg Hbf,412.56221528562014,394.07311130356163
+Berlin–Stuttgart,EDDB,EDDS,true,Berlin Hbf,Stuttgart Hbf,507.9967901444911,509.9583781763777
+Berlin–Düsseldorf,EDDB,EDDL,true,Berlin Hbf,Düsseldorf Hbf,477.81074603660943,473.97989002387334
+Frankfurt–München,EDDF,EDDM,true,Frankfurt(Main)Hbf,München Hbf,299.3257157538999,303.6025429545801
+Köln–München,EDDK,EDDM,true,Köln Hbf,München Hbf,435.7009325648321,455.1131794963609
+Hamburg–Stuttgart,EDDH,EDDS,true,Hamburg Hbf,Stuttgart Hbf,551.9433338718735,533.3534060905886
+Hannover–München,EDDM,EDDV,true,München Hbf,Hannover Hbf,480.31459119010026,488.43372437942674
+Düsseldorf–Hamburg,EDDH,EDDL,true,Hamburg Hbf,Düsseldorf Hbf,339.62443406111004,338.78093290931844
+Hamburg–Köln,EDDH,EDDK,true,Hamburg Hbf,Köln Hbf,363.2792263690407,356.6792036347139
+Bremen–München,EDDM,EDDW,true,München Hbf,Bremen Hbf,562.7758489465338,582.6687608779315
+Düsseldorf–Frankfurt,EDDF,EDDL,true,Frankfurt(Main)Hbf,Düsseldorf Hbf,188.8435887072957,180.74827622436194
+Frankfurt–Hannover,EDDF,EDDV,true,Frankfurt(Main)Hbf,Hannover Hbf,281.81659145435344,263.26711789213584
+Dresden–Frankfurt,EDDC,EDDF,true,Dresden Hbf,Frankfurt(Main)Hbf,387.79566901245,372.5684475911977
+Frankfurt–Stuttgart,EDDF,EDDS,true,Frankfurt(Main)Hbf,Stuttgart Hbf,156.22132449996124,151.80647857145138
+Bremen–Frankfurt,EDDF,EDDW,true,Frankfurt(Main)Hbf,Bremen Hbf,336.19728480574605,331.11518998103617
+Frankfurt–Leipzig,EDDF,EDDP,true,Frankfurt(Main)Hbf,Leipzig Hbf,301.48475231373175,295.68903287395995
+Frankfurt–Nürnberg,EDDF,EDDN,true,Frankfurt(Main)Hbf,Nürnberg Hbf,190.2566786061318,188.6360495853438
+München–Münster,EDDG,EDDM,true,Münster(Westf)Hbf,München Hbf,511.26277332474496,508.28801769657036
+Dresden–München,EDDC,EDDM,true,Dresden Hbf,München Hbf,340.34352642426967,358.50999188561224
+München–Stuttgart,EDDM,EDDS,true,München Hbf,Stuttgart Hbf,192.4971258652065,189.29567823811084
+Dortmund–München,EDDM,EDLW,true,München Hbf,Dortmund Hbf,461.4219182690596,476.81828430263056
+Leipzig–München,EDDM,EDDP,true,München Hbf,Leipzig Hbf,342.5150191902619,361.28164039851873
+Bremen–Stuttgart,EDDS,EDDW,true,Stuttgart Hbf,Bremen Hbf,485.4122711829623,478.76428109854686
+Dresden–Düsseldorf,EDDC,EDDL,true,Dresden Hbf,Düsseldorf Hbf,487.79577716611357,484.34950309741606
+Hamburg–Nürnberg,EDDH,EDDN,true,Hamburg Hbf,Nürnberg Hbf,465.5447577250725,462.7112564673911
+Hannover–Stuttgart,EDDS,EDDV,true,Stuttgart Hbf,Hannover Hbf,420.6100302555216,401.43295710547034
+Frankfurt–Friedrichshafen,EDDF,EDNY,true,Frankfurt(Main)Hbf,Friedrichshafen Stadt,271.03001744690107,279.2167126871105
+Düsseldorf–Nürnberg,EDDL,EDDN,true,Düsseldorf Hbf,Nürnberg Hbf,364.67137046060185,362.6620752296692
+Frankfurt–Münster,EDDF,EDDG,true,Frankfurt(Main)Hbf,Münster(Westf)Hbf,242.04691375364123,217.84410946811852
+Dresden–Köln,EDDC,EDDK,true,Dresden Hbf,Köln Hbf,464.406387771042,474.0189048277747
+München–Nürnberg,EDDM,EDDN,true,München Hbf,Nürnberg Hbf,137.41339576016432,149.2698495918871
+München–Paderborn,EDDM,EDLP,true,München Hbf,Paderborn Hbf,427.25680816875183,445.46496303534315
+Düsseldorf–Stuttgart,EDDL,EDDS,true,Düsseldorf Hbf,Stuttgart Hbf,338.1338579898958,320.0806475489775
+Düsseldorf–Leipzig,EDDL,EDDP,true,Düsseldorf Hbf,Leipzig Hbf,379.7481564180017,388.7847557095166
+Dresden–Stuttgart,EDDC,EDDS,false,,,423.9189738370233,
+Berlin–Saarbrücken,EDDB,EDDR,false,,,569.2109160168849,
+Berlin–Karlsruhe,EDDB,EDSB,false,,,552.2373850617706,
+Köln–Leipzig,EDDK,EDDP,false,,,360.3220937662151,
+Leipzig–Stuttgart,EDDP,EDDS,false,,,371.95473680646046,
+Frankfurt–Paderborn,EDDF,EDLP,false,,,176.38435914536757,
+Hamburg–Saarbrücken,EDDH,EDDR,false,,,529.9249172171392,
+Friedrichshafen–Hamburg,EDDH,EDNY,false,,,663.470656613758,
+Düsseldorf–Friedrichshafen,EDDL,EDNY,false,,,448.4575430192639,
