@@ -1,0 +1,49 @@
+﻿strecke;flughafen_a;flughafen_b;pax_2019;pax_2020;pax_2021;pax_2022;pax_2023;pax_2024;veraenderung_a_pct;quelle_pax_2019;quelle_pax_2024;anzahl_seiten_pax_2019;anzahl_seiten_pax_2024;berlin_quellen_pax_2019;berlin_quellen_pax_2024;hinweise_pax;status_2024;typ;veraenderung_b_pct;veraenderung_b90_pct;quelle_gemischt;in_auswahl
+Berlin–Frankfurt;EDDB;EDDF;2246827;609411;569266;1014485;1180261;1166945;-48,06253440963635;a;a;2;2;EDDT;EDDB;2020: b;vollständig;mit Drehkreuz;-48,06253440963635;-48,06253440963635;false;true
+Berlin–München;EDDB;EDDM;1933817;464608;364043;751937;900468;918533;-52,50155521437654;a;a;2;2;EDDT;EDDB;2020: b;vollständig;mit Drehkreuz;-52,50155521437654;-52,50155521437654;false;true
+Hamburg–München;EDDH;EDDM;1740017;536687;519568;1039644;1179533;1281162;-26,37071936653492;a;a;2;2;;;;vollständig;mit Drehkreuz;-26,37071936653492;-26,37071936653492;false;true
+Düsseldorf–München;EDDL;EDDM;1488067;425125;360259;725343;854872;912267;-38,6944942667232;a;a;2;2;;;;vollständig;mit Drehkreuz;-38,6944942667232;-38,6944942667232;false;true
+Berlin–Köln;EDDB;EDDK;1434543;306517;139570;252032;252813;251698;-82,45448201970942;a;a;2;2;EDDB+EDDT;EDDB;;vollständig;ohne Drehkreuz;-82,45448201970942;-82,45448201970942;false;true
+Frankfurt–Hamburg;EDDF;EDDH;1426073;403913;491475;872075;1065776;1083599;-24,01518014856182;a;a;2;2;;;;vollständig;mit Drehkreuz;-24,01518014856182;-24,01518014856182;false;true
+Berlin–Stuttgart;EDDB;EDDS;1234499;303494;169943;271102;349595;337771;-72,6390219838169;a;a;2;2;EDDT;EDDB;;vollständig;ohne Drehkreuz;-72,6390219838169;-72,6390219838169;false;true
+Berlin–Düsseldorf;EDDB;EDDL;1233000;283871;125943;217808;264393;233699;-81,0463098134631;a;a;2;2;EDDT;EDDB;;vollständig;ohne Drehkreuz;-81,0463098134631;-81,0463098134631;false;true
+Frankfurt–München;EDDF;EDDM;1136769;339899;432820;794112;960205;1012334;-10,94637520903543;a;a;2;2;;;;vollständig;mit Drehkreuz;-10,94637520903543;-10,94637520903543;false;true
+Köln–München;EDDK;EDDM;1017141;239121;150919;321187;424737;495205;-51,31402627560977;a;a;2;2;;;;vollständig;mit Drehkreuz;-51,31402627560977;-51,31402627560977;false;true
+Hamburg–Stuttgart;EDDH;EDDS;736463;230708;158837;264599;323630;331421;-54,99828233054478;a;a;2;2;;;;vollständig;ohne Drehkreuz;-54,99828233054478;-54,99828233054478;false;true
+Hannover–München;EDDM;EDDV;541004;121812;108736;298871;351594;372376;-31,169455309018048;a;a;2;2;;;;vollständig;mit Drehkreuz;-31,169455309018048;-31,169455309018048;false;true
+Düsseldorf–Hamburg;EDDH;EDDL;521730;133394;64574;107064;124436;123894;-76,25323443160255;a;a;2;2;;;;vollständig;ohne Drehkreuz;-76,25323443160255;-76,25323443160255;false;true
+Hamburg–Köln;EDDH;EDDK;463284;106316;38622;66700;90027;60191;-87,00775334352147;a;gegen;2;1;;;;vollständig;ohne Drehkreuz;-87,00775334352147;-87,00775334352147;true;true
+Bremen–München;EDDM;EDDW;413075;118515;131321;291967;334876;359537;-12,960842462022637;a;a;2;2;;;;vollständig;mit Drehkreuz;-12,960842462022637;-12,960842462022637;false;true
+Düsseldorf–Frankfurt;EDDF;EDDL;379383;58082;93153;176462;262131;286127;-24,58096435528213;a;a;2;2;;;;vollständig;mit Drehkreuz;-24,58096435528213;-24,58096435528213;false;true
+Frankfurt–Hannover;EDDF;EDDV;353782;86308;90700;208454;288841;297263;-15,975657325697746;a;a;2;2;;;;vollständig;mit Drehkreuz;-15,975657325697746;-15,975657325697746;false;true
+Dresden–Frankfurt;EDDC;EDDF;331928;82219;75698;171244;251764;243231;-26,721758935672803;a;a;2;2;;;;vollständig;mit Drehkreuz;-26,721758935672803;-26,721758935672803;false;true
+Frankfurt–Stuttgart;EDDF;EDDS;321345;75586;95820;188595;247543;275244;-14,346263361807399;a;a;2;2;;;;vollständig;mit Drehkreuz;-14,346263361807399;-14,346263361807399;false;true
+Bremen–Frankfurt;EDDF;EDDW;303122;84268;92852;189560;270573;283477;-6,480888883023994;a;a;2;2;;;;vollständig;mit Drehkreuz;-6,480888883023994;-6,480888883023994;false;true
+Frankfurt–Leipzig;EDDF;EDDP;264452;41773;34277;136850;203455;253416;-4,173158077836437;a;a;2;2;;;;vollständig;mit Drehkreuz;-4,173158077836437;-4,173158077836437;false;true
+Frankfurt–Nürnberg;EDDF;EDDN;249465;48109;38567;143297;207407;240600;-3,5536047140881433;a;a;2;2;;;;vollständig;mit Drehkreuz;-3,5536047140881433;-3,5536047140881433;false;true
+München–Münster;EDDG;EDDM;233719;67518;59082;113905;148361;205486;-12,079890809048477;a;a;2;2;;;;vollständig;mit Drehkreuz;-12,079890809048477;-12,079890809048477;false;true
+Dresden–München;EDDC;EDDM;209838;47163;32567;110516;120478;151480;-27,810977992546626;a;a;2;2;;;;vollständig;mit Drehkreuz;-27,810977992546626;-27,810977992546626;false;true
+München–Stuttgart;EDDM;EDDS;193517;33764;26526;151487;175429;211648;9,369202705705447;a;a;2;2;;;;vollständig;mit Drehkreuz;9,369202705705447;9,369202705705447;false;true
+Dortmund–München;EDDM;EDLW;187993;53817;30464;46310;64753;48915;-73,98041416435719;a;gegen;2;1;;;;vollständig;mit Drehkreuz;-73,98041416435719;-73,98041416435719;true;true
+Leipzig–München;EDDM;EDDP;169903;24444;19241;66042;81026;34511;-79,68782187483447;a;gegen;2;1;;;;vollständig;mit Drehkreuz;-79,68782187483447;-79,68782187483447;true;true
+Bremen–Stuttgart;EDDS;EDDW;169798;45621;19842;23639;41164;28958;-82,94561773401335;a;gegen;2;1;;;;vollständig;ohne Drehkreuz;-82,94561773401335;-82,94561773401335;true;true
+Dresden–Düsseldorf;EDDC;EDDL;169791;49374;22729;47730;49559;42045;-75,23720338533845;a;a;2;1;;;;vollständig;ohne Drehkreuz;-75,23720338533845;-75,23720338533845;false;true
+Hamburg–Nürnberg;EDDH;EDDN;160161;37418;;;;;;a;;2;;;;;unklar;ohne Drehkreuz;-100,0;-90,0;false;true
+Hannover–Stuttgart;EDDS;EDDV;157114;31373;;;;;;a;;2;;;;;unklar;ohne Drehkreuz;-100,0;-90,0;false;true
+Frankfurt–Friedrichshafen;EDDF;EDNY;145720;;;60301;97329;21037;-85,56340927806752;a;gegen;2;1;;;;vollständig;mit Drehkreuz;-85,56340927806752;-85,56340927806752;true;true
+Düsseldorf–Nürnberg;EDDL;EDDN;145214;22317;;;;;;a;;2;;;;;unklar;ohne Drehkreuz;-100,0;-90,0;false;true
+Frankfurt–Münster;EDDF;EDDG;132578;19892;;46458;98139;90847;-31,476564739247838;a;a;2;2;;;;vollständig;mit Drehkreuz;-31,476564739247838;-31,476564739247838;false;true
+Dresden–Köln;EDDC;EDDK;131007;20444;;;;;;a;;2;;;;;unklar;ohne Drehkreuz;-100,0;-90,0;false;true
+München–Nürnberg;EDDM;EDDN;128044;19198;;;;;;a;;2;;;;;unklar;mit Drehkreuz;-100,0;-90,0;false;true
+München–Paderborn;EDDM;EDLP;127119;;;36653;77599;104646;-17,678710499610606;a;a;2;2;;;;vollständig;mit Drehkreuz;-17,678710499610606;-17,678710499610606;false;true
+Düsseldorf–Stuttgart;EDDL;EDDS;127021;;;;;;;a;;2;;;;;unklar;ohne Drehkreuz;-100,0;-90,0;false;true
+Düsseldorf–Leipzig;EDDL;EDDP;104760;23258;;;;;;a;;2;;;;;unklar;ohne Drehkreuz;-100,0;-90,0;false;true
+Dresden–Stuttgart;EDDC;EDDS;89542;17716;;;;;;a;;2;;;;;;;;;;false
+Berlin–Saarbrücken;EDDB;EDDR;71077;;;20682;23970;22613;-68,18520759176667;gegen;gegen;1;1;EDDT;EDDB;;;;;;;false
+Berlin–Karlsruhe;EDDB;EDSB;67520;;;;;;;gegen;;1;;EDDT;;;;;;;;false
+Köln–Leipzig;EDDK;EDDP;64006;;;;;;;gegen;;1;;;;;;;;;;false
+Leipzig–Stuttgart;EDDP;EDDS;59117;;;;;;;a;;1;;;;;;;;;;false
+Frankfurt–Paderborn;EDDF;EDLP;36596;;;;;;;gegen;;1;;;;;;;;;;false
+Hamburg–Saarbrücken;EDDH;EDDR;32509;;;;;;;gegen;;1;;;;;;;;;;false
+Friedrichshafen–Hamburg;EDDH;EDNY;15827;;;;;;;gegen;;1;;;;;;;;;;false
+Düsseldorf–Friedrichshafen;EDDL;EDNY;15529;;;;;;;gegen;;1;;;;;;;;;;false
