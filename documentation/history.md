@@ -33,6 +33,12 @@
 - **Why:** Die Auswertung braucht eine Zeile je Strecke mit dem Stand 2024 und einen klaren Stand, wann die Daten vollständig sind.
 - **Result:** Testlauf auf Kopie: Kontrollen an drei ausgedachten Beispielen bestanden (u. a. Berlin–Köln 350 − 80 = 270; Frankfurt–München Flughafen 205/235 → 220, mit nur einer Messung leer; Tippfehler „3,5“ bricht ab). Mit der echten, noch leeren Erhebung: 0 von 39 vollständig, Stichprobe „unvollständig“. Lauf auf dem eigenen Rechner am 10.12.2026: alle 48 Code-Zellen ohne Fehler, dieselben Werte.
 
+## 10.12.2026 (Nacht) – Auswertung vorbereitet (Abschnitt 10)
+
+- **What:** `current.ipynb` Abschnitt 10: 10.0 Befunde der Flugseite (echte Daten, ohne Bahn); Funktionen für Spearman-ρ (ein- und zweiseitig), partielle Rangkorrelation, Bootstrap-Konfidenzintervall, Stärke nach Cohen; Entscheidungsregel mit fünf Robustheitsprüfungen (Kriterium: Richtung und mindestens halb so groß wie ρ(a)) und Ausgang „gegenläufig“; Zusatzrechnungen mit Hinweis „empfindlich gegenüber …“ (Berlin–Lehrte ±10, ohne „keine bekannt“, ohne je einen Flughafen); 10.3 mit Voraussetzungen wie in 9; Ergebnisdateien + Info mit Paketversionen. Paketzelle installiert nur Fehlendes und schreibt `requirements.txt`. Nach „+“ (16 Punkte) überarbeitet.
+- **Why:** Regeln vor der Erhebung der Bahnfahrzeiten festlegen; die Flugseite war bekannt (Drehkreuz-Effekt) und ist offen dokumentiert.
+- **Result:** Testlauf auf Kopie: alle Kontrollen bestanden, u. a. Handrechnung ρ = 0,8, partielle Rangkorrelation über zwei Rechenwege, Verdrahtung über drei Testfälle (gestützt und robust / gestützt, nicht robust wegen Prüfung 2 / nicht gestützt, gegenläufig); 10.3 mit ausgedachten vollständigen Daten durchgespielt. 10.0 (echt): mit Drehkreuz −25,5 % (24), ohne −78,6 % (8); ρ(Entfernung, Veränderung) (a) −0,33 (p = 0,064), (b) −0,17 (p = 0,287). Lauf auf dem eigenen Rechner am 10.12.2026: alle 52 Code-Zellen ohne Fehler, dieselben Werte (Python 3.14.6, polars 2.2.0, scipy 1.18.1).
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
