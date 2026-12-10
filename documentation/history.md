@@ -27,6 +27,12 @@
 - **Why:** Störgröße Entfernung, Robustheitsprüfung 3 (Reisegeschwindigkeit), automatische Gegenprobe für die Handerhebung (Baustellen, Tippfehler).
 - **Result:** Testlauf auf Kopie: alle Kontrollen bestanden (zweite Formel, Hbf ≤ 35 km vom eigenen Flughafen: 3–29 km, Dreiecksungleichung, Rücklesen). Flughafen-Entfernungen 137–600 km; Direktfahrten 2019 bei 37 von 39 Strecken, 52–147 km/h (Median 103). Lauf auf dem eigenen Rechner am 10.12.2026: alle 44 Code-Zellen ohne Fehler, dieselben Werte.
 
+## 10.12.2026 (Nacht) – Fahrzeit Stand 2024 je Strecke (Abschnitt 9)
+
+- **What:** `current.ipynb` Abschnitt 9: Funktionen `je_messung` und `je_strecke` (Fahrzeit 2024 = heute + schneller − langsamer; Flughafen getrennt nach Drehkreuz und gemeinsam; Direktverbindung mit Markierung `direkt_annahme`; `direkt_bis_3h` ja/nein/leer; Annahme-Spalten; Lehrte-Markierung; Status Stadt/Flughafen und `vollstaendig`), Dateien `data/bahnfahrzeiten_2024.csv` (+ Excel, Info mit Annahmen), Stichprobe mit vorab festgelegter Regel (9.3). Nach „+“ (16 Punkte) überarbeitet; in 7.4 zusätzlich geprüft: Direktdauer = Dauer bei 0 Umstiegen, „keine bekannt“ unabhängig von Schreibweise.
+- **Why:** Die Auswertung braucht eine Zeile je Strecke mit dem Stand 2024 und einen klaren Stand, wann die Daten vollständig sind.
+- **Result:** Testlauf auf Kopie: Kontrollen an drei ausgedachten Beispielen bestanden (u. a. Berlin–Köln 350 − 80 = 270; Frankfurt–München Flughafen 205/235 → 220, mit nur einer Messung leer; Tippfehler „3,5“ bricht ab). Mit der echten, noch leeren Erhebung: 0 von 39 vollständig, Stichprobe „unvollständig“. Lauf auf dem eigenen Rechner am 10.12.2026: alle 48 Code-Zellen ohne Fehler, dieselben Werte.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
