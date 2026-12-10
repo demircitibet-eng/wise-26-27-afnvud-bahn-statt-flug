@@ -17,4 +17,5 @@ Erstellt am 10.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 10.3. Reg
 - polars 2.2.0
 - truststore 0.10.5
 - scipy 1.18.1
+- altair 6.3.0
 - numpy 2.5.2

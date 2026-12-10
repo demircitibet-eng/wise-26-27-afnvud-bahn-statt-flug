@@ -1,0 +1,40 @@
+strecke,flughafen_a,flughafen_b,typ,pax_2019,pax_2024,fluege_2024,sitze_2024,pkm_2024,bahn_2024_min,bahn_2024_umstieg5_min,bahn_2024_umstieg10_min,bahn_2027_min,regel_bahnhof_a,regel_bahnhof_b,regel_ab_min,regel_hbf_ab_min,regel_ohne_aufenthalt_ab_min,regel_grund_150
+München–Nürnberg,EDDM,EDDN,mit Drehkreuz,128044,0,0,0,0.0,60,60,60,64,München Hbf,Nürnberg Hbf,65,65,65,erfasst
+Frankfurt–Stuttgart,EDDF,EDDS,mit Drehkreuz,321345,275244,3132,386606,42998982.24066733,77,77,77,77,Frankfurt(M) Flughafen Fernbf,Stuttgart Hbf,72,78,72,erfasst
+Düsseldorf–Frankfurt,EDDF,EDDL,mit Drehkreuz,379383,286127,3220,417379,54033249.5060524,86,86,86,89,Frankfurt(M) Flughafen Fernbf,D-Flughafen Bf,,89,,"zu wenige Direktfahrten bis 2:30 h: hin 1, zurück 0 (schnellste direkt: hin 1:32, zurück 4:24)"
+München–Stuttgart,EDDM,EDDS,mit Drehkreuz,193517,211648,3014,273604,40741631.695119224,117,117,117,116,München Hbf,Stuttgart Hbf,117,117,117,erfasst
+Frankfurt–Nürnberg,EDDF,EDDN,mit Drehkreuz,249465,240600,2965,333632,45775756.87263531,126,126,126,121,Frankfurt(M) Flughafen Fernbf,Nürnberg Hbf,139,122,137,erfasst
+Frankfurt–Hannover,EDDF,EDDV,mit Drehkreuz,353782,297263,3129,411236,83773645.42549546,130,130,130,135,Frankfurt(M) Flughafen Fernbf,Hannover Hbf,233,142,166,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 2:39, zurück 2:38)"
+Düsseldorf–Stuttgart,EDDL,EDDS,ohne Drehkreuz,127021,0,0,0,0.0,153,153,153,147,D-Flughafen Bf,Stuttgart Hbf,,148,,keine Direktverbindung
+Frankfurt–Leipzig,EDDF,EDDP,mit Drehkreuz,264452,253416,2862,340077,76401059.99233665,177,177,177,174,Frankfurt(M) Flughafen Fernbf,Leipzig/Halle Flughafen,,176,,keine Direktverbindung
+Frankfurt–Münster,EDDF,EDDG,mit Drehkreuz,132578,90847,1696,141350,21989235.973777045,181,179,182,174,Frankfurt(M) Flughafen Fernbf,Münster(Westf)Hbf,166,,166,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 2:43, zurück 2:46)"
+Düsseldorf–Hamburg,EDDH,EDDL,ohne Drehkreuz,521730,123894,1480,228605,42077429.63356717,190,190,190,192,Hamburg Hbf,D-Flughafen Bf,,256,,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 3:34, zurück 3:45)"
+Leipzig–München,EDDM,EDDP,mit Drehkreuz,169903,34511,605,47405,11820535.827275129,193,193,193,186,München Hbf,Leipzig/Halle Flughafen,,199,,keine Direktverbindung
+Frankfurt–München,EDDF,EDDM,mit Drehkreuz,1136769,1012334,8359,1329842,303017599.1320085,195,195,195,189,Frankfurt(M) Flughafen Fernbf,München Hbf,200,191,198,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 3:18, zurück 3:18)"
+Bremen–Frankfurt,EDDF,EDDW,mit Drehkreuz,303122,283477,3084,372973,95304197.70487848,205,203,226,227,Frankfurt(M) Flughafen Fernbf,Bremen Hbf,394,,245,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:03, zurück 4:04)"
+Frankfurt–Hamburg,EDDF,EDDH,mit Drehkreuz,1426073,1083599,8337,1356901,447052003.9212827,207,207,207,214,Frankfurt(M) Flughafen Fernbf,Hamburg Hbf,454,229,247,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 3:57, zurück 3:58)"
+Frankfurt–Friedrichshafen,EDDF,EDNY,mit Drehkreuz,145720,21037,462,37219,5701658.477030458,212,212,212,210,Frankfurt(M) Flughafen Fernbf,Friedrichshafen Stadt,,,,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:18, zurück 4:02)"
+Hamburg–Köln,EDDH,EDDK,ohne Drehkreuz,463284,60191,934,136973,21866139.91437893,216,216,216,216,Hamburg Hbf,Flughafen Köln/Bonn Bf,,,,keine Direktverbindung
+Düsseldorf–Nürnberg,EDDL,EDDN,ohne Drehkreuz,145214,0,0,0,0.0,220,220,220,216,D-Flughafen Bf,Nürnberg Hbf,,216,,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 5:00, zurück 5:02)"
+Berlin–München,EDDB,EDDM,mit Drehkreuz,1933817,918533,7370,1188223,424324379.4101598,228,228,228,234,Flughafen BER,München Hbf,,239,,keine Direktverbindung
+Hannover–Stuttgart,EDDS,EDDV,ohne Drehkreuz,157114,0,0,0,0.0,228,228,228,224,Stuttgart Hbf,Hannover Hbf,247,247,226,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 3:42, zurück 3:46)"
+Berlin–Frankfurt,EDDB,EDDF,mit Drehkreuz,2246827,1166945,9217,1484373,503235739.5565148,234,234,234,225,Flughafen BER,Frankfurt(M) Flughafen Fernbf,,254,,keine Direktverbindung
+Berlin–Köln,EDDB,EDDK,ohne Drehkreuz,1434543,251698,2780,434417,118138003.65055148,238,238,238,256,Flughafen BER,Flughafen Köln/Bonn Bf,,387,,keine Direktverbindung
+Hannover–München,EDDM,EDDV,mit Drehkreuz,541004,372376,3488,508678,178857626.20900476,258,258,258,243,München Hbf,Hannover Hbf,271,271,244,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:01, zurück 4:04)"
+Köln–München,EDDK,EDDM,mit Drehkreuz,1017141,495205,5286,719942,215761280.31076768,258,258,271,255,Flughafen Köln/Bonn Bf,München Hbf,,281,,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:34, zurück 4:34)"
+Berlin–Düsseldorf,EDDB,EDDL,ohne Drehkreuz,1233000,233699,2466,384109,111663893.53800958,261,261,261,252,Flughafen BER,D-Flughafen Bf,,360,,keine Direktverbindung
+Dresden–Frankfurt,EDDC,EDDF,mit Drehkreuz,331928,243231,2546,312775,94323928.36956723,264,264,264,263,Dresden Hbf,Frankfurt(M) Flughafen Fernbf,,,283,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:41, zurück 4:40)"
+Hamburg–Nürnberg,EDDH,EDDN,ohne Drehkreuz,160161,0,0,0,0.0,265,263,265,248,Hamburg Hbf,Nürnberg Hbf,265,265,249,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:07, zurück 4:09)"
+Düsseldorf–München,EDDL,EDDM,mit Drehkreuz,1488067,912267,8690,1251150,443200704.5851059,280,280,280,274,D-Flughafen Bf,München Hbf,,486,,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 6:09, zurück 6:10)"
+Dresden–München,EDDC,EDDM,mit Drehkreuz,209838,151480,2225,199194,51555237.38274837,287,287,287,263,Dresden Hbf,München Hbf,,,,keine Direktverbindung
+Düsseldorf–Leipzig,EDDL,EDDP,ohne Drehkreuz,104760,0,0,0,0.0,287,287,287,282,D-Flughafen Bf,Leipzig/Halle Flughafen,,,,keine Direktverbindung
+München–Paderborn,EDDM,EDLP,mit Drehkreuz,127119,104646,1732,144134,44710715.9476272,295,295,295,253,München Hbf,Paderborn Hbf,,,,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 4:13, zurück 4:13)"
+Hamburg–Stuttgart,EDDH,EDDS,ohne Drehkreuz,736463,331421,3062,471256,182925611.65515018,305,305,305,308,Hamburg Hbf,Stuttgart Hbf,,,310,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 5:09, zurück 5:06)"
+Bremen–Stuttgart,EDDS,EDDW,ohne Drehkreuz,169798,28958,381,53714,14056568.548916223,306,306,322,319,Stuttgart Hbf,Bremen Hbf,,,327,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 5:25, zurück 5:27)"
+Bremen–München,EDDM,EDDW,mit Drehkreuz,413075,359537,3296,468215,202338740.4026899,330,330,330,332,München Hbf,Bremen Hbf,,,466,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 7:41, zurück 7:45)"
+Berlin–Stuttgart,EDDB,EDDS,ohne Drehkreuz,1234499,337771,3230,501049,171586583.8038949,334,332,335,285,Flughafen BER,Stuttgart Hbf,,456,,keine Direktverbindung
+Dortmund–München,EDDM,EDLW,mit Drehkreuz,187993,48915,695,107021,22570453.132131048,335,335,335,320,München Hbf,Dortmund Hbf,,,329,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 5:20, zurück 5:20)"
+Hamburg–München,EDDH,EDDM,mit Drehkreuz,1740017,1281162,9365,1579757,768723671.5044878,343,343,343,322,Hamburg Hbf,München Hbf,494,494,322,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 5:22, zurück 5:22)"
+Dresden–Köln,EDDC,EDDK,ohne Drehkreuz,131007,0,0,0,0.0,368,365,371,350,Dresden Hbf,Flughafen Köln/Bonn Bf,,,,keine Direktverbindung
+München–Münster,EDDG,EDDM,mit Drehkreuz,233719,205486,2463,292385,105057342.23940854,368,367,374,327,Münster(Westf)Hbf,München Hbf,,,386,"zu wenige Direktfahrten bis 2:30 h: hin 0, zurück 0 (schnellste direkt: hin 6:26, zurück 6:21)"
+Dresden–Düsseldorf,EDDC,EDDL,ohne Drehkreuz,169791,42045,505,78802,20509373.450949244,377,377,377,377,Dresden Hbf,D-Flughafen Bf,,,,keine Direktverbindung
