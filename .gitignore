@@ -225,5 +225,5 @@ __marimo__/
 /.quarto/
 **/*.quarto_ipynb
 
-# Aktuelle Fahrplandaten (gtfs.de): zu groß fürs Repo, werden vom Notebook geladen
-data/gtfs_aktuell/
+# DB-Solldaten Juli 2024 (piebro/deutsche-bahn-data): zu groß fürs Repo, werden vom Notebook geladen
+data/db_soll_2024/

@@ -1,40 +1,40 @@
-﻿strecke;flughafen_a;flughafen_b;nr_stadt;bahn_heute_min;heute_schneller_min;heute_langsamer_min;bahn_2024_min;annahme_unveraendert;umstiege_heute;direkt_bis_3h;direkt_2024_min;direkt_annahme;direkt_pro_tag;bahn_2024_flughafen_fra_min;bahn_2024_flughafen_muc_min;bahn_2024_flughafen_min;annahme_unveraendert_flughafen;pruef_2024_min;abweichung_pruef_min;umleitung_lehrte;entfernung_bahnhof_km;reisegeschwindigkeit_2024_kmh;status_stadt;status_flughafen;vollstaendig
-Berlin–Frankfurt;EDDB;EDDF;1;225;;;;;0;false;;;;;;;false;;;false;423,26086223541125;;Rückrechnung fehlt;offen;false
-Berlin–München;EDDB;EDDM;2;234;;;;;0;false;;;;;;;false;;;false;504,24829633596846;;Rückrechnung fehlt;offen;false
-Hamburg–München;EDDH;EDDM;3;322;;;;;0;false;;;;;;;false;;;false;611,5808623836535;;Rückrechnung fehlt;offen;false
-Düsseldorf–München;EDDL;EDDM;4;274;;;;;0;false;;;;;;;false;;;false;484,3315949226315;;Rückrechnung fehlt;offen;false
-Berlin–Köln;EDDB;EDDK;5;286;;;;;0;false;;;;;;;;;;true;475,0467962485254;;Rückrechnung fehlt;entfällt;false
-Frankfurt–Hamburg;EDDF;EDDH;6;212;;;;;0;false;;;;;;;false;;;false;394,07311130356163;;Rückrechnung fehlt;offen;false
-Berlin–Stuttgart;EDDB;EDDS;7;285;;;;;0;false;;;;;;;;;;false;509,9583781763777;;Rückrechnung fehlt;entfällt;false
-Berlin–Düsseldorf;EDDB;EDDL;8;287;;;;;1;false;;;;;;;;;;true;473,97989002387334;;Rückrechnung fehlt;entfällt;false
-Frankfurt–München;EDDF;EDDM;9;189;;;;;0;false;;;;;;;false;;;false;303,6025429545801;;Rückrechnung fehlt;offen;false
-Köln–München;EDDK;EDDM;10;257;;;;;1;false;;;;;;;false;;;false;455,1131794963609;;Rückrechnung fehlt;offen;false
-Hamburg–Stuttgart;EDDH;EDDS;11;309;;;;;0;false;;;;;;;;;;false;533,3534060905886;;Rückrechnung fehlt;entfällt;false
-Hannover–München;EDDM;EDDV;12;244;;;;;0;false;;;;;;;false;;;false;488,43372437942674;;Rückrechnung fehlt;offen;false
-Düsseldorf–Hamburg;EDDH;EDDL;13;191;;;;;0;false;;;;;;;;;;false;338,78093290931844;;Rückrechnung fehlt;entfällt;false
-Hamburg–Köln;EDDH;EDDK;14;216;;;;;0;false;;;;;;;;;;false;356,6792036347139;;Rückrechnung fehlt;entfällt;false
-Bremen–München;EDDM;EDDW;15;332;;;;;1;false;;;;;;;false;;;false;582,6687608779315;;Rückrechnung fehlt;offen;false
-Düsseldorf–Frankfurt;EDDF;EDDL;16;89;;;;;0;true;;false;32;;;;false;;;false;180,74827622436194;;Rückrechnung fehlt;offen;false
-Frankfurt–Hannover;EDDF;EDDV;17;134;;;;;0;true;;false;28;;;;false;;;false;263,26711789213584;;Rückrechnung fehlt;offen;false
-Dresden–Frankfurt;EDDC;EDDF;18;263;;;;;0;false;;;;;;;false;;;false;372,5684475911977;;Rückrechnung fehlt;offen;false
-Frankfurt–Stuttgart;EDDF;EDDS;19;77;;;;;0;true;;false;30;;;;false;;;false;151,80647857145138;;Rückrechnung fehlt;offen;false
-Bremen–Frankfurt;EDDF;EDDW;20;227;;;;;1;false;;;;;;;false;;;false;331,11518998103617;;Rückrechnung fehlt;offen;false
-Frankfurt–Leipzig;EDDF;EDDP;21;174;;;;;0;true;;false;16;;;;false;;;false;295,68903287395995;;Rückrechnung fehlt;offen;false
-Frankfurt–Nürnberg;EDDF;EDDN;22;120;;;;;0;true;;false;25;;;;false;;;false;188,6360495853438;;Rückrechnung fehlt;offen;false
-München–Münster;EDDG;EDDM;23;327;;;;;1;false;;;;;;;false;;;false;508,28801769657036;;Rückrechnung fehlt;offen;false
-Dresden–München;EDDC;EDDM;24;264;;;;;1;false;;;;;;;false;;;false;358,50999188561224;;Rückrechnung fehlt;offen;false
-München–Stuttgart;EDDM;EDDS;25;115;;;;;0;true;;false;45;;;;false;;;false;189,29567823811084;;Rückrechnung fehlt;offen;false
-Dortmund–München;EDDM;EDLW;26;320;;;;;0;false;;;;;;;false;;;false;476,81828430263056;;Rückrechnung fehlt;offen;false
-Leipzig–München;EDDM;EDDP;27;186;;;;;0;false;;;;;;;false;;;false;361,28164039851873;;Rückrechnung fehlt;offen;false
-Bremen–Stuttgart;EDDS;EDDW;28;321;;;;;1;false;;;;;;;;;;false;478,76428109854686;;Rückrechnung fehlt;entfällt;false
-Dresden–Düsseldorf;EDDC;EDDL;29;383;;;;;1;false;;;;;;;;;;false;484,34950309741606;;Rückrechnung fehlt;entfällt;false
-Hamburg–Nürnberg;EDDH;EDDN;30;247;;;;;0;false;;;;;;;;;;false;462,7112564673911;;Rückrechnung fehlt;entfällt;false
-Hannover–Stuttgart;EDDS;EDDV;31;226;;;;;0;false;;;;;;;;;;false;401,43295710547034;;Rückrechnung fehlt;entfällt;false
-Frankfurt–Friedrichshafen;EDDF;EDNY;32;206;;;;;1;false;;;;;;;false;;;false;279,2167126871105;;Rückrechnung fehlt;offen;false
-Düsseldorf–Nürnberg;EDDL;EDDN;33;215;;;;;0;false;;;;;;;;;;false;362,6620752296692;;Rückrechnung fehlt;entfällt;false
-Frankfurt–Münster;EDDF;EDDG;34;171;;;;;1;false;;;;;;;false;;;false;217,84410946811852;;Rückrechnung fehlt;offen;false
-Dresden–Köln;EDDC;EDDK;35;352;;;;;1;false;;;;;;;;;;false;474,0189048277747;;Rückrechnung fehlt;entfällt;false
-München–Nürnberg;EDDM;EDDN;36;63;;;;;0;true;;false;88;;;;false;;;false;149,2698495918871;;Rückrechnung fehlt;offen;false
-München–Paderborn;EDDM;EDLP;37;253;;;;;0;false;;;;;;;false;;;false;445,46496303534315;;Rückrechnung fehlt;offen;false
-Düsseldorf–Stuttgart;EDDL;EDDS;38;147;;;;;0;true;;false;11;;;;;;;false;320,0806475489775;;Rückrechnung fehlt;entfällt;false
-Düsseldorf–Leipzig;EDDL;EDDP;39;282;;;;;2;false;;;;;;;;;;false;388,7847557095166;;Rückrechnung fehlt;entfällt;false
+﻿strecke;flughafen_a;flughafen_b;nr_stadt;bahn_heute_min;bahn_2024_min;quelle_2024;annahme_2024;abweichung_2027_min;bahn_2024_umstieg5_min;bahn_2024_umstieg10_min;direkt_bis_3h;direkt_2024_min;direkt_annahme;direkt_pro_tag;bahn_2024_flughafen_fra_min;bahn_2024_flughafen_muc_min;bahn_2024_flughafen_min;annahme_2024_flughafen;umleitung_lehrte;entfernung_bahnhof_km;reisegeschwindigkeit_2024_kmh;status_stadt;status_flughafen;vollstaendig
+Berlin–Frankfurt;EDDB;EDDF;1;225;234;gemessen;false;9;234;234;false;;;;256;;256,0;true;false;423,26086223541125;108,52842621420801;gemessen;fertig;true
+Berlin–München;EDDB;EDDM;2;234;228;gemessen;false;-6;228;228;false;;;;;286;286,0;true;false;504,24829633596846;132,69692008841275;gemessen;fertig;true
+Hamburg–München;EDDH;EDDM;3;322;343;gemessen;false;21;343;343;false;;;;;394;394,0;true;false;611,5808623836535;106,98207505253414;gemessen;fertig;true
+Düsseldorf–München;EDDL;EDDM;4;274;280;gemessen;false;6;280;280;false;;;;;336;336,0;true;false;484,3315949226315;103,78534176913531;gemessen;fertig;true
+Berlin–Köln;EDDB;EDDK;5;301;238;gemessen;false;-18;238;238;false;;;;;;;;false;475,0467962485254;119,7596965332417;gemessen;entfällt;true
+Frankfurt–Hamburg;EDDF;EDDH;6;214;207;gemessen;false;-7;207;207;false;;;;229;;229,0;true;false;394,07311130356163;114,22409023291642;gemessen;fertig;true
+Berlin–Stuttgart;EDDB;EDDS;7;285;334;gemessen;false;49;332;335;false;;;;;;;;false;509,9583781763777;91,60928949276247;gemessen;entfällt;true
+Berlin–Düsseldorf;EDDB;EDDL;8;303;261;gemessen;false;9;261;261;false;;;;;;;;false;473,97989002387334;108,96089425836169;gemessen;entfällt;true
+Frankfurt–München;EDDF;EDDM;9;189;195;gemessen;false;6;195;195;false;;;;204;245;224,5;true;false;303,6025429545801;93,41616706294772;gemessen;fertig;true
+Köln–München;EDDK;EDDM;10;255;258;gemessen;false;3;258;271;false;;;;;313;313,0;true;false;455,1131794963609;105,84027430147928;gemessen;fertig;true
+Hamburg–Stuttgart;EDDH;EDDS;11;308;305;gemessen;false;-3;305;305;false;;;;;;;;false;533,3534060905886;104,92198152601743;gemessen;entfällt;true
+Hannover–München;EDDM;EDDV;12;243;258;gemessen;false;15;258;258;false;;;;;309;309,0;true;false;488,43372437942674;113,58923822777366;gemessen;fertig;true
+Düsseldorf–Hamburg;EDDH;EDDL;13;192;190;gemessen;false;-2;190;190;false;;;;;;;;false;338,78093290931844;106,98345249767951;gemessen;entfällt;true
+Hamburg–Köln;EDDH;EDDK;14;216;216;gemessen;false;0;216;216;false;;;;;;;;false;356,6792036347139;99,0775565651983;gemessen;entfällt;true
+Bremen–München;EDDM;EDDW;15;332;330;gemessen;false;-2;330;330;false;;;;;384;384,0;true;false;582,6687608779315;105,93977470507845;gemessen;fertig;true
+Düsseldorf–Frankfurt;EDDF;EDDL;16;89;86;gemessen;false;-3;86;86;true;86;false;30;70;;70,0;true;false;180,74827622436194;126,10344852862461;gemessen;fertig;true
+Frankfurt–Hannover;EDDF;EDDV;17;135;130;gemessen;false;-5;130;130;true;130;false;28;152;;152,0;true;false;263,26711789213584;121,50790056560116;gemessen;fertig;true
+Dresden–Frankfurt;EDDC;EDDF;18;263;264;gemessen;false;1;264;264;false;;;;282;;282,0;true;false;372,5684475911977;84,67464717981765;gemessen;fertig;true
+Frankfurt–Stuttgart;EDDF;EDDS;19;77;77;gemessen;false;0;77;77;true;77;false;31;71;;71,0;true;false;151,80647857145138;118,29076252320888;gemessen;fertig;true
+Bremen–Frankfurt;EDDF;EDDW;20;227;205;gemessen;false;-22;203;226;false;;;;222;;222,0;true;false;331,11518998103617;96,91176292127888;gemessen;fertig;true
+Frankfurt–Leipzig;EDDF;EDDP;21;174;177;gemessen;false;3;177;177;true;177;false;21;201;;201,0;true;false;295,68903287395995;100,23357046574912;gemessen;fertig;true
+Frankfurt–Nürnberg;EDDF;EDDN;22;121;126;gemessen;false;5;126;126;true;126;false;21;143;;143,0;true;false;188,6360495853438;89,82669027873514;gemessen;fertig;true
+München–Münster;EDDG;EDDM;23;327;368;gemessen;false;41;367;374;false;;;;;421;421,0;true;false;508,28801769657036;82,87304636357126;gemessen;fertig;true
+Dresden–München;EDDC;EDDM;24;263;287;gemessen;false;24;287;287;false;;;;;344;344,0;true;false;358,50999188561224;74,94982408758445;gemessen;fertig;true
+München–Stuttgart;EDDM;EDDS;25;116;117;gemessen;false;1;117;117;true;117;false;42;;168;168,0;true;false;189,29567823811084;97,07470678877479;gemessen;fertig;true
+Dortmund–München;EDDM;EDLW;26;320;335;gemessen;false;15;335;335;false;;;;;388;388,0;true;false;476,81828430263056;85,40028972584429;gemessen;fertig;true
+Leipzig–München;EDDM;EDDP;27;186;193;gemessen;false;7;193;193;false;;;;;248;248,0;true;false;361,28164039851873;112,31553587518717;gemessen;fertig;true
+Bremen–Stuttgart;EDDS;EDDW;28;319;306;gemessen;false;-13;306;322;false;;;;;;;;false;478,76428109854686;93,8753492350092;gemessen;entfällt;true
+Dresden–Düsseldorf;EDDC;EDDL;29;377;377;gemessen;false;0;377;377;false;;;;;;;;false;484,34950309741606;77,08480155396542;gemessen;entfällt;true
+Hamburg–Nürnberg;EDDH;EDDN;30;248;265;gemessen;false;17;263;265;false;;;;;;;;false;462,7112564673911;104,76481278506967;gemessen;entfällt;true
+Hannover–Stuttgart;EDDS;EDDV;31;224;228;gemessen;false;4;228;228;false;;;;;;;;false;401,43295710547034;105,64025186986062;gemessen;entfällt;true
+Frankfurt–Friedrichshafen;EDDF;EDNY;32;210;212;übertragen;true;;212;212;false;;;;211;;211,0;true;false;279,2167126871105;79,0235979303143;übertragen;fertig;true
+Düsseldorf–Nürnberg;EDDL;EDDN;33;216;220;gemessen;false;4;220;220;false;;;;;;;;false;362,6620752296692;98,90783869900069;gemessen;entfällt;true
+Frankfurt–Münster;EDDF;EDDG;34;174;181;gemessen;false;7;179;182;false;;;;168;;168,0;true;false;217,84410946811852;72,21351695075752;gemessen;fertig;true
+Dresden–Köln;EDDC;EDDK;35;350;368;gemessen;false;18;365;371;false;;;;;;;;false;474,0189048277747;77,28569100452849;gemessen;entfällt;true
+München–Nürnberg;EDDM;EDDN;36;64;60;gemessen;false;-4;60;60;true;60;false;87;;110;110,0;true;false;149,2698495918871;149,2698495918871;gemessen;fertig;true
+München–Paderborn;EDDM;EDLP;37;253;295;gemessen;false;42;295;295;false;;;;;348;348,0;true;false;445,46496303534315;90,60304332922233;gemessen;fertig;true
+Düsseldorf–Stuttgart;EDDL;EDDS;38;147;153;gemessen;false;6;153;153;true;153;false;14;;;;;false;320,0806475489775;125,52182256822647;gemessen;entfällt;true
+Düsseldorf–Leipzig;EDDL;EDDP;39;282;287;gemessen;false;5;287;287;false;;;;;;;;false;388,7847557095166;81,27904300547385;gemessen;entfällt;true
