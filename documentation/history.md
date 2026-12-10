@@ -60,6 +60,18 @@
 - **Why:** Teilfrage 2 beantworten, mit realistischer Lesart der französischen Regel und Klimabezug; Grafik = Kern des MVP.
 - **Result:** Testlauf auf Kopie: alle Kontrollen bestanden. Hauptrechnung: 25 % der Passagiere bei 3:23–3:34 h, 50 % bei 3:54 h; 2,5 h: 11,1 % der Passagiere, 5,4 % der Personenkilometer. Regel nach französischem Muster: 2,5 h nur 6,2 %; ein Viertel erst ab 7:34 h, die Hälfte nie (höchstens 43,7 %), u. a. weil vom BER kein Fernzug direkt nach München, Frankfurt, Köln, Düsseldorf oder Stuttgart fährt (24,7 % der Passagiere).
 
+## 10.12.2026 – Einfaches Modell und Streudiagramm (Abschnitt 12)
+
+- **What:** `current.ipynb` Abschnitt 12: Theil-Sen-Gerade Veränderung 2019 → 2024 gegen Bahnfahrzeit 2024 (Rechnung a, 32 Strecken) mit 95-%-KI; Empfindlichkeit (b) mit −100 % / −90 %, beschreibend getrennt nach Streckentyp; Validierung Leave-one-out gegen den Median ohne Bahnfahrzeit; Was-wäre-wenn (Bahn Y Minuten schneller, nur innerhalb der beobachteten Fahrzeiten); Kontrollen an ausgedachten Beispielen (u. a. Ausreißer); Dateien `modell_theil_sen.csv`, `modell_info.md`; Streudiagramm (altair, `documentation/grafiken/streudiagramm.html`). Grafik 11.5 vorher überarbeitet (Beschriftung der vier Regeln direkt an der Kurve).
+- **Why:** Lernziel Modellierung (MOSES); Kerngrafik 1 für Onepager, Vortrag und Website.
+- **Result:** Testlauf auf Kopie: alle Kontrollen bestanden. Steigung −6,9 Prozentpunkte je Stunde (95-%-KI −16,8 bis +0,9); Leave-one-out: Gerade 25,3, Median 25,9 Prozentpunkte → Bahnfahrzeit sagt praktisch nichts voraus. Was-wäre-wenn (30 min schneller): +3,4 Prozentpunkte – zeigt die Grenze der Übertragungsannahme, keine Wirkung.
+
+## 10.12.2026 – Abschnitt 12 nach Prüfung „+“ überarbeitet
+
+- **What:** Validierung mit vier Modellen (Median, Gerade Bahnfahrzeit, Median je Typ, Gerade je Typ) und Bootstrap-Intervall der Fehlerdifferenz; Was-wäre-wenn mit Regel „keine Fluggastzahl, wenn 0 im KI“; Grenzen mit Zahlen (gewichtete Gerade, Weglassprobe je Flughafen, ρ Bahnfahrzeit–Entfernung); unabhängige Nachrechnung der Steigung statt tautologischer Kontrolle; Test „Scheinsteigung“; „Schätzung“ statt „Kalibrierung“; Streudiagramm mit Geraden je Typ und Größenlegende, neue Datei `modell_validierung.csv`. Danach auf Wunsch entschlackt und in zwei Grafiken geteilt: Streudiagramm nur mit Geraden je Typ, gestrichelter Gesamtgerade, direkt beschrifteten Linien und 8 Streckennamen (ohne Kopftabelle, KI-Fläche und Inlandslinie); neue Balkengrafik der Validierung (12.6, `documentation/grafiken/validierung.html`).
+- **Why:** Prüfung „+“ (13 Punkte): Kernaussage „Streckentyp erklärt es“ war nicht geprüft, Was-wäre-wenn gab eine Scheingenauigkeit, Grafik zeigte eine Scheinsteigung.
+- **Result:** Testlauf auf Kopie: alle Kontrollen bestanden. Leave-one-out (MAE): Median 25,9, Gerade 25,3, Median je Typ 16,6, Gerade je Typ 16,4 Prozentpunkte → Typ klar besser (−9,3; Intervall −15,7 bis −3,6), Bahnfahrzeit zusätzlich zum Typ ohne Gewinn (−0,2). Weglassprobe: Steigung −16,1 (ohne München) bis +4,6 (ohne Frankfurt).
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}, "axis": {"labelColor": "#6b6b6b", "labelFontSize": 11, "titleColor": "#6b6b6b", "titleFontSize": 11, "titleFontWeight": "normal", "titlePadding": 10}, "font": "Helvetica Neue, Helvetica, Arial, sans-serif", "padding": {"left": 16, "right": 16, "top": 16, "bottom": 12}}, "vconcat": [{"layer": [{"mark": {"type": "bar", "cornerRadiusEnd": 4, "height": 24}, "encoding": {"color": {"field": "farbe", "scale": null, "type": "nominal"}, "x": {"axis": {"domain": false, "gridColor": "#efefef", "labelPadding": 6, "ticks": false, "titleAnchor": "start", "values": [0, 10, 20, 30]}, "field": "mae", "scale": {"domain": [0, 50], "nice": false}, "title": "Mittlerer Fehler je Strecke in Prozentpunkten (kleiner ist besser)", "type": "quantitative"}, "y": {"axis": {"domain": false, "labelColor": "#191919", "labelFontSize": 12, "labelLimit": 260, "labelPadding": 12, "ticks": false}, "field": "name", "sort": ["Median aller Strecken", "Gerade nach Bahnfahrzeit", "Median je Streckentyp", "Gerade je Streckentyp"], "title": null, "type": "nominal"}}}, {"mark": {"type": "text", "align": "left", "baseline": "middle", "color": "#191919", "dx": 8, "fontSize": 13, "fontWeight": "bold"}, "encoding": {"text": {"field": "wert", "type": "nominal"}, "x": {"axis": {"domain": false, "gridColor": "#efefef", "labelPadding": 6, "ticks": false, "titleAnchor": "start", "values": [0, 10, 20, 30]}, "field": "mae", "scale": {"domain": [0, 50], "nice": false}, "title": "Mittlerer Fehler je Strecke in Prozentpunkten (kleiner ist besser)", "type": "quantitative"}, "y": {"axis": {"domain": false, "labelColor": "#191919", "labelFontSize": 12, "labelLimit": 260, "labelPadding": 12, "ticks": false}, "field": "name", "sort": ["Median aller Strecken", "Gerade nach Bahnfahrzeit", "Median je Streckentyp", "Gerade je Streckentyp"], "title": null, "type": "nominal"}}}, {"mark": {"type": "text", "align": "left", "baseline": "middle", "color": "#6b6b6b", "dx": 46, "fontSize": 11}, "encoding": {"text": {"field": "hinweis", "type": "nominal"}, "x": {"axis": {"domain": false, "gridColor": "#efefef", "labelPadding": 6, "ticks": false, "titleAnchor": "start", "values": [0, 10, 20, 30]}, "field": "mae", "scale": {"domain": [0, 50], "nice": false}, "title": "Mittlerer Fehler je Strecke in Prozentpunkten (kleiner ist besser)", "type": "quantitative"}, "y": {"axis": {"domain": false, "labelColor": "#191919", "labelFontSize": 12, "labelLimit": 260, "labelPadding": 12, "ticks": false}, "field": "name", "sort": ["Median aller Strecken", "Gerade nach Bahnfahrzeit", "Median je Streckentyp", "Gerade je Streckentyp"], "title": null, "type": "nominal"}}}], "data": {"name": "data-add8ad0eb415a897ea2138227b9753ba"}, "height": 200, "width": 640}, {"data": {"name": "data-81b2fdaaa7cf9b24b2887c03342e5502"}, "mark": {"type": "text", "align": "left", "baseline": "top", "color": "#6b6b6b", "fontSize": 10.5}, "encoding": {"text": {"field": "t", "type": "nominal"}, "x": {"value": 0}, "y": {"axis": null, "field": "t", "sort": null, "type": "nominal"}}, "height": 48, "width": 640}], "spacing": 14, "title": {"text": "Wie genau l\u00e4sst sich der R\u00fcckgang einer Strecke vorhersagen?", "anchor": "start", "color": "#191919", "fontSize": 18, "fontWeight": "bold", "offset": 18}, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-add8ad0eb415a897ea2138227b9753ba": [{"name": "Median aller Strecken", "mae": 25.915038481389306, "wert": "25,9", "hinweis": "Vergleichswert ohne jede Information", "farbe": "#c4c4c4"}, {"name": "Gerade nach Bahnfahrzeit", "mae": 25.32117432071951, "wert": "25,3", "hinweis": "2 % kleiner als Median aller Strecken, nicht gesichert", "farbe": "#c4c4c4"}, {"name": "Median je Streckentyp", "mae": 16.590849410256133, "wert": "16,6", "hinweis": "36 % kleiner als Median aller Strecken, gesichert", "farbe": "#191919"}, {"name": "Gerade je Streckentyp", "mae": 16.39151136161079, "wert": "16,4", "hinweis": "1 % kleiner als Median je Streckentyp, nicht gesichert", "farbe": "#191919"}], "data-81b2fdaaa7cf9b24b2887c03342e5502": [{"t": "Leave-one-out: Jede der 32 Strecken aus Rechnung (a) wird aus den \u00fcbrigen vorhergesagt. \u201eGesichert\u201c: 95-%-Bootstrap-Intervall der Differenz schlie\u00dft 0 aus."}, {"t": "Streckentyp: Strecke mit Frankfurt oder M\u00fcnchen (Umsteige-Drehkreuze der Lufthansa) oder ohne."}, {"t": "Daten: Eurostat avia_par_de \u00b7 DB-Soll-Fahrplan Juli 2024 \u00b7 eigene Berechnung"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
