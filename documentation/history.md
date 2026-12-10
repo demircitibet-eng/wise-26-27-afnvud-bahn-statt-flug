@@ -72,6 +72,12 @@
 - **Why:** Prüfung „+“ (13 Punkte): Kernaussage „Streckentyp erklärt es“ war nicht geprüft, Was-wäre-wenn gab eine Scheingenauigkeit, Grafik zeigte eine Scheinsteigung.
 - **Result:** Testlauf auf Kopie: alle Kontrollen bestanden. Leave-one-out (MAE): Median 25,9, Gerade 25,3, Median je Typ 16,6, Gerade je Typ 16,4 Prozentpunkte → Typ klar besser (−9,3; Intervall −15,7 bis −3,6), Bahnfahrzeit zusätzlich zum Typ ohne Gewinn (−0,2). Weglassprobe: Steigung −16,1 (ohne München) bis +4,6 (ohne Frankfurt).
 
+## 10.12.2026 – Onepager v1
+
+- **What:** `documentation/onepager/onepager-project_v1.pptx` (v0 bleibt): neuer Block „Ergebnisse (Stand 10.12.2026)“ (Hypothese nicht gestützt, Streckentyp entscheidend, Szenario Flugverbot), Datensatz um eigene Bahnfahrzeiten 2024/2027 ergänzt, Roadmap auf Stand gebracht; Balkendiagramm aus v0 ersetzt durch eine kompakte Fassung des Streudiagramms aus Abschnitt 12 (als Bild, Schrift für eine Seite vergrößert).
+- **Why:** ISIS-Aufgabe „Onepager mit aktuellem Fortschritt überarbeiten“; Stand für die Sitzung am 17.12.
+- **Result:** eine Seite mit Fragestellung, Ergebnissen, Mehrwert, Datensatz, Quellen, Roadmap und Grafik.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
