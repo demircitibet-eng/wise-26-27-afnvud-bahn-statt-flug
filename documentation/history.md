@@ -78,6 +78,13 @@
 - **Why:** ISIS-Aufgabe „Onepager mit aktuellem Fortschritt überarbeiten“; Stand für die Sitzung am 17.12.
 - **Result:** eine Seite mit Fragestellung, Ergebnissen, Mehrwert, Datensatz, Quellen, Roadmap und Grafik.
 
+## 15.12.2026 – Onepager v2 (verständlicher)
+
+- **What:** `documentation/onepager/onepager-project_v2.pptx`: Texte in einfacher Sprache ohne Fachkürzel (kein ρ/p, „im Mittel“ statt Median), Grafik ohne Gesamtgerade, mit Lesehilfe; Roadmap um nächste Schritte ergänzt (Angebot oder Nachfrage, Literatur, Bezug zu agentenbasierten Modellen).
+- **Why:** Vorstellung im Kurs am 17.12. (max. 5 Minuten, Wunsch der Dozentin); v1 war zu technisch.
+- **Result:** Onepager, den man ohne Vorwissen lesen kann.
+- **Nachtrag:** v2 aktualisiert: alle 8 großen Strecken direkt beschriftet (u. a. Frankfurt–Hamburg, Berlin–München), damit Punkte eindeutig zuzuordnen sind.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
