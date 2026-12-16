@@ -113,6 +113,12 @@
 - **Result:** Frankfurt/München 2019 68,4 % und 2024 87,8 % aller Inlandsfluggäste, übrige Strecken der Auswahl 29,6 % und 12,0 % (Bezug: alle 48 Strecken). MoTMo lässt Flugreisen und Fernverkehr laut Abschnitt 3.1 des Papers aus („depend on a very different behavioral context“). Lokal mit Quarto 1.6 geprüft: alle vier Grafiken haben role „graphics-document“ und die Beschreibung als aria-label.
 - **Achtung, feste Zahlen im Text (zusätzlich):** „fast neun von zehn“ (87,8 %), „gut zwei Drittel“ (68,4 %), 12 % und „knapp 30 %“ (übrige Strecken), „drei Viertel der Sitzplätze“ (−73 %); die Grafikbeschreibungen in Abschnitt 14 nennen 11 %, 6 %, 56 % und „etwa 70“ / „etwa 25“ als Text.
 
+## 16.12.2026 – Archiv: zwei verworfene Ansätze für die Bahnfahrzeiten
+
+- **What:** `archive.ipynb` gefüllt: Übersicht (Ansatz, gebaut, ersetzt, ersetzt durch, Grund) und je Ansatz Idee, was gebaut wurde, warum verworfen, was geblieben ist. Darunter die unveränderten Zellen aus `current.ipynb` im Stand 6e45605 mit den damaligen Ausgaben: A = Handerhebung in der DB-Auskunft (alter Abschnitt 7.4), B = Rückrechnung der Fahrzeit 2027 auf 2024 (alter Abschnitt 9). Hinweis „nicht ausführen“ mit Grund und Link zur damaligen Fassung auf GitHub.
+- **Why:** Die Vorlage sieht im Archiv Arbeitsschritte vor, „auch wenn sie zu keinen Ergebnissen geführt haben“. Beide Ansätze wurden am 10.12.2026 gebaut und ersetzt (A: d726cf4 → 859f6c7, B: 026592d → 3757b8e); ohne Archiv wären sie nur in der Git-Historie sichtbar.
+- **Result:** 23 Zellen (7 Code). Keine neuen Rechnungen; die Gründe stammen aus den Einträgen vom 10.12.2026 in dieser Datei.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
