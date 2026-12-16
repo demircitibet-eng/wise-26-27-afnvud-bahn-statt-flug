@@ -64,6 +64,21 @@ Die Auslastung (Fluggäste je Sitzplatz) stieg auf den Frankfurt/München-Streck
 
 Andere Studien finden über längere Zeiträume, dass schnellere Bahnverbindungen Fluggäste kosten (Oesingmann & Ennen 2025, für 2002 bis 2019). Das widerspricht diesem Ergebnis nicht unbedingt: Hier werden Strecken **untereinander** verglichen, und das in einer Zeit mit einem sehr großen Einbruch durch Corona. Ein solcher Einbruch kann den Einfluss der Bahn überdecken. Zum Ergebnis passt, dass auch die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt auf die Fluggäste hatte (Wozny 2025). Die vollständigen Quellen stehen auf der [Startseite](index.qmd#literatur).
 
+## Was heißt das?
+
+Vorsicht: Die Daten beschreiben, was passiert ist; Ursachen zeigen sie nicht. Mit dieser Einschränkung lassen sich vier Folgerungen ziehen:
+
+- **Ein Verbot wie in Frankreich würde in Deutschland wenig bewegen.** Bei 2,5 Stunden träfe es 11 % der Fluggäste, mit allen französischen Bedingungen 6 %. Mehr als die Hälfte träfe es erst ab etwa 4 Stunden Bahnfahrt.
+- **Die Bahnfahrzeit allein erklärt nicht, wo Inlandsflüge verloren haben.** Strecken mit schneller Bahn haben nicht mehr Fluggäste verloren als Strecken mit langsamer Bahn.
+- **Auf den übrigen Strecken ist das meiste schon weg.** Dort sind seit 2019 rund drei Viertel der Sitzplätze verschwunden, und nach Corona kam kaum etwas zurück. Ein Verbot träfe dort nur noch wenige: 2024 flogen auf diesen Strecken 12 % aller Inlandsfluggäste (2019: knapp 30 %).
+- **Wer über Inlandsflüge entscheidet, muss Frankfurt und München mitdenken.** 2024 flogen fast neun von zehn Inlandsfluggästen von oder nach Frankfurt oder München (2019: gut zwei Drittel). Ob sie auf die Bahn umsteigen würden, hängt vermutlich eher davon ab, wie gut die Bahn die Flughäfen anbindet, als von der Fahrzeit zwischen den Hauptbahnhöfen. Das ist eine Frage für weitere Arbeit, kein Ergebnis dieses Projekts.
+
+## Ausblick: Was ein agentenbasiertes Modell ergänzen könnte
+
+Dieses Projekt zählt, **wen** eine Regel träfe. Wie sich die Menschen dann entscheiden – Bahn, Umweg über einen anderen Flughafen, Auto oder gar nicht reisen –, kann eine Zählung nicht zeigen. Das können agentenbasierte Modelle: Viele einzelne Personen entscheiden dort nach eigenen Regeln, das Gesamtbild ergibt sich aus diesen Entscheidungen, und eine Maßnahme wie ein Flugverbot lässt sich als Szenario durchspielen.
+
+Ein Beispiel aus der Forschung an der TU Berlin zeigt, wo dabei eine Lücke liegt: Das Mobility Transition Model (MoTMo) klammert Flugreisen und den Fernverkehr der Bahn aus, weil sie von einem ganz anderen Entscheidungskontext abhängen als die Alltagsmobilität (Schutera, Scholz & Wolf 2026). Genau diesen Teil des Verkehrs beschreibt dieses Projekt mit Daten. Für ein eigenes Modell fehlen aber Daten: einzelne Reisen von Haustür zu Haustür, der Anteil der Umsteiger in Frankfurt und München, Preise und Takte.
+
 ::: {.grenzen}
 **Was diese Ergebnisse nicht zeigen**
 

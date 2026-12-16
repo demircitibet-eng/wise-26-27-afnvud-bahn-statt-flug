@@ -59,7 +59,7 @@ Dafür wurden die Fluggäste, Flüge und Sitzplätze jeder Inlandsstrecke von 20
 ::: {.karten}
 [**Daten**<span>Woher die Zahlen kommen, welche Größen es gibt und wie die Bahnfahrzeiten berechnet wurden.</span>](02-data-analysis.qmd){.karte}
 
-[**Datenexploration**<span>Die Antworten auf die drei Fragen in drei Grafiken – mit Regler zum Ausprobieren.</span>](03-data-exploration.qmd){.karte}
+[**Datenexploration**<span>Die Antworten auf die drei Fragen in drei Grafiken – mit Regler zum Ausprobieren – und was daraus folgt.</span>](03-data-exploration.qmd){.karte}
 
 [**Über das Projekt**<span>Wer, wo, wann – und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
 :::
@@ -79,7 +79,23 @@ Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on s
 
 Reiter, V., Voltes-Dorta, A. & Suau-Sánchez, P. (2022). The substitution of short-haul flights with rail services in German air travel markets: A quantitative analysis. *Case Studies on Transport Policy*, 10(4), 2025–2043. <https://doi.org/10.1016/j.cstp.2022.09.001>
 
+Schutera, S., Scholz, G. & Wolf, S. (2026). MOZAIC: A mathematical approach to formalizing behavioral theories – applied to an agent-based model of mobility. *Frontiers in Social Psychology*, 4, 1772740. <https://doi.org/10.3389/frsps.2026.1772740>
+
 Wozny, F. (2025). The impact of reduced railway travel time on air passenger numbers: A synthetic control group approach. *Transportation Research Procedia*, 86, 345–352. <https://doi.org/10.1016/j.trpro.2025.04.044>
+
+**Daten**
+
+Brömmel, P. (o. J.). *deutsche-bahn-data* [Datensatz], Hugging Face, Datei `data-2024-07.parquet`. Lizenz CC BY 4.0 (Deutsche Bahn). Abgerufen am 10.12.2026.
+
+DELFI e. V. / gtfs.de (2026). *Fahrplandaten Fern- und Regionalverkehr Deutschland*, Feeds `fv_free` und `rv_free`, gültig 05.12.2026–04.01.2027 [Datensatz]. Lizenz CC BY 4.0. Abgerufen am 10.12.2026.
+
+Eurostat (2025). *Air passenger transport between the main airports of Germany and their main partner airports (routes data)*, `avia_par_de` [Datensatz], Datenstand 22.10.2025. Abgerufen am 09.12.2026.
+
+fredlockheed (o. J.). *db-fv-gtfs*, Version 2019.0.0 [Datensatz], GitHub. Lizenz CC BY 4.0, auf Grundlage der DB-Fahrplan-API (DB Vertrieb GmbH).
+
+Natural Earth (o. J.). *Admin 0 – Countries*, Maßstab 1:50 Mio. [Datensatz], über das Paket world-atlas 2.0.2. Gemeinfrei.
+
+OurAirports (o. J.). *airports.csv* [Datensatz]. Gemeinfrei. Abgerufen am 10.12.2026.
 :::
 
 ```{=html}

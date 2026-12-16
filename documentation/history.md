@@ -106,6 +106,13 @@
 - **Nachtrag (Prüfung „+“):** Karte mit Auswahl nach Flughafen und Gruppe und Summenzeile (z. B. Berlin: 5 Strecken, 8,1 → 2,9 Mio. Fluggäste, −64 %); Unterschied Median je Strecke / Summe je Gruppe / Erholungskurve (19 statt 24 Strecken) im Text erklärt; Fahrplanjahre bei 11 % und 6 % genannt; Quelle Oesingmann & Ennen mit frei zugänglicher Fassung.
 - **Achtung, feste Zahlen im Text:** Die Kennzahlen stehen in `index.qmd` (Kacheln, „Worum es geht“) und `03-data-exploration.qmd` (Abschnitte 1–3) als Text, nicht aus dem Notebook. Bei jeder neuen Rechnung dort von Hand prüfen: −49 % (22,9 → 11,8 Mio.), Median −25 % / −79 % (24 / 8 Strecken), 11 % (Fahrplan 2024) und 6 % (Fahrplan 2027), 56 % bei 4 h, Steigung −6,9 Pp./h (KI −16,8 bis +0,9), Fehler 16,6 / 25,3 / 25,9 Pp., Summen −33 % / −38 % und −76 % / −73 %, Auslastung 70,6 → 75,5 % und 70,0 → 61,6 %, Erholung 73 % / 24 %, Median mit Lücken −85 %.
 
+## 16.12.2026 – Folgerungen, Ausblick, Datenquellen in der Literatur, Grafikbeschreibungen für Screenreader
+
+- **What:** `03-data-exploration.qmd`: neue Abschnitte „Was heißt das?“ (vier vorsichtige Folgerungen) und „Ausblick: Was ein agentenbasiertes Modell ergänzen könnte“ (Bezug zu MoTMo, Schutera, Scholz & Wolf 2026). `index.qmd`: Literatur um MOZAIC und einen Teil „Daten“ ergänzt (Eurostat, gtfs.de/DELFI, Brömmel, db-fv-gtfs, Natural Earth, OurAirports). `current.ipynb`: neue Zelle in 13.1 (Anteil der beiden Gruppen an allen Inlandsfluggästen); in 14.1–14.4 bekommt jede Grafik eine Beschreibung (`description`), die Vega als Vorlesetext (`aria-label`) an die Grafik hängt; die vier Dateien in `grafiken/` neu geschrieben.
+- **Why:** Eigene Prüfung der Website: Ergebnisse standen da, aber nicht, was daraus folgt; der Bezug zum Kurs (agentenbasierte Modelle) fehlte; Datensätze standen nur in der Quellentabelle, nicht in der Literatur; Screenreader fanden in den Grafiken keinen Text.
+- **Result:** Frankfurt/München 2019 68,4 % und 2024 87,8 % aller Inlandsfluggäste, übrige Strecken der Auswahl 29,6 % und 12,0 % (Bezug: alle 48 Strecken). MoTMo lässt Flugreisen und Fernverkehr laut Abschnitt 3.1 des Papers aus („depend on a very different behavioral context“). Lokal mit Quarto 1.6 geprüft: alle vier Grafiken haben role „graphics-document“ und die Beschreibung als aria-label.
+- **Achtung, feste Zahlen im Text (zusätzlich):** „fast neun von zehn“ (87,8 %), „gut zwei Drittel“ (68,4 %), 12 % und „knapp 30 %“ (übrige Strecken), „drei Viertel der Sitzplätze“ (−73 %); die Grafikbeschreibungen in Abschnitt 14 nennen 11 %, 6 %, 56 % und „etwa 70“ / „etwa 25“ als Text.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
