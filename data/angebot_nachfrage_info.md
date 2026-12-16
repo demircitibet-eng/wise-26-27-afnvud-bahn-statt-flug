@@ -19,5 +19,5 @@ Eine Zeile je Streckentyp (Summen über die 32 Strecken mit vollständigen Daten
 | `ergebnis` | Einordnung, wenn alle drei Grenzen gleich, sonst „nicht eindeutig“ |
 
 ## erholung_2019_2024.csv
-Index 2019 = 100 je Streckentyp, Größe (Fluggäste, Sitzplätze) und Jahr; nur 27 Strecken mit Werten in allen Jahren.
+Je Streckentyp, Größe (Fluggäste, Sitzplätze) und Jahr: `summe` (Summe über die Strecken der Gruppe) und `index_2019_100` (Summe im Verhältnis zu 2019, 2019 = 100); nur 27 Strecken mit Werten in allen Jahren.
 Weggelassen (12): Berlin–Frankfurt, Berlin–München, Dresden–Köln, Düsseldorf–Leipzig, Düsseldorf–Nürnberg, Düsseldorf–Stuttgart, Frankfurt–Friedrichshafen, Frankfurt–Münster, Hamburg–Nürnberg, Hannover–Stuttgart, München–Nürnberg, München–Paderborn.

@@ -1,6 +1,6 @@
 ---
-title: "Verlieren Flugstrecken mit schneller Bahn mehr Fluggäste?"
-subtitle: "Kaum. Viel deutlicher ist ein anderer Unterschied: Strecken von und nach Frankfurt oder München verloren viel weniger Fluggäste als die übrigen."
+title: "Haben Flugstrecken mit schneller Bahn mehr Fluggäste verloren?"
+subtitle: "Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit"
 ---
 
 [Stand: Dezember 2026 · Daten: Eurostat, Fahrpläne der Deutschen Bahn und von DELFI]{.stand}
@@ -11,23 +11,21 @@ subtitle: "Kaum. Viel deutlicher ist ein anderer Unterschied: Strecken von und n
 [weniger Fluggäste auf innerdeutschen Strecken 2024 als 2019 (22,9 → 11,8 Mio.)]{.text}
 :::
 ::: {.kachel}
-[−25 %]{.zahl .klein .drehkreuz}
-[Strecken von oder nach Frankfurt oder München (Median je Strecke, 24 Strecken)]{.text}
-[−79 %]{.zahl .klein .uebrig .zweite}
-[alle übrigen Strecken (Median je Strecke, 8 Strecken)]{.text}
+[2,5 Std.]{.zahl}
+[Bahnfahrt: Darunter verbietet Frankreich seit Mai 2023 Inlandsflüge, wenn es eine direkte Zugverbindung gibt]{.text}
 :::
 ::: {.kachel}
-[11 %]{.zahl}
-[der Fluggäste 2024 träfe ein Verbot bei Bahnfahrt unter 2,5 Stunden (Fahrplan 2024); mit allen Bedingungen wie in Frankreich 6 % (Fahrplan 2027)]{.text}
+[3 Strecken]{.zahl}
+[traf das Verbot in Frankreich, alle ab Paris-Orly. Wie viel träfe eine solche Regel in Deutschland?]{.text}
 :::
 :::
 
 ```{=html}
 <figure class="grafik" aria-labelledby="karte-titel">
 <p class="g-titel" id="karte-titel">Innerdeutsche Flugstrecken 2019 und 2024</p>
-<p class="g-unter">Grau: Fluggäste 2019. Darüber farbig: Fluggäste 2024, gleiche Linienbreite je Fluggast. Wählen Sie oben einen Flughafen oder eine Gruppe; oben links in der Karte steht die Summe der Auswahl.</p>
+<p class="g-unter">Grau: Fluggäste 2019. Darüber dunkelblau: Fluggäste 2024, gleiche Linienbreite je Fluggast. Wählen Sie oben einen Flughafen; oben links in der Karte steht die Summe der Auswahl.</p>
 <div class="vl-grafik" data-src="grafiken/karte_strecken.json"></div>
-<p class="g-text">Wo die farbige Linie viel schmaler ist als die graue, hat die Strecke viel verloren. Übrig geblieben sind vor allem die Strecken von und nach Frankfurt und München (blau).</p>
+<p class="g-text">Wo die blaue Linie viel schmaler ist als die graue, hat die Strecke viel verloren. Von den 32 Strecken mit Meldung 2024 hat nur eine Fluggäste dazugewonnen (München–Stuttgart); 7 Strecken haben 2024 gar keine Meldung.</p>
 <figcaption>39 Strecken mit 99,8 % der Fluggäste 2024; Strecken ohne Meldung 2024 zählen dort als 0. Daten: Eurostat (avia_par_de), Fluggäste je Strecke; Flughafen-Koordinaten: OurAirports; Umriss: Natural Earth.</figcaption>
 </figure>
 ```
@@ -36,15 +34,21 @@ subtitle: "Kaum. Viel deutlicher ist ein anderer Unterschied: Strecken von und n
 
 Zwischen 2019 und 2024 hat sich die Zahl der Fluggäste auf innerdeutschen Strecken fast halbiert. Das Deutsche Zentrum für Luft- und Raumfahrt kommt für den Inlandsluftverkehr auf einen ähnlichen Rückgang von 51 % (DLR 2025). Gleichzeitig wird diskutiert, ob die Bahn Inlandsflüge ersetzen kann. Frankreich verbietet seit Mai 2023 Inlandsflüge, wenn eine direkte Bahnverbindung dieselbe Strecke in weniger als 2,5 Stunden schafft (Décret n° 2023-385). Betroffen waren damit nur drei Strecken ab Paris-Orly (Ministère de la Transition écologique 2023).
 
-Für Deutschland gibt es dazu bereits Studien. Reiter u. a. (2022) schätzen für 87 Flugkorridore, wie viel CO₂ ein Ersatz durch die Bahn sparen würde, und Bruno u. a. (2025) rechnen Verbotsschwellen von 2,5 bis 6,5 Stunden durch. Oesingmann und Ennen (2025) finden für 2002 bis 2019, dass schnellere Bahnverbindungen die Zahl der Fluggäste senken. Wozny (2025) findet dagegen für die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt. **Dieses Projekt schaut, was zwischen 2019 und 2024 tatsächlich passiert ist – Strecke für Strecke.**
+Für Deutschland gibt es dazu bereits Studien. Reiter u. a. (2022) schätzen für 87 Flugkorridore, wie viel CO₂ ein Ersatz durch die Bahn sparen würde, und Bruno u. a. (2025) rechnen Verbotsschwellen von 2,5 bis 6,5 Stunden durch. Oesingmann und Ennen (2025) finden für 2002 bis 2019, dass schnellere Bahnverbindungen die Zahl der Fluggäste senken. Wozny (2025) findet dagegen für die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt.
 
-## Frage und Ziel
+**Was fehlt:** Zwei dieser Studien rechnen Szenarien durch, eine nutzt Daten bis 2019, eine betrachtet eine einzelne Strecke. Was zwischen 2019 und 2024 auf allen Inlandsstrecken tatsächlich passiert ist – Strecke für Strecke, neben der Bahnfahrzeit –, zeigen sie nicht. Genau das macht dieses Projekt.
 
-1. **Verloren Flugstrecken mit schneller Bahnverbindung mehr Fluggäste als Strecken mit langsamer Bahn?**
-2. **Wenn nicht die Bahn: Lag der Rückgang eher an weniger Angebot oder an weniger Nachfrage?**
-3. **Wie viel Inlandsflugverkehr träfe eine Regel wie in Frankreich?**
+## Forschungsfrage und Ziel
 
-Dafür wurden die Fluggäste, Flüge und Sitzplätze jeder Inlandsstrecke von 2019 bis 2024 mit der schnellsten Bahnfahrt auf derselben Strecke verglichen. Die Bahnfahrzeiten wurden selbst aus den Fahrplänen berechnet.
+::: {.frage}
+**Forschungsfrage:** Haben innerdeutsche Flugstrecken mit schneller Bahnverbindung zwischen 2019 und 2024 mehr Fluggäste verloren als Strecken mit langsamer Bahnverbindung?
+
+**Ziel:** abschätzen, wie viel des innerdeutschen Flugverkehrs eine Regel wie in Frankreich in Deutschland treffen würde.
+:::
+
+**Erwartung:** Wo die Bahn schnell ist, steigen mehr Menschen vom Flugzeug auf den Zug um. Dann müssten diese Strecken mehr Fluggäste verloren haben. Die Erwartung und die Regel, nach der sie geprüft wird, wurden festgelegt, bevor die Bahnfahrzeiten berechnet waren.
+
+**Vorgehen:** Für jede Inlandsstrecke werden die Fluggäste 2019 und 2024 neben die schnellste Bahnfahrt zwischen den beiden Städten gelegt. Die Bahnfahrzeiten sind selbst aus den Fahrplänen berechnet.
 
 ::: {.grenzen}
 **Was die Daten zeigen können – und was nicht**
@@ -54,14 +58,16 @@ Dafür wurden die Fluggäste, Flüge und Sitzplätze jeder Inlandsstrecke von 20
 - Die Bahnfahrzeit ist die schnellste Verbindung laut Fahrplan, ohne Preis, Takt, Pünktlichkeit und Weg zum Flughafen.
 :::
 
-## So ist die Seite aufgebaut
+## Überblick über das Projekt
+
+Die Seite folgt dem Weg der Untersuchung: erst die Daten, dann die Auswertung.
 
 ::: {.karten}
-[**Daten**<span>Woher die Zahlen kommen, welche Größen es gibt und wie die Bahnfahrzeiten berechnet wurden.</span>](02-data-analysis.qmd){.karte}
+[**Daten**<span>Woher die Zahlen kommen, wie die Bahnfahrzeiten berechnet wurden und wo die Grenzen der Daten liegen.</span>](02-data-analysis.qmd){.karte}
 
-[**Datenexploration**<span>Die Antworten auf die drei Fragen in drei Grafiken – mit Regler zum Ausprobieren – und was daraus folgt.</span>](03-data-exploration.qmd){.karte}
+[**Datenexploration**<span>Die Antwort auf die Forschungsfrage, eine Nachprüfung und das Verbots-Szenario – in drei Grafiken, mit Regler zum Ausprobieren.</span>](03-data-exploration.qmd){.karte}
 
-[**Über das Projekt**<span>Wer, wo, wann – und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
+[**Über das Projekt**<span>Worum es in zwei Sätzen geht, wer es gemacht hat und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
 :::
 
 ## Literatur
@@ -79,23 +85,8 @@ Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on s
 
 Reiter, V., Voltes-Dorta, A. & Suau-Sánchez, P. (2022). The substitution of short-haul flights with rail services in German air travel markets: A quantitative analysis. *Case Studies on Transport Policy*, 10(4), 2025–2043. <https://doi.org/10.1016/j.cstp.2022.09.001>
 
-Schutera, S., Scholz, G. & Wolf, S. (2026). MOZAIC: A mathematical approach to formalizing behavioral theories – applied to an agent-based model of mobility. *Frontiers in Social Psychology*, 4, 1772740. <https://doi.org/10.3389/frsps.2026.1772740>
-
 Wozny, F. (2025). The impact of reduced railway travel time on air passenger numbers: A synthetic control group approach. *Transportation Research Procedia*, 86, 345–352. <https://doi.org/10.1016/j.trpro.2025.04.044>
 
-**Daten**
-
-Brömmel, P. (o. J.). *deutsche-bahn-data* [Datensatz], Hugging Face, Datei `data-2024-07.parquet`. Lizenz CC BY 4.0 (Deutsche Bahn). Abgerufen am 10.12.2026.
-
-DELFI e. V. / gtfs.de (2026). *Fahrplandaten Fern- und Regionalverkehr Deutschland*, Feeds `fv_free` und `rv_free`, gültig 05.12.2026–04.01.2027 [Datensatz]. Lizenz CC BY 4.0. Abgerufen am 10.12.2026.
-
-Eurostat (2025). *Air passenger transport between the main airports of Germany and their main partner airports (routes data)*, `avia_par_de` [Datensatz], Datenstand 22.10.2025. Abgerufen am 09.12.2026.
-
-fredlockheed (o. J.). *db-fv-gtfs*, Version 2019.0.0 [Datensatz], GitHub. Lizenz CC BY 4.0, auf Grundlage der DB-Fahrplan-API (DB Vertrieb GmbH).
-
-Natural Earth (o. J.). *Admin 0 – Countries*, Maßstab 1:50 Mio. [Datensatz], über das Paket world-atlas 2.0.2. Gemeinfrei.
-
-OurAirports (o. J.). *airports.csv* [Datensatz]. Gemeinfrei. Abgerufen am 10.12.2026.
 :::
 
 ```{=html}

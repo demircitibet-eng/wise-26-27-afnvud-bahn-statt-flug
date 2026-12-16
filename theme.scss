@@ -29,6 +29,8 @@ h2 { margin-top: 2.2rem; font-size: 1.45rem; }
 .kachel .zahl.uebrig { color: #c4541c; }
 .kachel .zahl.klein { font-size: 1.7rem; }
 .kachel .zahl.zweite { margin-top: .7rem; }
+.frage { background: #eef3f8; border-radius: 10px; padding: 1rem 1.2rem; margin: 1rem 0 1.4rem; }
+.frage p:last-child { margin-bottom: 0; }
 .kachel .text { display: block; margin-top: .4rem; color: $grau; font-size: .95rem; line-height: 1.35; }
 
 /* Kasten "Kurz gesagt" und "Was die Daten nicht zeigen" */
