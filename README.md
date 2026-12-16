@@ -6,6 +6,8 @@ Projekt im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Dat
 
 **Daten:** Fluggäste je Strecke von Eurostat, Bahnfahrzeiten selbst aus Fahrplandaten berechnet (Quellen unten). Auswertung in `ipynb-collection/current.ipynb`, alle Arbeitsschritte in `documentation/history.md`.
 
+**Website:** https://demircitibet-eng.github.io/wise-26-27-afnvud-bahn-statt-flug/ (wird bei jedem Push auf `main` automatisch neu erstellt, siehe `.github/workflows/publish.yml`).
+
 ## Übersicht der einzelnen Dateien 
 
 1. Archiv (archive.ipynb)
@@ -31,6 +33,10 @@ Dieser Ordner enthält den Onepager, um den aktuellen Stand des Forschungsprojek
 6. Ablauf (history.md)
 
 Diese Datei dokumentiert alle erfolgten Arbeitsschritte 
+
+7. Website (`_quarto.yml`, `index.qmd`, `02-data-analysis.qmd`, `03-data-exploration.qmd`, `04-about.qmd`, `styles.css`)
+
+Aufbau wie im Beispielprojekt des Kurses (Quarto). Lokal ansehen mit `quarto preview` im Hauptordner.
 
 Die Dateien .env und .gitignore enthalten Funktionalitäten für das Repo. 
 

@@ -1,19 +1,56 @@
 project:
   type: website
+  render:
+    - index.qmd
+    - 02-data-analysis.qmd
+    - 03-data-exploration.qmd
+    - 04-about.qmd
 
 website:
-  title: "My Data Science Website"
+  title: "Bahn statt Flugzeug?"
+  description: "Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit. Projekt im Kurs Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften, TU Berlin."
+  site-url: https://demircitibet-eng.github.io/wise-26-27-afnvud-bahn-statt-flug/
+  repo-url: https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug
+  search: false
   navbar:
+    title: false
+    background: "#243447"
+    foreground: "#ffffff"
     left:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
+      - text: "Aktuelle Forschungsthemen: Nachhaltige Verkehrssysteme und Datenwissenschaften"
+    right:
+      - icon: github
+        href: https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug
+        aria-label: "Repository auf GitHub"
+  sidebar:
+    style: docked
+    title: "Bahn statt Flugzeug?"
+    contents:
+      - text: "Einleitung"
+        href: index.qmd
+      - text: "Daten"
+        href: 02-data-analysis.qmd
+      - text: "Datenexploration"
+        href: 03-data-exploration.qmd
+      - text: "Über das Projekt"
+        href: 04-about.qmd
+  page-footer:
+    center: "Projekt im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften“ · TU Berlin · Wintersemester 2026/27"
 
 format:
   html:
+    lang: de
     theme: cosmo
     toc: true
+    toc-depth: 2
+    toc-title: "Auf dieser Seite"
+    number-sections: false
+    smooth-scroll: true
+    css: styles.css
 
 execute:
+  enabled: false
+  echo: true
+  warning: false
+  message: false
   freeze: auto

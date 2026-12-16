@@ -1,0 +1,9 @@
+---
+title: "Daten"
+---
+
+::: {.callout-note}
+Diese Seite ist im Aufbau. Den aktuellen Stand der Analyse zeigt das Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) im Repository.
+:::
+
+<!-- Vorgabe laut Beispielprojekt (Stand 16.12.2026): Datenquelle beschreiben und zitieren, zeitlicher und räumlicher Umfang, Beobachtungseinheit, Variablen für die Forschungsfrage. Wichtige Aufbereitungsschritte und Grenzen zusammenfassen, auch wie sie die möglichen Schlussfolgerungen beeinflussen. Hier auch: Quellen- und Lizenztabelle wie im README. -->

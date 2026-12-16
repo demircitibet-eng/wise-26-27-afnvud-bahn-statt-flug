@@ -1,0 +1,10 @@
+---
+title: "Einleitung"
+subtitle: "Bahn statt Flugzeug? Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit"
+---
+
+::: {.callout-note}
+Diese Seite ist im Aufbau. Den aktuellen Stand der Analyse zeigt das Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) im Repository.
+:::
+
+<!-- Vorgabe laut Beispielprojekt (Stand 16.12.2026): Thema vorstellen und begründen, warum es wichtig ist (Problem, praktischer Bedarf oder Forschungslücke). Eine fokussierte Forschungsfrage und ein Ziel nennen; klar machen, was die Daten beantworten können und was nicht. Mit einem kurzen Überblick über das Projekt enden. -->

@@ -92,6 +92,12 @@
 - **Result:** Alle Quellen im Repo mit Lizenz und Pflichtangaben an einer Stelle; dieselbe Tabelle kommt später auf die Daten-Seite der Website.
 - **Nachtrag:** Lizenz auf gtfs.de selbst geprüft (Feeds-Seite verlinkt CC BY 4.0); `bahnfahrzeiten_2024*` bei gtfs.de ergänzt (Flughafen-Bahnhöfe aus dem Fahrplan 2027 übertragen); Gültigkeit der Fahrpläne angegeben.
 
+## 16.12.2026 – Website-Gerüst (Quarto)
+
+- **What:** Website nach dem Beispielprojekt des Kurses (ISIS „Selbststudium Teil 2“, 16.12.): `_quarto.yml` (ersetzt die alte Vorlage), Seiten `index.qmd` (Einleitung), `02-data-analysis.qmd` (Daten), `03-data-exploration.qmd` (Datenexploration), `04-about.qmd` (Über das Projekt), `styles.css`, Workflow `.github/workflows/publish.yml` (unverändert aus dem Beispielprojekt), `.gitignore` um `_site/` und `_freeze/` ergänzt. Seitentitel deutsch; Notebooks bleiben in `ipynb-collection/`, Code wird beim Erstellen der Website nicht ausgeführt.
+- **Why:** „Website, Jupyter Notebooks und history.md sind gemeinsam Bestandteil der finalen Abgabe“ (ISIS 16.12.2026).
+- **Result:** Website mit vier Seiten (noch Platzhalter mit den Vorgaben als Kommentar), lokal mit Quarto 1.6 fehlerfrei erstellt; wird nach jedem Push automatisch auf GitHub Pages veröffentlicht.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

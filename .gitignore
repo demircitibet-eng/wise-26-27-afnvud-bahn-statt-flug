@@ -227,3 +227,7 @@ __marimo__/
 
 # DB-Solldaten Juli 2024 (piebro/deutsche-bahn-data): zu groß fürs Repo, werden vom Notebook geladen
 data/db_soll_2024/
+
+# Quarto-Website (wird von GitHub Actions erzeugt)
+_site/
+_freeze/

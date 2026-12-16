@@ -1,0 +1,13 @@
+#toc-title {
+  margin-top: 1rem;
+}
+
+/* Grafiken: immer volle Breite, nie breiter als die Seite */
+.grafik img,
+.grafik iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
