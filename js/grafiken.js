@@ -1,0 +1,55 @@
+// Zeichnet jede Grafik <div class="vl-grafik" data-src="grafiken/NAME.json"> mit Vega-Lite
+// und hängt darunter die Daten als aufklappbare Tabelle an (für Screenreader und zum Nachlesen).
+(function () {
+  var deutsch = { decimal: ",", thousands: ".", grouping: [3], currency: ["", " €"] };
+
+  function tabelle(el, t) {
+    var details = document.createElement("details");
+    details.className = "g-tabelle";
+    var summary = document.createElement("summary");
+    summary.textContent = "Daten als Tabelle anzeigen";
+    details.appendChild(summary);
+    var box = document.createElement("div");
+    box.className = "scroll";
+    var table = document.createElement("table");
+    var kopf = table.createTHead().insertRow();
+    t.spalten.forEach(function (s) { var th = document.createElement("th"); th.textContent = s; kopf.appendChild(th); });
+    var body = table.createTBody();
+    t.zeilen.forEach(function (z) {
+      var tr = body.insertRow();
+      z.forEach(function (w) { tr.insertCell().textContent = w; });
+    });
+    box.appendChild(table);
+    details.appendChild(box);
+    el.insertAdjacentElement("afterend", details);
+  }
+
+  document.querySelectorAll(".vl-grafik").forEach(function (el) {
+    fetch(el.dataset.src)
+      .then(function (r) { return r.json(); })
+      .then(function (spec) {
+        if (spec.vconcat) {
+          // Vega-Lite kennt "container" nicht in untereinander gestellten Grafiken: Breite hier setzen.
+          spec.vconcat.forEach(function (v) {
+            if (v.width === "container") v.width = Math.max(150, el.clientWidth - 165);   // links stehen die Streckennamen, beide Teile sind gleich ausgerichtet
+          });
+        }
+        var optionen = { actions: false, renderer: "svg", formatLocale: deutsch };
+        // Ist die Grafik breiter als der Platz (z. B. auf dem Handy), Breiten verkleinern und neu zeichnen (höchstens 3-mal).
+        function zeichnen(versuch) {
+          return vegaEmbed(el, spec, optionen).then(function (ergebnis) {
+            var zuviel = el.scrollWidth - el.clientWidth;
+            if (spec.vconcat && zuviel > 0 && versuch < 3) {
+              ergebnis.finalize();
+              spec.vconcat.forEach(function (v) { if (typeof v.width === "number") v.width = Math.max(100, v.width - zuviel - 4); });
+              return zeichnen(versuch + 1);
+            }
+          });
+        }
+        return zeichnen(0).then(function () {
+          if (spec.usermeta && spec.usermeta.tabelle) tabelle(el, spec.usermeta.tabelle);
+        });
+      })
+      .catch(function (e) { el.textContent = "Die Grafik konnte nicht geladen werden."; console.error(e); });
+  });
+})();

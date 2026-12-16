@@ -2,8 +2,8 @@
 title: "Über das Projekt"
 ---
 
-::: {.callout-note}
-Diese Seite ist im Aufbau. Den aktuellen Stand der Analyse zeigt das Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) im Repository.
-:::
+Dieses Projekt untersucht, ob innerdeutsche Flugstrecken zwischen 2019 und 2024 dort mehr Fluggäste verloren haben, wo die Bahn schnell ist, ob dabei eher das Angebot oder die Nachfrage zurückging, und wie viel Verkehr ein Verbot nach französischem Vorbild träfe. Es entstand im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften“ an der TU Berlin im Wintersemester 2026/27.
 
-<!-- Vorgabe laut Beispielprojekt (Stand 16.12.2026): Projekt in 2–3 Sätzen beschreiben; optional sich selbst vorstellen. -->
+**Autor:** Tibet Demirci  
+**Code und Daten:** [github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug)  
+**Nachrechnen:** Alle Zahlen und Grafiken entstehen im Notebook `ipynb-collection/current.ipynb`; die Arbeitsschritte stehen in `documentation/history.md`.

@@ -98,6 +98,14 @@
 - **Why:** „Website, Jupyter Notebooks und history.md sind gemeinsam Bestandteil der finalen Abgabe“ (ISIS 16.12.2026).
 - **Result:** Website mit vier Seiten (noch Platzhalter mit den Vorgaben als Kommentar), lokal mit Quarto 1.6 fehlerfrei erstellt; wird nach jedem Push automatisch auf GitHub Pages veröffentlicht.
 
+## 16.12.2026 – Website-Inhalte, Abschnitt 13 (Angebot oder Nachfrage) und 14 (Grafiken für die Website)
+
+- **What:** `current.ipynb` Abschnitt 13: Fluggäste, Sitzplätze und Flüge je Streckentyp 2019 → 2024 (Summen über 32 Strecken), Auslastung, Einordnung nach vorab festgelegter Regel (Grenze 5 Pp., Gegenprobe 3/10 Pp.), Erholungskurve 2019–2024 (27 Strecken); Dateien `angebot_nachfrage.csv`, `erholung_2019_2024.csv` + Info. Abschnitt 14: schreibt vier Grafiken als Vega-Lite-Dateien nach `grafiken/` (Karte 2019/2024, Streudiagramm, Szenario mit Regler, Umschalter französische Regel und Liste betroffener Strecken, Angebot/Fluggäste), jeweils mit Datentabelle. Website: Texte für Einleitung, Daten, Datenexploration, Über das Projekt; Kennzahl-Kacheln; Literatur (Reiter u. a. 2022, Oesingmann & Ennen 2025, Wozny 2025, Bruno u. a. 2025, Décret 2023-385, DLR 2025); Variablentabelle; eigenes Design (`theme.scss`), Grafik-Bibliothek lokal in `js/`; Umriss Deutschland `data/deutschland_umriss.geojson` (Natural Earth, gemeinfrei).
+- **Why:** Abgabe = Website + Notebooks + history.md (ISIS 16.12.); Vorgaben der Platzhaltertexte (Quellen, Variablen, Grenzen, Belege, barrierearme Grafiken, lauffähiges Notebook).
+- **Result:** Abschnitt 13: in beiden Gruppen liefen Angebot und Fluggäste zusammen (Frankfurt/München −33 % Fluggäste / −38 % Sitzplätze; übrige −76 % / −73 %); Einordnung nach Regel „nicht eindeutig“. Erholung: Frankfurt/München 2024 bei 73 % der Fluggäste von 2019, übrige bei 24 %. Website lokal mit Quarto 1.6 geprüft (Desktop und Handybreite).
+- **Nachtrag (Prüfung „+“):** Karte mit Auswahl nach Flughafen und Gruppe und Summenzeile (z. B. Berlin: 5 Strecken, 8,1 → 2,9 Mio. Fluggäste, −64 %); Unterschied Median je Strecke / Summe je Gruppe / Erholungskurve (19 statt 24 Strecken) im Text erklärt; Fahrplanjahre bei 11 % und 6 % genannt; Quelle Oesingmann & Ennen mit frei zugänglicher Fassung.
+- **Achtung, feste Zahlen im Text:** Die Kennzahlen stehen in `index.qmd` (Kacheln, „Worum es geht“) und `03-data-exploration.qmd` (Abschnitte 1–3) als Text, nicht aus dem Notebook. Bei jeder neuen Rechnung dort von Hand prüfen: −49 % (22,9 → 11,8 Mio.), Median −25 % / −79 % (24 / 8 Strecken), 11 % (Fahrplan 2024) und 6 % (Fahrplan 2027), 56 % bei 4 h, Steigung −6,9 Pp./h (KI −16,8 bis +0,9), Fehler 16,6 / 25,3 / 25,9 Pp., Summen −33 % / −38 % und −76 % / −73 %, Auslastung 70,6 → 75,5 % und 70,0 → 61,6 %, Erholung 73 % / 24 %, Median mit Lücken −85 %.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

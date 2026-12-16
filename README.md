@@ -34,7 +34,9 @@ Dieser Ordner enthält den Onepager, um den aktuellen Stand des Forschungsprojek
 
 Diese Datei dokumentiert alle erfolgten Arbeitsschritte 
 
-7. Website (`_quarto.yml`, `index.qmd`, `02-data-analysis.qmd`, `03-data-exploration.qmd`, `04-about.qmd`, `styles.css`)
+7. Website (`_quarto.yml`, `index.qmd`, `02-data-analysis.qmd`, `03-data-exploration.qmd`, `04-about.qmd`, `styles.css`, `theme.scss`)
+
+Die Grafiken der Website schreibt `current.ipynb` (Abschnitt 14) als Dateien in den Ordner `grafiken/`; der Ordner `js/` enthält die Grafik-Bibliothek Vega-Lite (BSD-3-Lizenz) und ein kleines Skript, das die Grafiken zeichnet.
 
 Aufbau wie im Beispielprojekt des Kurses (Quarto). Lokal ansehen mit `quarto preview` im Hauptordner.
 

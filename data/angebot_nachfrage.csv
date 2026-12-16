@@ -1,0 +1,3 @@
+typ,strecken,fluggaeste_pct,sitze_pct,fluege_pct,auslastung_2019_pct,auslastung_2024_pct,delta_auslastung_pp,median_delta_je_strecke_pp,einordnung_3pp,einordnung_5pp,einordnung_10pp,ergebnis
+mit Drehkreuz,24,-33.42692260341036,-37.799767122517935,-35.45007966011684,70.56337487346921,75.52417088323608,4.960796009766867,5.230965791399522,Angebot stärker zurück als die Fluggäste,etwa gleich stark zurück,etwa gleich stark zurück,nicht eindeutig
+ohne Drehkreuz,8,-76.36002903184045,-73.14353753557073,-73.0580673275956,69.96646293493143,61.58685845975731,-8.37960447517412,-7.693653905400449,Fluggäste stärker zurück als das Angebot,Fluggäste stärker zurück als das Angebot,etwa gleich stark zurück,nicht eindeutig

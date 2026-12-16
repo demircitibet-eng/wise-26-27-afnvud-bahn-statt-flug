@@ -5,6 +5,9 @@ project:
     - 02-data-analysis.qmd
     - 03-data-exploration.qmd
     - 04-about.qmd
+  resources:
+    - js/
+    - grafiken/
 
 website:
   title: "Bahn statt Flugzeug?"
@@ -40,7 +43,9 @@ website:
 format:
   html:
     lang: de
-    theme: cosmo
+    theme: [cosmo, theme.scss]
+    title-block-banner: "#eef3f8"
+    title-block-banner-color: "#243447"
     toc: true
     toc-depth: 2
     toc-title: "Auf dieser Seite"

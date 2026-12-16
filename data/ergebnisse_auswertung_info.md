@@ -1,6 +1,6 @@
 # ergebnisse_auswertung.csv
 
-Erstellt am 10.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 10.3. Regeln festgelegt am 10.12.2026, vor der Berechnung der Bahnfahrzeiten (siehe Abschnitt 10).
+Erstellt am 16.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 10.3. Regeln festgelegt am 10.12.2026, vor der Berechnung der Bahnfahrzeiten (siehe Abschnitt 10).
 
 ## Bericht
 - Entscheidung nach der vorab festgelegten Regel: nicht gestützt

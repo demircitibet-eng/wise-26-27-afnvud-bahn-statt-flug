@@ -1,6 +1,6 @@
 # modell_theil_sen.csv und modell_validierung.csv
 
-Erstellt am 10.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 12.
+Erstellt am 16.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 12.
 
 ## Methode
 - Gerade nach Theil-Sen (`scipy.stats.theilslopes`): Veränderung 2019 → 2024 in % gegen Bahnfahrzeit 2024 in Stunden.

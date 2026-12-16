@@ -1,10 +1,90 @@
 ---
-title: "Einleitung"
-subtitle: "Bahn statt Flugzeug? Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit"
+title: "Verlieren Flugstrecken mit schneller Bahn mehr Fluggäste?"
+subtitle: "Kaum. Viel deutlicher ist ein anderer Unterschied: Strecken von und nach Frankfurt oder München verloren viel weniger Fluggäste als die übrigen."
 ---
 
-::: {.callout-note}
-Diese Seite ist im Aufbau. Den aktuellen Stand der Analyse zeigt das Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) im Repository.
+[Stand: Dezember 2026 · Daten: Eurostat, Fahrpläne der Deutschen Bahn und von DELFI]{.stand}
+
+::: {.kacheln}
+::: {.kachel}
+[−49 %]{.zahl}
+[weniger Fluggäste auf innerdeutschen Strecken 2024 als 2019 (22,9 → 11,8 Mio.)]{.text}
+:::
+::: {.kachel}
+[−25 %]{.zahl .klein .drehkreuz}
+[Strecken von oder nach Frankfurt oder München (Median je Strecke, 24 Strecken)]{.text}
+[−79 %]{.zahl .klein .uebrig .zweite}
+[alle übrigen Strecken (Median je Strecke, 8 Strecken)]{.text}
+:::
+::: {.kachel}
+[11 %]{.zahl}
+[der Fluggäste 2024 träfe ein Verbot bei Bahnfahrt unter 2,5 Stunden (Fahrplan 2024); mit allen Bedingungen wie in Frankreich 6 % (Fahrplan 2027)]{.text}
+:::
 :::
 
-<!-- Vorgabe laut Beispielprojekt (Stand 16.12.2026): Thema vorstellen und begründen, warum es wichtig ist (Problem, praktischer Bedarf oder Forschungslücke). Eine fokussierte Forschungsfrage und ein Ziel nennen; klar machen, was die Daten beantworten können und was nicht. Mit einem kurzen Überblick über das Projekt enden. -->
+```{=html}
+<figure class="grafik" aria-labelledby="karte-titel">
+<p class="g-titel" id="karte-titel">Innerdeutsche Flugstrecken 2019 und 2024</p>
+<p class="g-unter">Grau: Fluggäste 2019. Darüber farbig: Fluggäste 2024, gleiche Linienbreite je Fluggast. Wählen Sie oben einen Flughafen oder eine Gruppe; oben links in der Karte steht die Summe der Auswahl.</p>
+<div class="vl-grafik" data-src="grafiken/karte_strecken.json"></div>
+<p class="g-text">Wo die farbige Linie viel schmaler ist als die graue, hat die Strecke viel verloren. Übrig geblieben sind vor allem die Strecken von und nach Frankfurt und München (blau).</p>
+<figcaption>39 Strecken mit 99,8 % der Fluggäste 2024; Strecken ohne Meldung 2024 zählen dort als 0. Daten: Eurostat (avia_par_de), Fluggäste je Strecke; Flughafen-Koordinaten: OurAirports; Umriss: Natural Earth.</figcaption>
+</figure>
+```
+
+## Worum es geht
+
+Zwischen 2019 und 2024 hat sich die Zahl der Fluggäste auf innerdeutschen Strecken fast halbiert. Das Deutsche Zentrum für Luft- und Raumfahrt kommt für den Inlandsluftverkehr auf einen ähnlichen Rückgang von 51 % (DLR 2025). Gleichzeitig wird diskutiert, ob die Bahn Inlandsflüge ersetzen kann. Frankreich verbietet seit Mai 2023 Inlandsflüge, wenn eine direkte Bahnverbindung dieselbe Strecke in weniger als 2,5 Stunden schafft (Décret n° 2023-385). Betroffen waren damit nur drei Strecken ab Paris-Orly (Ministère de la Transition écologique 2023).
+
+Für Deutschland gibt es dazu bereits Studien. Reiter u. a. (2022) schätzen für 87 Flugkorridore, wie viel CO₂ ein Ersatz durch die Bahn sparen würde, und Bruno u. a. (2025) rechnen Verbotsschwellen von 2,5 bis 6,5 Stunden durch. Oesingmann und Ennen (2025) finden für 2002 bis 2019, dass schnellere Bahnverbindungen die Zahl der Fluggäste senken. Wozny (2025) findet dagegen für die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt. **Dieses Projekt schaut, was zwischen 2019 und 2024 tatsächlich passiert ist – Strecke für Strecke.**
+
+## Frage und Ziel
+
+1. **Verloren Flugstrecken mit schneller Bahnverbindung mehr Fluggäste als Strecken mit langsamer Bahn?**
+2. **Wenn nicht die Bahn: Lag der Rückgang eher an weniger Angebot oder an weniger Nachfrage?**
+3. **Wie viel Inlandsflugverkehr träfe eine Regel wie in Frankreich?**
+
+Dafür wurden die Fluggäste, Flüge und Sitzplätze jeder Inlandsstrecke von 2019 bis 2024 mit der schnellsten Bahnfahrt auf derselben Strecke verglichen. Die Bahnfahrzeiten wurden selbst aus den Fahrplänen berechnet.
+
+::: {.grenzen}
+**Was die Daten zeigen können – und was nicht**
+
+- Sie zeigen, ob Bahnfahrzeit und Rückgang **zusammenhängen**, aber nicht, ob die Bahn den Rückgang **verursacht** hat.
+- Es sind Jahreswerte je Strecke, keine einzelnen Reisen. Wer in Frankfurt oder München in einen Auslandsflug umsteigt, ist nicht getrennt erkennbar.
+- Die Bahnfahrzeit ist die schnellste Verbindung laut Fahrplan, ohne Preis, Takt, Pünktlichkeit und Weg zum Flughafen.
+:::
+
+## So ist die Seite aufgebaut
+
+::: {.karten}
+[**Daten**<span>Woher die Zahlen kommen, welche Größen es gibt und wie die Bahnfahrzeiten berechnet wurden.</span>](02-data-analysis.qmd){.karte}
+
+[**Datenexploration**<span>Die Antworten auf die drei Fragen in drei Grafiken – mit Regler zum Ausprobieren.</span>](03-data-exploration.qmd){.karte}
+
+[**Über das Projekt**<span>Wer, wo, wann – und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
+:::
+
+## Literatur
+
+::: {.literatur}
+Bruno, F., Maghrour Zefreh, M., Fröidh, O. & Cats, O. (2025). Replacing short-haul flights with train travel: Exploring impacts, capacity requirements and policy implications. *Transport Policy*, 171, 326–343.
+
+Décret n° 2023-385 du 22 mai 2023 précisant les conditions d'application de l'interdiction des services réguliers de transport aérien public de passagers intérieurs dont le trajet est également assuré par voie ferrée en moins de deux heures trente. *Journal officiel* vom 23.05.2023, Text Nr. 9.
+
+DLR – Deutsches Zentrum für Luft- und Raumfahrt (2025). *Executive Summary* des Berichts im Auftrag des BMDV zu Luftverkehr und Standortkosten in Deutschland (Kölker, K., Oesingmann, K., Plesch, D., Timmer, M. & Wozny, F.). Berlin, 20.03.2025.
+
+Ministère de la Transition écologique (2023). Clément Beaune salue la publication du décret qui rend effective l'interdiction des lignes aériennes en cas d'alternative de moins de 2h30 en train. Pressemitteilung, 23.05.2023.
+
+Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy* (online 17.07.2025). Frei zugänglich: <https://elib.dlr.de/215637>
+
+Reiter, V., Voltes-Dorta, A. & Suau-Sánchez, P. (2022). The substitution of short-haul flights with rail services in German air travel markets: A quantitative analysis. *Case Studies on Transport Policy*, 10(4), 2025–2043. <https://doi.org/10.1016/j.cstp.2022.09.001>
+
+Wozny, F. (2025). The impact of reduced railway travel time on air passenger numbers: A synthetic control group approach. *Transportation Research Procedia*, 86, 345–352. <https://doi.org/10.1016/j.trpro.2025.04.044>
+:::
+
+```{=html}
+<script src="js/vega.min.js"></script>
+<script src="js/vega-lite.min.js"></script>
+<script src="js/vega-embed.min.js"></script>
+<script src="js/grafiken.js"></script>
+```

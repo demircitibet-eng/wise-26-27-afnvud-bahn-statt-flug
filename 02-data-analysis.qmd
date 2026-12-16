@@ -1,9 +1,75 @@
 ---
 title: "Daten"
+subtitle: "Fluggäste je Strecke von Eurostat, Bahnfahrzeiten selbst aus den Fahrplänen berechnet."
 ---
 
-::: {.callout-note}
-Diese Seite ist im Aufbau. Den aktuellen Stand der Analyse zeigt das Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) im Repository.
+::: {.kurz}
+[Kurz gesagt]{.kurz-titel}
+Zwei Datenquellen, eine Einheit: die **Strecke zwischen zwei deutschen Flughäfen**. Für jede Strecke gibt es Fluggäste, Flüge und Sitzplätze 2019 bis 2024 und die schnellste Bahnfahrt zwischen den beiden Städten.
 :::
 
-<!-- Vorgabe laut Beispielprojekt (Stand 16.12.2026): Datenquelle beschreiben und zitieren, zeitlicher und räumlicher Umfang, Beobachtungseinheit, Variablen für die Forschungsfrage. Wichtige Aufbereitungsschritte und Grenzen zusammenfassen, auch wie sie die möglichen Schlussfolgerungen beeinflussen. Hier auch: Quellen- und Lizenztabelle wie im README. -->
+## Fluggäste, Flüge und Sitzplätze
+
+- **Quelle:** Eurostat, Datensatz `avia_par_de` (Luftverkehr zwischen deutschen Flughäfen und ihren Partnerflughäfen, Jahreswerte), abgerufen am 09.12.2026.
+- **Zeitraum und Gebiet:** 2019 bis 2024, alle 48 innerdeutschen Strecken.
+- **Beobachtungseinheit:** eine Strecke zwischen zwei Flughäfen, beide Richtungen zusammen.
+- **Aufbereitung:** Die Berliner Flughäfen (Tegel, Schönefeld, BER) sind zusammengefasst. Je Strecke zählt die Meldung eines Flughafens, damit niemand doppelt gezählt wird.
+- **Auswahl:** 39 Strecken mit 99,8 % aller Fluggäste 2024. Davon haben 32 vollständige Daten für 2019 und 2024; für 7 Strecken gibt es 2024 keine Meldung.
+
+## Bahnfahrzeiten: selbst berechnet
+
+Eine fertige Tabelle mit Bahnfahrzeiten zwischen den Flughafenstädten gibt es nicht. Deshalb wurde sie aus den Fahrplänen berechnet:
+
+::: {.schritte}
+::: {.schritt}
+**Fahrplan laden**
+Soll-Fahrplan der Deutschen Bahn vom Juli 2024
+:::
+::: {.schritt}
+**Tage festlegen**
+Di 2. bis Do 4. Juli 2024, Abfahrt 6 bis 20 Uhr
+:::
+::: {.schritt}
+**Verbindungen suchen**
+eigene Suche in Python, höchstens 3 Umstiege, 7 Minuten Umsteigezeit
+:::
+::: {.schritt}
+**Schnellste wählen**
+schnellste Fahrt je Richtung, beide Richtungen gemittelt
+:::
+:::
+
+Die Regeln wurden festgelegt, bevor die Ergebnisse bekannt waren. Zur Kontrolle wurden die Zeiten mit dem Fahrplan 2027 verglichen. Für die Flughafenbahnhöfe Frankfurt und München fehlen Daten 2024; dort wurde die Zeit aus dem Fahrplan 2027 übertragen.
+
+## Größen in der Auswertung
+
+| Größe | Bedeutung | Einheit | Herkunft |
+|---|---|---|---|
+| Fluggäste | beförderte Passagiere zwischen den beiden Flughäfen, beide Richtungen | Personen je Jahr | Eurostat |
+| Flüge, Sitzplätze | Passagierflüge und angebotene Sitzplätze | Anzahl je Jahr | Eurostat |
+| Veränderung 2019 → 2024 | Fluggäste 2024 im Verhältnis zu 2019, minus 1 | % | eigene Berechnung |
+| Median je Gruppe | Veränderung der mittleren Strecke einer Gruppe (jede Strecke zählt gleich) | % | eigene Berechnung |
+| Summe je Gruppe | Veränderung aller Fluggäste einer Gruppe zusammen (große Strecken zählen stärker) | % | eigene Berechnung |
+| Auslastung | Fluggäste geteilt durch Sitzplätze | % | eigene Berechnung |
+| Bahnfahrzeit 2024 | schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Mittel beider Richtungen | Minuten | eigene Berechnung |
+| Streckentyp | Frankfurt oder München ist ein Endpunkt (ja / nein) | – | eigene Einteilung |
+| Betroffener Anteil | Fluggäste 2024 auf Strecken unter der Schwelle, geteilt durch alle Fluggäste 2024 | % | eigene Berechnung |
+
+## Quellen und Lizenzen
+
+| Daten | Quelle | Lizenz |
+|---|---|---|
+| Fluggäste, Flüge, Sitzplätze | Eurostat, `avia_par_de` | Weiterverwendung mit Quellenangabe; Daten verändert, Eurostat ist für die Ergebnisse nicht verantwortlich |
+| Fahrplan Juli 2024 | „deutsche-bahn-data“ (P. Brömmel), Soll-Daten der Deutschen Bahn | CC BY 4.0 |
+| Fahrplan 2027 | gtfs.de, Daten von DELFI e. V. | CC BY 4.0; © OpenStreetMap contributors (ODbL) |
+| Bahnhöfe 2019 | db-fv-gtfs, DB-Fahrplan-API (DB Vertrieb GmbH) | CC BY 4.0 |
+| Flughafen-Koordinaten | OurAirports | gemeinfrei |
+| Umriss Deutschland (Karte) | Natural Earth, über das Paket world-atlas | gemeinfrei |
+
+::: {.grenzen}
+**Grenzen der Daten**
+
+- Jahreswerte je Strecke: Saison, Preise und Umsteiger lassen sich nicht trennen.
+- Die Bahnfahrzeit ist die Fahrplanzeit, nicht die tatsächliche Reisezeit mit Verspätungen.
+- 2020 wechselte Berlin von Tegel zum BER. Für zwei Berliner Strecken ist die Zeitreihe deshalb in diesem Jahr unterbrochen; sie fehlen in der Erholungskurve.
+:::

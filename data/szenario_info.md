@@ -1,6 +1,6 @@
 # Szenario „Schwelle s“
 
-Erstellt am 10.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 11. Zählrechnung, kein Verhaltensmodell.
+Erstellt am 16.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 11. Zählrechnung, kein Verhaltensmodell.
 
 ## Bezugsgröße
 Gesamter innerdeutscher Verkehr 2024 laut Eurostat `avia_par_de` (alle 48 Strecken, Abschnitt 6): 11.782.176 Passagiere, 112.985 Flüge, 16.037.152 Sitzplätze, 4.978.964.546 Personenkilometer.
