@@ -119,6 +119,12 @@
 - **Why:** Die Vorlage sieht im Archiv Arbeitsschritte vor, „auch wenn sie zu keinen Ergebnissen geführt haben“. Beide Ansätze wurden am 10.12.2026 gebaut und ersetzt (A: d726cf4 → 859f6c7, B: 026592d → 3757b8e); ohne Archiv wären sie nur in der Git-Historie sichtbar.
 - **Result:** 23 Zellen (7 Code). Keine neuen Rechnungen; die Gründe stammen aus den Einträgen vom 10.12.2026 in dieser Datei.
 
+## 16.12.2026 – Playground: Hinweis, wo ausprobiert wurde
+
+- **What:** `playground.ipynb`: kurzer Hinweis und Tabelle „Was ausprobiert wurde und wo es steht“ (acht Versuche in `current.ipynb`, je mit Abschnitt und Ergebnis: Mini-Fahrplan 7.5, zweite Rechnung und Umsteigezeit 7.6, ausgedachte Beispiele 9.3, Teilrechnungen 10.3, Lesarten der Regel 11.3, Modellvergleich 12.2, Was-wäre-wenn 12.3).
+- **Why:** Ausprobiert wurde direkt in `current.ipynb`, damit jeder Versuch neben der Rechnung steht, die er prüft, und bei „Run All“ mitläuft. Ein leerer Playground hätte das nicht gezeigt.
+- **Result:** Keine neuen Rechnungen; alle Zahlen aus dem Lauf vom 16.12.2026.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
