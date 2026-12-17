@@ -191,3 +191,47 @@ details.pruefungen p { font-size: .9rem; color: #5f6b76; }
 .fp-zug { font-size: .9rem; color: #5f6b76; text-align: right; }
 .fp-umstieg { font-style: italic; }
 .fp-ziel { font-weight: 700; color: #1d6b72; }
+
+/* Grafik in Schritten (Datenexploration, Abschnitt 1) */
+.schritt-leiste { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .5rem 0 .4rem; }
+.schritt-knopf { display: inline-flex; align-items: center; gap: .45rem; padding: .3rem .85rem .3rem .35rem; border: 1px solid #c9d1d9; border-radius: 999px; background: #fff; color: #243447; font-size: .92rem; line-height: 1.2; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+.schritt-knopf:hover { border-color: #1d6b72; }
+.schritt-nr { display: inline-grid; place-items: center; width: 1.45rem; height: 1.45rem; border-radius: 50%; background: #e7ecf0; font-weight: 700; font-size: .82rem; }
+.schritt-knopf.erledigt .schritt-nr { background: #cfe3e5; color: #1d6b72; }
+.schritt-knopf.aktiv { background: #1d6b72; border-color: #1d6b72; color: #fff; }
+.schritt-knopf.aktiv .schritt-nr { background: #fff; color: #1d6b72; }
+.schritt-weiter { margin-left: auto; padding: .38rem 1rem; border: 0; border-radius: 999px; background: #243447; color: #fff; font-weight: 600; font-size: .92rem; cursor: pointer; }
+.schritt-weiter:hover { background: #1d6b72; }
+.schritt-knopf:focus-visible, .schritt-weiter:focus-visible { outline: 3px solid #f2b84b; outline-offset: 2px; }
+.schritt-text { min-height: 4.6em; margin: .5rem 0 .2rem; padding: .7rem 1rem; background: #f4f7f8; border-radius: 8px; font-size: .97rem; line-height: 1.5; }
+
+/* Gruppe im Text: farbiger Punkt wie in den Grafiken, Text bleibt in Textfarbe */
+.fm::before, .ue::before { content: ""; display: inline-block; width: .6em; height: .6em; margin-right: .3em; border-radius: 50%; vertical-align: .06em; }
+.fm::before { background: #257de0; }
+.ue::before { background: #f47230; }
+
+/* Datenweg (Seite Daten) */
+.datenweg { margin: 1.6rem 0 2rem; }
+.dw-spalten { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.dw-strang { padding: 1rem 1.1rem 1.1rem; border-radius: 12px; border: 1px solid #dfe4e9; background: #fff; }
+.dw-kopf { display: flex; align-items: center; gap: .5rem; margin: 0 0 .8rem; font-weight: 700; color: #243447; }
+.dw-kopf svg { width: 26px; height: 14px; flex: none; }
+.dw-kopf .dw-quelle { font-weight: 400; color: #5f6b76; font-size: .88rem; }
+.dw-trichter { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; justify-items: center; }
+.dw-trichter li { width: var(--b); box-sizing: border-box; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .7rem; padding: .5rem .8rem; border-radius: 8px; background: var(--f); color: #fff; margin: 0; }
+.dw-zahl { font-size: 1.6rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.dw-trichter li span:last-child { font-size: .86rem; line-height: 1.3; }
+.dw-kette { list-style: none; margin: 0; padding: 0 0 0 1.4rem; position: relative; }
+.dw-kette::before { content: ""; position: absolute; left: .42rem; top: .6rem; bottom: .6rem; width: 3px; background: #1d6b72; border-radius: 2px; }
+.dw-kette li { position: relative; margin: 0 0 .65rem; font-size: .9rem; line-height: 1.35; }
+.dw-kette li:last-child { margin-bottom: 0; }
+.dw-kette li::before { content: ""; position: absolute; left: calc(-1.4rem + .42rem + 1.5px - 6px); top: .2rem; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 3px solid #1d6b72; box-sizing: border-box; }
+.dw-kette b { display: block; color: #243447; }
+.dw-notiz { margin: .8rem 0 0; font-size: .82rem; color: #5f6b76; }
+.dw-ziel { position: relative; margin-top: 1.6rem; padding: .8rem 1rem; border-radius: 10px; background: #243447; color: #fff; text-align: center; font-size: .95rem; }
+.dw-ziel::before, .dw-ziel::after { content: "↓"; position: absolute; top: -1.45rem; font-size: 1.1rem; color: #5f6b76; }
+.dw-ziel::before { left: 25%; }
+.dw-ziel::after { left: 75%; }
+.dw-ziel p { margin: 0; }
+.dw-ziel a { color: #fff; text-decoration: underline; }
+.datenweg > .g-titel { font-weight: 700; font-size: 1.12rem; color: #243447; margin: 0 0 .8rem; }

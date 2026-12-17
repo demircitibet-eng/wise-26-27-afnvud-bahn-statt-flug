@@ -45,6 +45,47 @@
     el.insertAdjacentElement("afterend", zeile);
   }
 
+  // Grafik in Schritten (usermeta.schritte): Knöpfe über der Grafik setzen den Parameter "schritt",
+  // darunter steht der Satz zum aktuellen Schritt.
+  function schritte(el, liste, view) {
+    var leiste = document.createElement("div");
+    leiste.className = "schritt-leiste";
+    leiste.setAttribute("role", "group");
+    leiste.setAttribute("aria-label", "Schritte der Grafik");
+    var satz = document.createElement("p");
+    satz.className = "schritt-text";
+    satz.setAttribute("aria-live", "polite");
+    var aktuell = 0;
+    var knoepfe = liste.map(function (s, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "schritt-knopf";
+      b.innerHTML = '<span class="schritt-nr">' + (i + 1) + "</span>" + s.name;
+      b.addEventListener("click", function () { setze(i); });
+      leiste.appendChild(b);
+      return b;
+    });
+    var weiter = document.createElement("button");
+    weiter.type = "button";
+    weiter.className = "schritt-weiter";
+    weiter.addEventListener("click", function () { setze(aktuell < liste.length - 1 ? aktuell + 1 : 0); });
+    leiste.appendChild(weiter);
+    function setze(i) {
+      aktuell = i;
+      view.signal("schritt", i + 1).runAsync();
+      knoepfe.forEach(function (b, j) {
+        b.classList.toggle("aktiv", j === i);
+        b.classList.toggle("erledigt", j < i);
+        b.setAttribute("aria-pressed", j === i ? "true" : "false");
+      });
+      if (liste[i].html) satz.innerHTML = liste[i].html; else satz.textContent = liste[i].text;
+      weiter.textContent = i < liste.length - 1 ? "Weiter →" : "Von vorn ↺";
+    }
+    el.insertAdjacentElement("beforebegin", leiste);
+    el.insertAdjacentElement("afterend", satz);
+    setze(0);
+  }
+
   document.querySelectorAll(".vl-grafik").forEach(function (el) {
     fetch(el.dataset.src)
       .then(function (r) { return r.json(); })
@@ -56,9 +97,11 @@
           });
         }
         var optionen = { actions: false, renderer: "svg", formatLocale: deutsch };
+        var view = null;
         // Ist die Grafik breiter als der Platz (z. B. auf dem Handy), Breiten verkleinern und neu zeichnen (höchstens 3-mal).
         function zeichnen(versuch) {
           return vegaEmbed(el, spec, optionen).then(function (ergebnis) {
+            view = ergebnis.view;
             var zuviel = el.scrollWidth - el.clientWidth;
             if (spec.vconcat && zuviel > 0 && versuch < 3) {
               ergebnis.finalize();
@@ -70,6 +113,7 @@
         return zeichnen(0).then(function () {
           if (spec.usermeta && spec.usermeta.tabelle) tabelle(el, spec.usermeta.tabelle);
           if (spec.usermeta && spec.usermeta.breitenlegende) breitenlegende(el, spec.usermeta.breitenlegende);   // steht dann direkt unter der Grafik, vor der Tabelle
+          if (spec.usermeta && spec.usermeta.schritte && view) schritte(el, spec.usermeta.schritte, view);   // Satz direkt unter der Grafik
           // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.
           // Grafiken mit "container"-Breite passen sich beim Ereignis "resize" an (sonst Scrollbalken unter der Grafik).
           setTimeout(function () { window.dispatchEvent(new Event("resize")); }, 250);

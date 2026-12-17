@@ -163,6 +163,12 @@
 - **Why:** Strenge Durchsicht am 17.12.: „Nein“ war zu stark, weil die Richtung des Zusammenhangs an Frankfurt und München hängt. Die eigene Fahrzeitberechnung war auf der Website schwer nachzuvollziehen, Entscheidungsregel und Robustheitsprüfungen standen nur im Notebook, und „vorab“ war an einigen Stellen zu stark formuliert.
 - **Result:** Keine neue Rechnung; alle Zahlen stammen aus vorhandenen Notebook-Ausgaben (Abschnitte 6, 7, 9, 10 und 12). Nur `grafiken/streudiagramm.json` ändert sich. Lokal mit Quarto 1.6 und Chrome geprüft: Beschriftungen im Streudiagramm überlappen nicht, Tabelle und Beispiel sind lesbar, kein waagerechtes Scrollen.
 
+## 17.12.2026 – Optik Paket 1: Grafik in drei Schritten, Datenweg, Punktraster, Beschriftung in den Grafiken
+
+- **What:** Datenexploration: Das Streudiagramm (`current.ipynb` 14.2) läuft jetzt in drei Schritten mit Knöpfen über der Grafik: **Erwartung** (zwei graue Felder: schnelle Bahn und viel verloren, langsame Bahn und wenig verloren), **Wirklichkeit** (Punkte grau, Zahl der Strecken je Ecke) und **Erklärung** (Gruppenfarben, Median je Gruppe, Streckennamen). Ein Satz unter der Grafik wechselt mit dem Schritt. Neu ist auch ein Punktraster für die Teilfrage (14.3, `grafiken/punktraster.json`): 100 Kästchen für alle Fluggäste 2024, 6 betroffen wie in Frankreich, 11 bei reiner Fahrzeit. In der Kurve Angebot und Fluggäste (14.4) sind die Corona-Jahre hinterlegt und die Linien am Ende beschriftet, statt einer Farblegende. Gruppen im Text haben einen farbigen Punkt wie in den Grafiken. Daten: Schema „Woher die Zahlen kommen“ mit Trichter 48 → 39 → 32 Strecken und dem Rechenweg der Bahnfahrzeit. `js/grafiken.js` zeichnet die Schritt-Knöpfe aus `usermeta.schritte`.
+- **Why:** Rückmeldung 17.12.: Beim Streudiagramm fehlte das Gegenstück zur markierten Ecke (lange Bahnfahrt, wenig verloren). Außerdem soll die Website nicht nur inhaltlich, sondern auch in der Darstellung verständlicher werden (Optik-Brainstorm, Paket 1).
+- **Result:** Keine neue Rechnung. Ecken als Lesehilfe (Grenzen 2,5 h, 4,5 h, −50 %): links unten keine Strecke, rechts oben 6 (alle von oder nach München), links oben 5 (alle Frankfurt/München), rechts unten 5 (4 davon übrige Strecken). Punktraster aus der Szenario-Kurve bei 150 Minuten (11,1 % und 6,2 %, gerundet). Lokal mit Quarto 1.6 und Chrome geprüft: alle drei Schritte, keine Fehlermeldungen in der Konsole, kein waagerechtes Scrollen.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
