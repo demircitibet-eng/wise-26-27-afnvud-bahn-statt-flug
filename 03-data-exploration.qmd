@@ -15,6 +15,15 @@ title-block-banner: false
 <svg class="fahrt-zug" viewBox="0 0 46 14" aria-hidden="true" focusable="false"><path d="M2 1 H36 C40 1 44 5 45 11 H2 Q0 11 0 9 V3 Q0 1 2 1 Z" fill="#1d6b72"/><g fill="#fff" opacity=".9"><rect x="4" y="3.5" width="6" height="3" rx="1"/><rect x="12" y="3.5" width="6" height="3" rx="1"/><rect x="20" y="3.5" width="6" height="3" rx="1"/><rect x="28" y="3.5" width="6" height="3" rx="1"/><path d="M36 3.5 C38.5 3.5 40.5 5 41.5 6.5 H36 Z"/></g><g fill="#243447"><circle cx="8" cy="12.3" r="1.5"/><circle cx="37" cy="12.3" r="1.5"/></g></svg>
 <svg class="fahrt-flugzeug" viewBox="-44 -20 84 34" aria-hidden="true" focusable="false"><g fill="#243447"><path d="M-34 -2 C-34 -6 -28 -7 -20 -7 H22 C30 -7 36 -3 38 0 C36 3 30 4 22 4 H-26 C-31 4 -34 2 -34 -2 Z"/><path d="M-31 -5 L-38 -19 L-30 -19 L-19 -6 Z"/><path d="M-8 1 L9 1 L-3 13 L-13 13 Z" fill="#3b4e63"/></g></svg>
 </nav>
+<script>
+(function () {
+  var leiste = document.currentScript.previousElementSibling;
+  if (!leiste || leiste.classList.contains("halt-1")) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  leiste.classList.add("anfahrt");
+  setTimeout(function () { requestAnimationFrame(function () { leiste.classList.remove("anfahrt"); }); }, 350);
+})();
+</script>
 ```
 
 ```{=html}
@@ -106,7 +115,7 @@ Auch die Auslastung, also der Anteil besetzter Sitze, ändert daran wenig. Sie s
 ```{=html}
 <figure class="grafik" aria-labelledby="g3-titel">
 <p class="g-titel" id="g3-titel">Anteil der Fluggäste 2024 auf Strecken, die ein Verbot treffen würde</p>
-<p class="g-unter">Wählen Sie die Regel und verschieben Sie den Regler: Ab welcher Bahnfahrzeit soll ein Flug verboten sein? Darunter erscheinen die betroffenen Strecken.</p>
+<p class="g-unter">So funktioniert die Grafik: Oben wählen Sie die Regel, „nur Fahrzeit“ oder „wie in Frankreich“. Mit dem Regler legen Sie fest, bis zu welcher Bahnfahrzeit Flüge verboten wären. Die Kurve zeigt, welcher Anteil der Fluggäste 2024 dann betroffen wäre; darunter stehen die betroffenen Strecken.</p>
 <div class="vl-grafik" data-src="grafiken/szenario.json"></div>
 <p class="g-text">Bei 2,5 Stunden wie in Frankreich wären 11 % der Fluggäste betroffen (5 Strecken), mit allen französischen Bedingungen nur 6 % (3 Strecken). Erst ab etwa 4 Stunden Bahnfahrt wäre mehr als die Hälfte betroffen.</p>
 <figcaption>Anteil an allen Fluggästen 2024 auf den 48 Inlandsstrecken. „Nur Fahrzeit“: schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Fahrplan Juli 2024. „Wie in Frankreich“: alle Bedingungen der französischen Regel (siehe oben), Fahrplan 2027. Daten: Eurostat (avia_par_de); Fahrpläne: Deutsche Bahn, gtfs.de/DELFI.</figcaption>

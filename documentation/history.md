@@ -151,6 +151,12 @@
 - **Why:** Rückmeldung 17.12.: Die Kacheln „2,5 Std.“ und „3 Strecken“ machten Frankreich zum Aufhänger, obwohl es nur die Teilfrage ist; Besucher sollen beim Öffnen angesprochen werden (ansprechend, nicht kindisch); die Seiten sollen als zusammenhängender Weg erlebbar sein. Bewusst kein Klick-Vorschaltbild (Inhalt sofort sichtbar, barrierearm). Zug und Flugzeug enden gleichauf, damit die Szene nichts über das Ergebnis aussagt. Wer „Bewegung reduzieren“ eingestellt hat, sieht keine Animation und keinen Übergang.
 - **Result:** Keine neue Rechnung; Bahnfahrzeiten der Kachel aus `data/bahnfahrzeiten_2024.csv` geprüft (39 Strecken, 60 bis 377 Minuten). Lokal mit Quarto 1.6 und Chrome geprüft: je Seite genau eine Hauptüberschrift, alle Grafiken ohne Scrollbalken, „Nächster Halt“ führt jeweils zur richtigen Seite, Seitenwechsel mit gleitendem Zug funktioniert. In Firefox läuft der Seitenwechsel ohne Übergang.
 
+## 17.12.2026 – Kleinigkeiten: Legende unter der Karte, Anfahrt in der Streckenleiste, Hinweis beim Szenario
+
+- **What:** Legende der Linienbreite (0,5 / 1 / 2 Mio. Fluggäste) steht nicht mehr im Kartenbild, sondern als Zeile unter der Karte: `current.ipynb` 14.1 gibt sie in `usermeta.breitenlegende` mit (gleiche Breitenformel wie die Linien), `speichern()` behält weitere `usermeta`-Angaben, `js/grafiken.js` zeichnet die Zeile. Streckenleiste: Statt Seitenübergang mit wandernden Elementen starten Zug und Flugzeug auf jeder Seite bei „Einleitung“ und fahren bis zum aktuellen Halt (kleines Skript direkt unter der Leiste, Fahrzeit 0,9 / 1,3 / 1,6 s); die neue Seite blendet weiter weich über. Datenexploration: klarerer Hinweis über dem Szenario („So funktioniert die Grafik: …“).
+- **Why:** Rückmeldung 17.12.: Die Legende wirkte wie ein Teil der Deutschlandkarte. Beim Klick auf „Nächster Halt“ am Seitenende kamen Zug und Flugzeug von oben ins Bild, weil die Leiste auf der alten Seite schon aus dem Bild gescrollt war; gewünscht war, dass sie bei „Einleitung“ starten und zum neuen Halt fahren. Der alte Hinweis beim Szenario war erst beim zweiten Lesen klar.
+- **Result:** Keine neue Rechnung; die übrigen drei Grafik-Dateien sind unverändert. Lokal geprüft: Legende unter der Karte; nach Klick ganz unten auf „Nächster Halt“ startet der Zug auf der neuen Seite bei „Einleitung“ und fährt bis „Daten“ bzw. „Datenexploration“; mit „Bewegung reduzieren“ keine Anfahrt.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

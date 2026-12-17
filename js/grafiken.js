@@ -24,6 +24,27 @@
     el.insertAdjacentElement("afterend", details);
   }
 
+  // Legende der Linienbreite (Karte): eine Zeile unter der Grafik, mit denselben Pixelbreiten wie die Linien
+  function breitenlegende(el, l) {
+    var zeile = document.createElement("div");
+    zeile.className = "g-breitenlegende";
+    var titel = document.createElement("span");
+    titel.textContent = l.titel;
+    zeile.appendChild(titel);
+    l.eintraege.forEach(function (e) {
+      var eintrag = document.createElement("span");
+      eintrag.className = "eintrag";
+      var strich = document.createElement("span");
+      strich.className = "strich";
+      strich.style.height = e.px + "px";
+      strich.style.background = l.farbe;
+      eintrag.appendChild(strich);
+      eintrag.appendChild(document.createTextNode(e.text));
+      zeile.appendChild(eintrag);
+    });
+    el.insertAdjacentElement("afterend", zeile);
+  }
+
   document.querySelectorAll(".vl-grafik").forEach(function (el) {
     fetch(el.dataset.src)
       .then(function (r) { return r.json(); })
@@ -48,6 +69,7 @@
         }
         return zeichnen(0).then(function () {
           if (spec.usermeta && spec.usermeta.tabelle) tabelle(el, spec.usermeta.tabelle);
+          if (spec.usermeta && spec.usermeta.breitenlegende) breitenlegende(el, spec.usermeta.breitenlegende);   // steht dann direkt unter der Grafik, vor der Tabelle
           // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.
           // Grafiken mit "container"-Breite passen sich beim Ereignis "resize" an (sonst Scrollbalken unter der Grafik).
           setTimeout(function () { window.dispatchEvent(new Event("resize")); }, 250);

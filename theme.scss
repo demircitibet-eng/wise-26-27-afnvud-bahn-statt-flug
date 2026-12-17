@@ -24,7 +24,7 @@ $headings-color: $navy;
 .fahrt ol { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0; position: relative; }
 .fahrt ol::before, .fahrt ol::after { content: ""; position: absolute; left: 12.5%; top: 5px; height: 3px; border-radius: 2px; }
 .fahrt ol::before { right: 12.5%; background: #d5dbe1; }
-.fahrt ol::after { width: calc((var(--halt) - 1) * 25%); background: #1d6b72; view-transition-name: fahrt-weg; }
+.fahrt ol::after { width: calc((var(--halt) - 1) * 25%); background: #1d6b72; transition: width var(--fahrzeit) cubic-bezier(.45, 0, .2, 1); }
 .fahrt li { position: relative; text-align: center; padding-top: 20px; font-size: .84rem; line-height: 1.25; }
 .fahrt li::before { content: ""; position: absolute; top: 0; left: 50%; width: 13px; height: 13px; margin-left: -6.5px; border-radius: 50%;
   background: #fff; border: 3px solid #b3bcc5; box-sizing: border-box; z-index: 1; }
@@ -32,9 +32,12 @@ $headings-color: $navy;
 .fahrt li a:hover { color: $navy; text-decoration: underline; }
 .fahrt li[aria-current="page"]::before { border-color: #1d6b72; background: #1d6b72; }
 .fahrt li[aria-current="page"] a { color: $navy; font-weight: 700; }
-.fahrt.halt-1 { --halt: 1; } .fahrt.halt-2 { --halt: 2; } .fahrt.halt-3 { --halt: 3; } .fahrt.halt-4 { --halt: 4; }
-.fahrt-zug { position: absolute; top: 19px; width: 40px; height: 12px; left: calc(12.5% + (var(--halt) - 1) * 25% - 20px); view-transition-name: zug; }
-.fahrt-flugzeug { position: absolute; top: 0; width: 26px; height: 11px; left: calc(12.5% + (var(--halt) - 1) * 25% + 8px); view-transition-name: flugzeug; }
+.fahrt.halt-1 { --halt: 1; --fahrzeit: 0s; } .fahrt.halt-2 { --halt: 2; --fahrzeit: .9s; } .fahrt.halt-3 { --halt: 3; --fahrzeit: 1.3s; } .fahrt.halt-4 { --halt: 4; --fahrzeit: 1.6s; }
+.fahrt-zug { position: absolute; top: 19px; width: 40px; height: 12px; left: calc(12.5% + (var(--halt) - 1) * 25% - 20px); transition: left var(--fahrzeit) cubic-bezier(.45, 0, .2, 1); }
+.fahrt-flugzeug { position: absolute; top: 0; width: 26px; height: 11px; left: calc(12.5% + (var(--halt) - 1) * 25% + 8px); transition: left var(--fahrzeit) cubic-bezier(.45, 0, .2, 1); }
+/* Anfahrt: Beim Laden stehen Zug und Flugzeug noch bei „Einleitung“ und fahren dann bis zum aktuellen Halt (Skript direkt unter der Leiste) */
+.fahrt.anfahrt .fahrt-zug { left: calc(12.5% - 20px); } .fahrt.anfahrt .fahrt-flugzeug { left: calc(12.5% + 8px); } .fahrt.anfahrt ol::after { width: 0; }
+.fahrt.anfahrt .fahrt-zug, .fahrt.anfahrt .fahrt-flugzeug, .fahrt.anfahrt ol::after { transition: none; }
 
 /* Seitenkopf der Unterseiten (Station x von 4) */
 .seitenkopf { padding: 1.6rem 1.4rem 1.3rem; margin: 0 0 1.6rem; border-radius: 14px; background: linear-gradient(180deg, #e8eff6 0%, #f4f7fa 100%); }
@@ -43,6 +46,11 @@ $headings-color: $navy;
 .seitenkopf-unter { font-size: 1.12rem; color: $grau; margin: .55rem 0 0; max-width: 44rem; }
 
 /* Knopf „Nächster Halt“ am Seitenende */
+/* Legende der Linienbreite unter der Karte */
+.g-breitenlegende { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .85rem; color: $grau; margin: .4rem 0 .3rem; }
+.g-breitenlegende .eintrag { display: inline-flex; align-items: center; gap: .45rem; }
+.g-breitenlegende .strich { display: inline-block; width: 36px; border-radius: 99px; }
+
 .naechster-halt { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1rem; padding: 1rem 1.3rem; border: 1px solid #dde3ea;
   border-radius: 12px; background: linear-gradient(90deg, #eef3f8 0%, #ffffff 100%); color: $navy; text-decoration: none; }
 .naechster-halt:hover { border-color: #1d6b72; box-shadow: 0 2px 10px rgba(36, 52, 71, .08); color: $navy; }
@@ -55,13 +63,12 @@ $headings-color: $navy;
 .nh-pfeil { margin-left: auto; font-size: 1.5rem; transition: transform .25s ease; }
 .naechster-halt:hover .nh-pfeil { transform: translateX(5px); }
 
-/* Seitenwechsel: Zug, Flugzeug und der gefahrene Weg gleiten zum neuen Halt, der Rest blendet weich über */
+/* Seitenwechsel: die neue Seite blendet weich über; danach fährt der Zug in der Streckenleiste (siehe oben) */
 @view-transition { navigation: auto; }
-::view-transition-group(zug), ::view-transition-group(flugzeug), ::view-transition-group(fahrt-weg) {
-  animation-duration: .8s; animation-timing-function: cubic-bezier(.45, 0, .2, 1); }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
+  .fahrt-zug, .fahrt-flugzeug, .fahrt ol::after { transition: none !important; }
 }
 
 /* Einstieg der Startseite (eigener Kopf statt Titelbanner) */
