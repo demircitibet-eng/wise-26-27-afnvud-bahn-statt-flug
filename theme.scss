@@ -19,6 +19,75 @@ $headings-color: $navy;
 .quarto-title-banner .subtitle { font-size: 1.2rem; color: $grau; max-width: 46rem; margin-top: .6rem; }
 .stand { color: $grau; font-size: .9rem; margin-top: -.5rem; }
 
+/* Streckenleiste: die vier Seiten als Halte einer Strecke; Zug und Flugzeug stehen am aktuellen Halt */
+.fahrt { position: relative; margin: .3rem 0 1.2rem; padding-top: 30px; }
+.fahrt ol { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0; position: relative; }
+.fahrt ol::before, .fahrt ol::after { content: ""; position: absolute; left: 12.5%; top: 5px; height: 3px; border-radius: 2px; }
+.fahrt ol::before { right: 12.5%; background: #d5dbe1; }
+.fahrt ol::after { width: calc((var(--halt) - 1) * 25%); background: #1d6b72; view-transition-name: fahrt-weg; }
+.fahrt li { position: relative; text-align: center; padding-top: 20px; font-size: .84rem; line-height: 1.25; }
+.fahrt li::before { content: ""; position: absolute; top: 0; left: 50%; width: 13px; height: 13px; margin-left: -6.5px; border-radius: 50%;
+  background: #fff; border: 3px solid #b3bcc5; box-sizing: border-box; z-index: 1; }
+.fahrt li a { color: $grau; text-decoration: none; }
+.fahrt li a:hover { color: $navy; text-decoration: underline; }
+.fahrt li[aria-current="page"]::before { border-color: #1d6b72; background: #1d6b72; }
+.fahrt li[aria-current="page"] a { color: $navy; font-weight: 700; }
+.fahrt.halt-1 { --halt: 1; } .fahrt.halt-2 { --halt: 2; } .fahrt.halt-3 { --halt: 3; } .fahrt.halt-4 { --halt: 4; }
+.fahrt-zug { position: absolute; top: 19px; width: 40px; height: 12px; left: calc(12.5% + (var(--halt) - 1) * 25% - 20px); view-transition-name: zug; }
+.fahrt-flugzeug { position: absolute; top: 0; width: 26px; height: 11px; left: calc(12.5% + (var(--halt) - 1) * 25% + 8px); view-transition-name: flugzeug; }
+
+/* Seitenkopf der Unterseiten (Station x von 4) */
+.seitenkopf { padding: 1.6rem 1.4rem 1.3rem; margin: 0 0 1.6rem; border-radius: 14px; background: linear-gradient(180deg, #e8eff6 0%, #f4f7fa 100%); }
+.seitenkopf-ober { text-transform: uppercase; letter-spacing: .09em; font-size: .75rem; color: $grau; margin: 0 0 .4rem; }
+.seitenkopf-titel { font-size: 2.1rem; font-weight: 800; line-height: 1.15; color: $navy; margin: 0; }
+.seitenkopf-unter { font-size: 1.12rem; color: $grau; margin: .55rem 0 0; max-width: 44rem; }
+
+/* Knopf „Nächster Halt“ am Seitenende */
+.naechster-halt { display: flex; align-items: center; gap: 1rem; margin: 2.6rem 0 1rem; padding: 1rem 1.3rem; border: 1px solid #dde3ea;
+  border-radius: 12px; background: linear-gradient(90deg, #eef3f8 0%, #ffffff 100%); color: $navy; text-decoration: none; }
+.naechster-halt:hover { border-color: #1d6b72; box-shadow: 0 2px 10px rgba(36, 52, 71, .08); color: $navy; }
+.naechster-halt .nh-zug { width: 46px; height: 14px; flex: none; transition: transform .25s ease; }
+.naechster-halt:hover .nh-zug { transform: translateX(6px); }
+.nh-text { display: flex; flex-direction: column; }
+.nh-klein { font-size: .74rem; text-transform: uppercase; letter-spacing: .09em; color: $grau; }
+.nh-gross { font-size: 1.25rem; font-weight: 700; line-height: 1.2; }
+.nh-unter { font-size: .9rem; color: $grau; }
+.nh-pfeil { margin-left: auto; font-size: 1.5rem; transition: transform .25s ease; }
+.naechster-halt:hover .nh-pfeil { transform: translateX(5px); }
+
+/* Seitenwechsel: Zug, Flugzeug und der gefahrene Weg gleiten zum neuen Halt, der Rest blendet weich über */
+@view-transition { navigation: auto; }
+::view-transition-group(zug), ::view-transition-group(flugzeug), ::view-transition-group(fahrt-weg) {
+  animation-duration: .8s; animation-timing-function: cubic-bezier(.45, 0, .2, 1); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
+
+/* Einstieg der Startseite (eigener Kopf statt Titelbanner) */
+.einstieg { text-align: center; padding: 2.6rem 1rem 1.4rem; margin: .4rem 0 1.6rem; border-radius: 16px;
+  background: linear-gradient(180deg, #e8eff6 0%, #f4f7fa 62%, #ffffff 100%); }
+.einstieg-ober { text-transform: uppercase; letter-spacing: .09em; font-size: .78rem; color: $grau; margin: 0 0 .9rem; }
+.einstieg-titel { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.15; font-weight: 800; color: $navy; max-width: 38rem; margin: 0 auto; }
+.einstieg-unter { font-size: 1.2rem; color: $grau; margin: .9rem auto 0; max-width: 36rem; }
+.einstieg-szene { display: block; width: 100%; max-width: 760px; height: auto; margin: 1.4rem auto .2rem; overflow: hidden; }
+.einstieg-weiter { display: inline-block; margin-top: .5rem; font-size: .95rem; font-weight: 600; color: $navy; text-decoration: none; }
+.einstieg-weiter:hover { text-decoration: underline; }
+.einstieg-weiter span { display: inline-block; margin-left: .25rem; animation: hinweis 2.4s ease-in-out infinite; }
+.einstieg-ober, .einstieg-titel, .einstieg-unter { animation: auftauchen .7s ease-out both; }
+.einstieg-titel { animation-delay: .08s; }
+.einstieg-unter { animation-delay: .18s; }
+.einstieg-szene .wolken { animation: ziehen 26s ease-in-out infinite alternate; }
+.einstieg-szene.fertig .flugzeug-form { animation: wippen 4.5s ease-in-out infinite; }
+.einstieg-szene.fertig .streifen { opacity: .55; transition: opacity 2.5s ease; }
+@keyframes auftauchen { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes wippen { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2.5px); } }
+@keyframes ziehen { from { transform: translateX(0); } to { transform: translateX(-18px); } }
+@keyframes hinweis { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .einstieg *, .einstieg-szene * { animation: none !important; transition: none !important; }
+}
+
 h2 { margin-top: 2.2rem; font-size: 1.45rem; }
 
 /* Kennzahl-Kacheln */
@@ -94,3 +163,5 @@ table { font-size: .9rem; }
 }
 
 .vl-grafik .vega-bindings:empty { display: none; }
+/* Karte: Flughafen links, Jahr rechts */
+.vl-grafik.kartengrafik .vega-bindings { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .4rem 1.5rem; }

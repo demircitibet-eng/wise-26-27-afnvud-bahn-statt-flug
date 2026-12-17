@@ -48,6 +48,9 @@
         }
         return zeichnen(0).then(function () {
           if (spec.usermeta && spec.usermeta.tabelle) tabelle(el, spec.usermeta.tabelle);
+          // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.
+          // Grafiken mit "container"-Breite passen sich beim Ereignis "resize" an (sonst Scrollbalken unter der Grafik).
+          setTimeout(function () { window.dispatchEvent(new Event("resize")); }, 250);
         });
       })
       .catch(function (e) { el.textContent = "Die Grafik konnte nicht geladen werden."; console.error(e); });
