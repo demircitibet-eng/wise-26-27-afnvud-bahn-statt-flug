@@ -45,23 +45,46 @@ Zwei Schritte bereiten die Daten auf. Die Berliner Flughäfen Tegel, Schönefeld
 
 Ausgewählt sind alle Strecken, auf denen 2019 mindestens 100.000 Menschen geflogen sind. Ausgewählt wird nach dem Jahr **vor** dem Rückgang, damit stark geschrumpfte Strecken nicht herausfallen. Das sind 39 Strecken mit 99,8 % aller Inlandsfluggäste 2024. 32 davon haben Zahlen für 2019 und 2024, für 7 gibt es 2024 keine Meldung.
 
+**Keine Meldung** heißt: Für die Strecke hat 2024 keiner der beiden Flughäfen Fluggäste gemeldet. Fehlt nur die Meldung eines Flughafens, wird die des anderen genommen. Fehlen beide, gab es vermutlich keinen oder nur noch sehr wenig Flugverkehr. Insgesamt meldeten 2019 noch 48 Inlandsstrecken Fluggäste, 2024 nur noch 33.
+
 ## Bahnfahrzeiten: selbst berechnet
 
 Eine fertige Tabelle mit Bahnfahrzeiten zwischen den Flughafenstädten gibt es nicht. Deshalb wurden sie für dieses Projekt selbst berechnet – so, wie es eine Fahrplanauskunft im Internet auch tut, nur für alle Strecken auf einmal und nachprüfbar.
 
-**Grundlage** ist der Fahrplan der Deutschen Bahn vom Juli 2024 (Brömmel o. J.). Darin steht für 108 große Bahnhöfe, welcher Zug wann planmäßig ankommt und abfährt. Juli 2024 passt zu den Flugdaten von 2024. Außerdem begann Mitte Juli 2024 eine große Baustelle zwischen Frankfurt und Mannheim, die die Fahrzeiten danach verfälscht hätte.
+**Grundlage** ist der Fahrplan der Deutschen Bahn vom Juli 2024 (Brömmel o. J.). Darin steht für 108 große Bahnhöfe, welcher Zug wann planmäßig ankommt und abfährt. Das Jahr 2024 passt zu den Flugdaten: Wer 2024 geflogen ist, hatte die Bahn von 2024 als Alternative. Außerdem begann Mitte Juli 2024 eine große Baustelle zwischen Frankfurt und Mannheim, die die Fahrzeiten danach verfälscht hätte.
 
-**Die Suche:** Ein eigenes Python-Programm sucht für jede Strecke die schnellste Zugverbindung zwischen den Hauptbahnhöfen der beiden Städte. Gesucht wird an drei normalen Werktagen (Dienstag, 2., bis Donnerstag, 4. Juli 2024), mit Abfahrt zwischen 6 und 20 Uhr, mit höchstens drei Umstiegen und mit 7 Minuten Zeit zum Umsteigen. Sonderzüge, zum Beispiel zur Fußball-EM, zählen nicht. Gesucht wird in beide Richtungen. Die Bahnfahrzeit einer Strecke ist der Mittelwert aus der schnellsten Fahrt hin und der schnellsten Fahrt zurück.
+**Die Suche:** Ein eigenes Python-Programm sucht für jede Strecke die schnellste Zugverbindung zwischen den Hauptbahnhöfen der beiden Städte. Gesucht wird an drei normalen Werktagen (Dienstag, 2., bis Donnerstag, 4. Juli 2024), mit Abfahrt zwischen 6 und 20 Uhr, mit höchstens drei Umstiegen und mit 7 Minuten Zeit zum Umsteigen. Sonderzüge, zum Beispiel zur Fußball-EM, zählen nicht. Gesucht wird in beide Richtungen. Die Bahnfahrzeit einer Strecke ist der Mittelwert aus der schnellsten Fahrt hin und der schnellsten Fahrt zurück. Durchsucht werden je Tag rund 29.000 planmäßige Zugfahrten mit zusammen rund 66.000 Halten an den 108 Bahnhöfen.
 
-**Beispiel:** Für Berlin–München ergibt das 3 Stunden 48 Minuten.
+```{=html}
+<figure class="beispiel-fahrt" aria-labelledby="bsp-titel">
+<p class="g-titel" id="bsp-titel">Beispiel: Bremen–Frankfurt am Dienstag, 2. Juli 2024</p>
+<ol class="fahrt-plan">
+<li><span class="fp-zeit">06:12</span><span class="fp-ort">Bremen Hbf</span><span class="fp-zug">IC 2033</span></li>
+<li><span class="fp-zeit">07:13</span><span class="fp-ort">Hannover Hbf</span><span class="fp-zug fp-umstieg">9 Min. umsteigen</span></li>
+<li><span class="fp-zeit">07:22</span><span class="fp-ort">Hannover Hbf</span><span class="fp-zug">ICE 1097</span></li>
+<li><span class="fp-zeit">09:28</span><span class="fp-ort">Frankfurt (Main) Hbf</span><span class="fp-zug fp-ziel">3 Std. 16 Min.</span></li>
+</ol>
+<p class="g-text">Das ist die schnellste Fahrt hin. Die schnellste Fahrt zurück dauert etwas länger. Im Mittel beider Richtungen ergibt das 3 Stunden 25 Minuten. Das ist die Bahnfahrzeit 2024 dieser Strecke. Das Beispiel zeigt auch, wie viel die angenommene Umsteigezeit ausmachen kann: Mit 5 statt 7 Minuten wären es 3:23 Stunden, mit 10 Minuten 3:46 Stunden, weil der Anschluss in Hannover dann nicht mehr reicht.</p>
+</figure>
+```
 
-Diese Regeln standen fest, bevor die Ergebnisse bekannt waren.
+Diese Regeln standen fest, bevor gerechnet wurde.
 
 ## Wofür zusätzlich der Fahrplan 2027 gebraucht wird
 
 Neben dem Fahrplan 2024 wird ein zweiter, aktueller Fahrplan verwendet: der Fahrplan 2027, der seit dem 13. Dezember 2026 gilt. Er enthält alle Züge in Deutschland, auch im Regionalverkehr und an den Bahnhöfen der Flughäfen (Daten von DELFI e. V. über gtfs.de; DELFI e. V. / gtfs.de 2026). Er wird für zwei Dinge gebraucht.
 
-**Zur Kontrolle.** Dieselbe Suche lief mit diesem Fahrplan noch einmal. Auf 6 Strecken liegen die beiden Fahrpläne mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Die sechste, Bremen–Frankfurt, erklärt sich durch einen anderen Anschluss beim Umsteigen in Hannover.
+**Zur Kontrolle.** Dieselbe Suche lief mit dem Fahrplan 2027 noch einmal. Ihre Ergebnisse passen zu den Fahrzeiten, die die Deutsche Bahn selbst nennt:
+
+| Strecke | eigene Suche, hin / zurück | Angabe der Deutschen Bahn |
+|----------|----------|--------------|
+| Berlin–Stuttgart | 4:45 / 4:44 | ICE-Sprinter in 4:45 Stunden |
+| Hamburg–München | 5:22 / 5:22 | ICE-Sprinter in 5:20 Stunden |
+| Berlin–München | 3:54 / 3:53 | stündlich in knapp vier Stunden |
+
+Die Angaben stammen aus Presseinformationen der Deutschen Bahn zu den Fahrplänen 2026 und 2027 (Links im Notebook, Abschnitt 7.7).
+
+Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 Strecken liegen sie mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Bei der sechsten, Bremen–Frankfurt, war die Bahn 2024 sogar 22 Minuten schneller als 2027. Dort wurde die Rechnung Zug für Zug nachgeprüft: An allen drei Tagen fuhren 2024 dieselben Züge wie im Beispiel oben.
 
 **Für die Regel wie in Frankreich.** Diese Regel verlangt mehr als eine kurze Fahrzeit: Es muss einen Zug ohne Umstieg geben, der mehrmals am Tag fährt, und hat ein Flughafen einen eigenen Fernbahnhof, zählt dieser (genau erklärt in der [Datenexploration, Abschnitt 3](03-data-exploration.qmd#teilfrage-wie-viele-fluggäste-träfe-ein-flugverbot)). Im Fahrplan 2024 fehlen aber die Bahnhöfe an den Flughäfen Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb wird diese Regel mit dem Fahrplan 2027 geprüft. Die Fluggäste bleiben die von 2024.
 
@@ -72,11 +95,12 @@ Neben dem Fahrplan 2024 wird ein zweiter, aktueller Fahrplan verwendet: der Fahr
 | Fluggäste | beförderte Passagiere zwischen den beiden Flughäfen, beide Richtungen | Personen je Jahr | Eurostat |
 | Flüge, Sitzplätze | Passagierflüge und angebotene Sitzplätze | Anzahl je Jahr | Eurostat |
 | Veränderung 2019 → 2024 | Fluggäste 2024 im Verhältnis zu 2019, minus 1 | % | eigene Berechnung |
+| Prozentpunkte | Abstand zwischen zwei Prozentwerten: von −25 % bis −79 % sind es 54 Prozentpunkte | Prozentpunkte | eigene Berechnung |
 | Median je Gruppe | Veränderung der mittleren Strecke einer Gruppe (jede Strecke zählt gleich) | % | eigene Berechnung |
 | Summe je Gruppe | Veränderung aller Fluggäste einer Gruppe zusammen (große Strecken zählen stärker) | % | eigene Berechnung |
 | Auslastung | Fluggäste geteilt durch Sitzplätze | % | eigene Berechnung |
 | Bahnfahrzeit 2024 | schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Mittel beider Richtungen | Minuten | eigene Berechnung |
-| Streckentyp | Frankfurt oder München ist ein Endpunkt (ja / nein) | – | eigene Einteilung |
+| Streckentyp | „Frankfurt/München“, wenn ein Ende der Strecke Frankfurt oder München ist (die beiden Drehkreuze der Lufthansa), sonst „übrige Strecke“ | – | eigene Einteilung |
 | Betroffener Anteil | Fluggäste 2024 auf Strecken unter der Schwelle, geteilt durch alle Fluggäste 2024 | % | eigene Berechnung |
 
 ## Datenquellen und Lizenzen

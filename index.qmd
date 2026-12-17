@@ -78,11 +78,11 @@ title-block-banner: false
 :::
 ::: {.kachel}
 [39]{.zahl zaehlen="39"}
-[Strecken, jede einzeln verglichen – zusammen 99,8 % aller Inlandsfluggäste 2024]{.text}
+[Strecken untersucht, zusammen 99,8 % aller Inlandsfluggäste 2024; für 32 davon gibt es Zahlen für 2019 und 2024]{.text}
 :::
 ::: {.kachel}
-[1–6 Std.]{.zahl}
-[braucht die Bahn zwischen den Flughafenstädten: von 1:00 (München–Nürnberg) bis 6:17 (Dresden–Düsseldorf)]{.text}
+[1:00–6:17]{.zahl}
+[Stunden braucht die Bahn zwischen den Flughafenstädten: von München–Nürnberg bis Dresden–Düsseldorf]{.text}
 :::
 :::
 
@@ -92,7 +92,7 @@ title-block-banner: false
 <p class="g-unter">So lesen Sie die Karte: Je breiter die Linie, desto mehr Fluggäste. Schalten Sie rechts zwischen 2019 und 2024 um. Links können Sie einen Flughafen wählen; fahren Sie mit der Maus über eine Strecke, erscheinen die Zahlen.</p>
 <div class="vl-grafik kartengrafik" data-src="grafiken/karte_strecken.json"></div>
 <p class="g-text">Beim Umschalten von 2019 auf 2024 werden fast alle Linien schmaler. Von den 32 Strecken mit Meldung 2024 hat nur eine Fluggäste dazugewonnen (München–Stuttgart). 7 Strecken haben 2024 gar keine Meldung; sie erscheinen dann gestrichelt.</p>
-<figcaption>39 Strecken mit 99,8 % der Fluggäste 2024; Strecken ohne Meldung 2024 zählen dort als 0. Daten: Eurostat (avia_par_de), Fluggäste je Strecke; Flughafen-Koordinaten: OurAirports; Umriss: Natural Earth.</figcaption>
+<figcaption>39 Strecken mit 99,8 % der Fluggäste 2024; Strecken ohne Meldung 2024 zählen dort als 0. Auf diesen 39 Strecken sanken die Fluggäste von 22,5 auf 11,8 Mio. (−48 %); die −49 % oben beziehen sich auf alle 48 Inlandsstrecken. Daten: Eurostat (avia_par_de), Fluggäste je Strecke; Flughafen-Koordinaten: OurAirports; Umriss: Natural Earth.</figcaption>
 </figure>
 ```
 
@@ -114,7 +114,7 @@ Für Deutschland gibt es dazu schon Studien. Reiter u. a. (2022) schätzen für 
 **Ziel:** Zahlen aus offenen Daten für die aktuelle Debatte um Inlandsflugverbote liefern.
 :::
 
-**Was erwartet wurde:** Wo die Bahn schnell ist, steigen mehr Menschen vom Flugzeug auf den Zug um. Dann müssten gerade diese Strecken viele Fluggäste verloren haben. Diese Erwartung und die Regel, mit der sie geprüft wird, standen fest, bevor die Bahnfahrzeiten berechnet waren.
+**Was erwartet wurde:** Wo die Bahn schnell ist, steigen mehr Menschen vom Flugzeug auf den Zug um. Dann müssten gerade diese Strecken viele Fluggäste verloren haben. Diese Erwartung und die Regel, mit der sie geprüft wird, standen fest, bevor die Bahnfahrzeiten berechnet waren. Die Flugzahlen waren da allerdings schon bekannt.
 
 **Wie vorgegangen wird:** Für jede Inlandsstrecke wird verglichen, wie viele Fluggäste 2019 und 2024 geflogen sind. Das wird neben die schnellste Bahnfahrt zwischen den beiden Städten gelegt. Für die Teilfrage wird gezählt, wie viele Fluggäste 2024 auf Strecken flogen, die unter ein solches Verbot fallen würden.
 
@@ -151,7 +151,7 @@ DLR – Deutsches Zentrum für Luft- und Raumfahrt (2025). *Executive Summary* d
 
 Ministère de la Transition écologique (2023). Clément Beaune salue la publication du décret qui rend effective l'interdiction des lignes aériennes en cas d'alternative de moins de 2h30 en train. Pressemitteilung, 23.05.2023.
 
-Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy* (online 17.07.2025). Frei zugänglich: <https://elib.dlr.de/215637>
+Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy*, 21, 101549. <https://doi.org/10.1016/j.cstp.2025.101549>. Frei zugänglich: <https://elib.dlr.de/215637>
 
 Reiter, V., Voltes-Dorta, A. & Suau-Sánchez, P. (2022). The substitution of short-haul flights with rail services in German air travel markets: A quantitative analysis. *Case Studies on Transport Policy*, 10(4), 2025–2043. <https://doi.org/10.1016/j.cstp.2022.09.001>
 
