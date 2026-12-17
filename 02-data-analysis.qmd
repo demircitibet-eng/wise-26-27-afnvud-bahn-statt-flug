@@ -32,7 +32,7 @@ title-block-banner: false
 
 ::: {.kurz}
 [Kurz gesagt]{.kurz-titel}
-Zwei Datenquellen, eine Einheit: die **Strecke zwischen zwei deutschen Flughäfen**. Für jede Strecke gibt es die Fluggäste, Flüge und Sitzplätze der Jahre 2019 bis 2024 und die schnellste Bahnfahrt zwischen den beiden Städten.
+Eine **Strecke** verbindet zwei Flughäfen und fasst beide Flugrichtungen zusammen. Die Zahl der Fluggäste, der Flüge und der Sitzplätze stammt aus Jahresmeldungen. Die Bahnfahrzeit berechne ich aus einzelnen Zugverbindungen.
 :::
 
 ```{=html}
@@ -42,7 +42,7 @@ Zwei Datenquellen, eine Einheit: die **Strecke zwischen zwei deutschen Flughäfe
 <div class="dw-strang">
 <p class="dw-kopf"><svg viewBox="0 0 26 14" aria-hidden="true" focusable="false"><path d="M1 7 L9.5 6.2 L14 1 H16.4 L14.6 6 L20.8 5.6 L23.3 3 H24.8 L23.6 7 L24.8 11 H23.3 L20.8 8.4 L14.6 8 L16.4 13 H14 L9.5 7.8 Z" fill="#3d5a80"/></svg>Flugdaten <span class="dw-quelle">· Eurostat, 2019–2024</span></p>
 <ol class="dw-trichter">
-<li style="--b:100%;--f:#243447"><span class="dw-zahl">48</span><span>Inlandsstrecken mit Fluggästen, Flügen und Sitzplätzen je Jahr</span></li>
+<li style="--b:100%;--f:#243447"><span class="dw-zahl">48</span><span>Inlandsstrecken mit Fluggastzahlen im Ausgangsjahr 2019</span></li>
 <li style="--b:88%;--f:#33496a"><span class="dw-zahl">39</span><span>mit mindestens 100.000 Fluggästen 2019, zusammen 99,8 % der Fluggäste 2024</span></li>
 <li style="--b:76%;--f:#3d5a80"><span class="dw-zahl">32</span><span>mit Zahlen für 2019 und 2024: die Hauptrechnung</span></li>
 </ol>
@@ -53,7 +53,7 @@ Zwei Datenquellen, eine Einheit: die **Strecke zwischen zwei deutschen Flughäfe
 <ol class="dw-kette">
 <li><b>Fahrplan Juli 2024</b>108 Bahnhöfe, rund 29.000 Zugfahrten am Tag</li>
 <li><b>Suche je Strecke</b>2. bis 4. Juli, Abfahrt 6 bis 20 Uhr, höchstens 3 Umstiege, 7 Minuten zum Umsteigen</li>
-<li><b>Bahnfahrzeit</b>schnellste Fahrt hin und zurück, daraus der Mittelwert</li>
+<li><b>Bahnfahrzeit</b>Mittelwert der schnellsten Hin- und Rückfahrt, auf volle Minuten aufgerundet</li>
 </ol>
 <p class="dw-notiz">Kontrolle mit dem Fahrplan 2027 und den Angaben der Deutschen Bahn.</p>
 </div>
@@ -70,17 +70,17 @@ Eine **Strecke** ist die Verbindung zwischen zwei Flughäfen, beide Richtungen z
 
 Zwei Schritte bereiten die Daten auf. Die Berliner Flughäfen Tegel, Schönefeld und BER werden zu „Berlin“ zusammengefasst, damit die Zahlen vor und nach dem Umzug zum BER vergleichbar sind. Und weil beide Flughäfen einer Strecke dieselben Flüge melden, zählt je Strecke nur eine Meldung. Sonst würde jeder Fluggast doppelt gezählt.
 
-Ausgewählt sind alle Strecken, auf denen 2019 mindestens 100.000 Menschen geflogen sind. Ausgewählt wird nach dem Jahr **vor** dem Rückgang, damit stark geschrumpfte Strecken nicht herausfallen. Das sind 39 Strecken mit 99,8 % aller Inlandsfluggäste 2024. 32 davon haben Zahlen für 2019 und 2024, für 7 gibt es 2024 keine Meldung.
+Ich wähle alle Strecken mit mindestens 100.000 gemeldeten Fluggästen im Jahr 2019 aus. Maßgeblich ist das Jahr **vor** dem Rückgang, damit stark geschrumpfte Strecken in der Auswahl bleiben. Das sind 39 Strecken mit 99,8 % aller Inlandsfluggäste 2024. 32 davon haben Zahlen für 2019 und 2024, für 7 gibt es 2024 keine Meldung.
 
-**Keine Meldung** heißt: Für die Strecke hat 2024 keiner der beiden Flughäfen Fluggäste gemeldet. Fehlt nur die Meldung eines Flughafens, wird die des anderen genommen. Fehlen beide, gab es vermutlich keinen oder nur noch sehr wenig Flugverkehr. Insgesamt meldeten 2019 noch 48 Inlandsstrecken Fluggäste, 2024 nur noch 33.
+**Was fehlt?** 2024 meldeten die Flughäfen für 33 der 48 Verbindungen Zahlen. Eine davon, Berlin–Saarbrücken, lag 2019 unter der Auswahlgrenze. So verbleiben 32 auswertbare Strecken. Fehlt bei einer Verbindung nur eine der beiden Meldungen, zählt die andere. Fehlen beide, bleibt offen, wie viele Menschen noch geflogen sind.
 
 ## Bahnfahrzeiten: selbst berechnet
 
-Eine fertige Tabelle mit Bahnfahrzeiten zwischen den Flughafenstädten gibt es nicht. Deshalb wurden sie für dieses Projekt selbst berechnet – so, wie es eine Fahrplanauskunft im Internet auch tut, nur für alle Strecken auf einmal und nachprüfbar.
+Aus den planmäßigen Ankunfts- und Abfahrtszeiten einzelner Züge berechne ich für jedes Städtepaar eine vergleichbare Reisezeit. Dazu muss die Suche auch dann einen passenden Anschluss finden, wenn ein Umstieg schneller ist als der direkte Zug.
 
-**Grundlage** ist der Fahrplan der Deutschen Bahn vom Juli 2024 (Brömmel o. J.). Darin steht für 108 große Bahnhöfe, welcher Zug wann planmäßig ankommt und abfährt. Das Jahr 2024 passt zu den Flugdaten: Wer 2024 geflogen ist, hatte die Bahn von 2024 als Alternative. Außerdem begann Mitte Juli 2024 eine große Baustelle zwischen Frankfurt und Mannheim, die die Fahrzeiten danach verfälscht hätte.
+**Grundlage.** Die Soll-Daten der Deutschen Bahn für Juli 2024 (Brömmel o. J.) enthalten Halte an 108 Bahnhöfen. Ich verwende drei aufeinanderfolgende Werktage. Die Ergebnisse sind damit eine Momentaufnahme im Jahr der Fluggastmessung. Sie bilden weder das ganze Jahr noch das vollständige Bahnnetz ab.
 
-**Die Suche:** Ein eigenes Python-Programm sucht für jede Strecke die schnellste Zugverbindung zwischen den Hauptbahnhöfen der beiden Städte. Gesucht wird an drei normalen Werktagen (Dienstag, 2., bis Donnerstag, 4. Juli 2024), mit Abfahrt zwischen 6 und 20 Uhr, mit höchstens drei Umstiegen und mit 7 Minuten Zeit zum Umsteigen. Sonderzüge, zum Beispiel zur Fußball-EM, zählen nicht. Gesucht wird in beide Richtungen. Die Bahnfahrzeit einer Strecke ist der Mittelwert aus der schnellsten Fahrt hin und der schnellsten Fahrt zurück. Durchsucht werden je Tag rund 29.000 planmäßige Zugfahrten mit zusammen rund 66.000 Halten an den 108 Bahnhöfen.
+**Die Suche.** Das Python-Programm prüft für den 2. bis 4. Juli 2024 je Tag rund 29.000 Zugfahrten. Es berücksichtigt Züge, die an allen drei Tagen verkehren, Abfahrten von 6 bis 20 Uhr und bis zu drei Umstiege mit jeweils mindestens sieben Minuten Zeit. Für jede Richtung zählt die schnellste gefundene Verbindung. Den Mittelwert beider Richtungen runde ich auf volle Minuten auf.
 
 ```{=html}
 <figure class="beispiel-fahrt" aria-labelledby="bsp-titel">
@@ -95,13 +95,13 @@ Eine fertige Tabelle mit Bahnfahrzeiten zwischen den Flughafenstädten gibt es n
 </figure>
 ```
 
-Diese Regeln standen fest, bevor gerechnet wurde.
+**38 von 39** Fahrzeiten ließen sich direkt aus den Fahrplandaten von 2024 ermitteln. Für Frankfurt–Friedrichshafen fehlt der Zielbahnhof im Datensatz. Ich gehe deshalb von der Gesamtfahrzeit 2027 aus und korrigiere sie um die Fahrzeitdifferenz zwischen 2024 und 2027 auf dem Abschnitt Frankfurt–Ulm. Ohne diese Strecke ändert sich die Rangkorrelation von −0,33 auf −0,35.
 
 ## Wofür zusätzlich der Fahrplan 2027 gebraucht wird
 
-Neben dem Fahrplan 2024 wird ein zweiter, aktueller Fahrplan verwendet: der Fahrplan 2027, der seit dem 13. Dezember 2026 gilt. Er enthält alle Züge in Deutschland, auch im Regionalverkehr und an den Bahnhöfen der Flughäfen (Daten von DELFI e. V. über gtfs.de; DELFI e. V. / gtfs.de 2026). Er wird für zwei Dinge gebraucht.
+Für den Fahrplan 2027 nutze ich die Zugverbindungen vom 15. bis 17. Dezember 2026 (DELFI e. V. / gtfs.de). Diese Daten enthalten zusätzliche Regionalzüge und Flughafenbahnhöfe. Damit lassen sich die berechneten Zeiten auf Plausibilität prüfen und zwei Szenarien mit demselben Fahrplan vergleichen.
 
-**Zur Kontrolle.** Dieselbe Suche lief mit dem Fahrplan 2027 noch einmal. Ihre Ergebnisse passen zu den Fahrzeiten, die die Deutsche Bahn selbst nennt:
+**Plausibilitätsprüfung.** Drei Zeiten der eigenen Suche im Fahrplan 2027 im Vergleich mit Angaben der Deutschen Bahn
 
 | Strecke | eigene Suche, hin / zurück | Angabe der Deutschen Bahn |
 |----------|----------|--------------|
@@ -113,22 +113,22 @@ Die Angaben stammen aus Presseinformationen der Deutschen Bahn zu den Fahrpläne
 
 Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 Strecken liegen sie mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Bei der sechsten, Bremen–Frankfurt, war die Bahn 2024 sogar 22 Minuten schneller als 2027. Dort wurde die Rechnung Zug für Zug nachgeprüft: An allen drei Tagen fuhren 2024 dieselben Züge wie im Beispiel oben.
 
-**Für die Regel wie in Frankreich.** Diese Regel verlangt mehr als eine kurze Fahrzeit: Es muss einen Zug ohne Umstieg geben, der mehrmals am Tag fährt, und hat ein Flughafen einen eigenen Fernbahnhof, zählt dieser (genau erklärt in der [Datenexploration, Abschnitt 3](03-data-exploration.qmd#teilfrage-wie-viele-fluggäste-träfe-ein-flugverbot)). Im Fahrplan 2024 fehlen aber die Bahnhöfe an den Flughäfen Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb wird diese Regel mit dem Fahrplan 2027 geprüft. Die Fluggäste bleiben die von 2024.
+**Für das Szenario.** Im Datensatz von 2024 fehlen unter anderem die Flughafenbahnhöfe Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb vergleiche ich im Fahrplan 2027 zunächst die schnellsten Stadtverbindungen und prüfe dann zusätzliche Anforderungen an Bahnhof, Direktzüge und Aufenthalt. So lassen sich die Folgen der zusätzlichen Bedingungen getrennt vom Wechsel der Fahrplangrundlage ablesen. Die Fluggastzahlen stammen immer aus 2024. [Zum Szenario](03-data-exploration.qmd#teilfrage-wie-viele-fluggäste-träfe-ein-flugverbot)
 
 ## Größen in der Auswertung
 
 | Größe | Bedeutung | Einheit | Herkunft |
 |---|---|---|---|
-| Fluggäste | beförderte Passagiere zwischen den beiden Flughäfen, beide Richtungen | Personen je Jahr | Eurostat |
+| Fluggäste | Beförderungen zwischen zwei Flughäfen, beide Richtungen zusammen | Fluggäste je Jahr | Eurostat |
 | Flüge, Sitzplätze | Passagierflüge und angebotene Sitzplätze | Anzahl je Jahr | Eurostat |
-| Veränderung 2019 → 2024 | Fluggäste 2024 im Verhältnis zu 2019, minus 1 | % | eigene Berechnung |
-| Prozentpunkte | Abstand zwischen zwei Prozentwerten: von −25 % bis −79 % sind es 54 Prozentpunkte | Prozentpunkte | eigene Berechnung |
-| Median je Gruppe | Veränderung der mittleren Strecke einer Gruppe (jede Strecke zählt gleich) | % | eigene Berechnung |
+| Veränderung 2019 → 2024 | (Fluggäste 2024 / Fluggäste 2019 − 1) × 100 | % | eigene Berechnung |
+| Prozentpunkte | Differenz zweier Prozentwerte, z. B. 76 % minus 71 % ergibt 5 Prozentpunkte | Prozentpunkte | eigene Berechnung |
+| Median je Gruppe | Mittlerer Wert der sortierten Veränderungen, bei gerader Anzahl Mittel der beiden mittleren Werte | % | eigene Berechnung |
 | Summe je Gruppe | Veränderung aller Fluggäste einer Gruppe zusammen (große Strecken zählen stärker) | % | eigene Berechnung |
 | Auslastung | Fluggäste geteilt durch Sitzplätze | % | eigene Berechnung |
-| Bahnfahrzeit 2024 | schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Mittel beider Richtungen | Minuten | eigene Berechnung |
+| Bahnfahrzeit 2024 | Schnellste gefundene Hin- und Rückfahrt zwischen den Stadtbahnhöfen, Mittelwert aufgerundet | Minuten | eigene Berechnung |
 | Streckentyp | „Frankfurt/München“, wenn ein Ende der Strecke Frankfurt oder München ist (die beiden Drehkreuze der Lufthansa), sonst „übrige Strecke“ | – | eigene Einteilung |
-| Betroffener Anteil | Fluggäste 2024 auf Strecken unter der Schwelle, geteilt durch alle Fluggäste 2024 | % | eigene Berechnung |
+| Erfasster Anteil | Gemeldete Fluggäste auf erfassten Strecken geteilt durch alle gemeldeten Inlandsfluggäste 2024, mal 100 | % | eigene Berechnung |
 
 ## Datenquellen und Lizenzen
 
@@ -144,26 +144,26 @@ Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 St
 **Vollständige Angaben**
 
 ::: {.literatur}
-Brömmel, P. (o. J.). *deutsche-bahn-data* [Datensatz], Hugging Face, Datei `data-2024-07.parquet`. Lizenz CC BY 4.0 (Deutsche Bahn). Abgerufen am 10.12.2026.
+Brömmel, P. (o. J.). [*deutsche-bahn-data*](https://huggingface.co/datasets/piebro/deutsche-bahn-data) [Datensatz], Hugging Face, Datei `data-2024-07.parquet`. Lizenz CC BY 4.0 (Deutsche Bahn). Abgerufen am 10.12.2026.
 
-DELFI e. V. / gtfs.de (2026). *Fahrplandaten Fern- und Regionalverkehr Deutschland*, Feeds `fv_free` und `rv_free`, gültig 05.12.2026–04.01.2027 [Datensatz]. Lizenz CC BY 4.0. Abgerufen am 10.12.2026.
+DELFI e. V. / gtfs.de (2026). [*Fahrplandaten Fern- und Regionalverkehr Deutschland*](https://gtfs.de/), Feeds `fv_free` und `rv_free`, gültig 05.12.2026–04.01.2027 [Datensatz]. Lizenz CC BY 4.0. Abgerufen am 10.12.2026.
 
-Eurostat (2025). *Air passenger transport between the main airports of Germany and their main partner airports (routes data)*, `avia_par_de` [Datensatz], Datenstand 22.10.2025. Abgerufen am 09.12.2026.
+Eurostat (2025). [*Air passenger transport between the main airports of Germany and their main partner airports (routes data)*](https://ec.europa.eu/eurostat/databrowser/view/avia_par_de/default/table?lang=de), `avia_par_de` [Datensatz], Datenstand 22.10.2025. Abgerufen am 09.12.2026.
 
-fredlockheed (o. J.). *db-fv-gtfs*, Version 2019.0.0 [Datensatz], GitHub. Lizenz CC BY 4.0, auf Grundlage der DB-Fahrplan-API (DB Vertrieb GmbH).
+fredlockheed (o. J.). [*db-fv-gtfs*](https://github.com/fredlockheed/db-fv-gtfs), Version 2019.0.0 [Datensatz], GitHub. Lizenz CC BY 4.0, auf Grundlage der DB-Fahrplan-API (DB Vertrieb GmbH).
 
-Natural Earth (o. J.). *Admin 0 – Countries*, Maßstab 1:50 Mio. [Datensatz], über das Paket world-atlas 2.0.2. Gemeinfrei.
+Natural Earth (o. J.). [*Admin 0 – Countries*](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/), Maßstab 1:50 Mio. [Datensatz], über das Paket world-atlas 2.0.2. Gemeinfrei.
 
-OurAirports (o. J.). *airports.csv* [Datensatz]. Gemeinfrei. Abgerufen am 10.12.2026.
+OurAirports (o. J.). [*airports.csv*](https://github.com/davidmegginson/ourairports-data/blob/main/airports.csv) [Datensatz]. Gemeinfrei. Abgerufen am 10.12.2026.
 :::
 
 ::: {.grenzen}
 **Grenzen der Daten – und was sie für die Ergebnisse heißen**
 
-- **Jahreswerte, keine einzelnen Reisen.** Die Daten zählen nur, wie viele Menschen im Jahr auf einer Strecke geflogen sind. Wer in Frankfurt oder München in einen Auslandsflug umsteigt, ist nicht zu erkennen. Deshalb kann die Auswertung nur vermuten, dass Umsteiger ein Grund sind, warum diese Strecken weniger verloren haben.
-- **Fahrplanzeit von Hauptbahnhof zu Hauptbahnhof.** Verspätungen, Preis, Takt und der Weg zum Bahnhof fehlen. Die Bahnfahrzeit misst also nur ungefähr, wie gut die Bahn wirklich ist. Eine ungenaue Messung macht einen Zusammenhang eher schwächer. Dass kein Zusammenhang herauskommt, heißt deshalb nicht sicher, dass es keinen gibt.
-- **7 der 39 Strecken haben 2024 keine Meldung.** Die Hauptrechnung nutzt deshalb die 32 Strecken mit Zahlen. Zählt man die 7 als ganz weggefallen, bleibt die Antwort auf die Forschungsfrage gleich, und der Unterschied zwischen Frankfurt/München und den übrigen Strecken wird noch größer.
-- **Einige Bahnhöfe fehlen im Fahrplan 2024.** Für die Bahnhöfe an den Flughäfen Frankfurt und München und für Friedrichshafen gibt es 2024 keine Daten. Dort wurde die Zeit aus dem Fahrplan 2027 genommen und um die Änderung korrigiert, die sich auf dem Hauptteil der Fahrt zwischen 2024 und 2027 messen ließ (bei Friedrichshafen auf dem Stück Frankfurt–Ulm). Das betrifft eine Strecke der Hauptrechnung (Frankfurt–Friedrichshafen) und eine Nebenrechnung mit den Flughafenbahnhöfen.
+- **Jahreswerte.** Aus den Streckensummen lassen sich weder einzelne Reisewege noch der Anteil der Umsteiger bestimmen.
+- **Fahrplanzeit.** Preis, Zuverlässigkeit, Häufigkeit und Anreise zum Bahnhof können die Wahl beeinflussen. Die schnellste Verbindung erfasst davon nur einen Aspekt.
+- **Fehlende Meldungen.** Sechs der sieben Lücken liegen in der Gruppe ohne Frankfurt und München. Die 32 vollständigen Fälle bilden diese Gruppe daher nur teilweise ab. Die Gegenprobe setzt alle sieben fehlenden Werte versuchsweise auf null.
+- **Übertragene Fahrzeiten.** Neben Frankfurt–Friedrichshafen betrifft dies den Vergleich mit den Flughafenbahnhöfen Frankfurt und München in der Robustheitsprüfung. Dabei nehme ich an, dass sich die Dauer des Zubringerabschnitts zwischen den beiden Fahrplänen nicht verändert hat.
 - **Berlin wechselte 2020 von Tegel zum BER.** Für zwei Berliner Strecken ist die Zeitreihe in diesem Jahr unterbrochen. Sie fehlen deshalb in der Kurve 2019–2024 (Datenexploration, Abschnitt 2), nicht aber im Vergleich von 2019 mit 2024.
 :::
 

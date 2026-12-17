@@ -169,6 +169,12 @@
 - **Why:** Rückmeldung 17.12.: Beim Streudiagramm fehlte das Gegenstück zur markierten Ecke (lange Bahnfahrt, wenig verloren). Außerdem soll die Website nicht nur inhaltlich, sondern auch in der Darstellung verständlicher werden (Optik-Brainstorm, Paket 1).
 - **Result:** Keine neue Rechnung. Ecken als Lesehilfe (Grenzen 2,5 h, 4,5 h, −50 %): links unten keine Strecke, rechts oben 6 (alle von oder nach München), links oben 5 (alle Frankfurt/München), rechts unten 5 (4 davon übrige Strecken). Punktraster aus der Szenario-Kurve bei 150 Minuten (11,1 % und 6,2 %, gerundet). Lokal mit Quarto 1.6 und Chrome geprüft: alle drei Schritte, keine Fehlermeldungen in der Konsole, kein waagerechtes Scrollen.
 
+## 17.12.2026 – Paket 2 – Forschungsfrage, Datenlücken und Szenario
+
+- **What:** Auf den vier Seiten und im Notebook die prozentuale Veränderung je Strecke vom Anteil am gemeldeten Verkehr getrennt. Die Auswahl der 48, 39 und 32 Strecken erklärt und München–Nürnberg als Beispiel für eine fehlende Meldung aufgenommen. Die Karte hebt die gewählte Stadt direkt über die Texteigenschaft hervor.
+- **Why:** Ein fehlender Wert lässt offen, wie viele Menschen noch geflogen sind. Die gemeinsame Nutzung von Flughäfen begrenzt die statistische Aussagekraft. Der Vergleich der reinen Fahrzeit 2024 mit den Zusatzbedingungen 2027 änderte bisher gleichzeitig Fahrplan und Kriterien.
+- **Result:** Die einseitigen Tests der Hypothese und die explorativen Vergleiche ohne einzelne Flughäfen sind getrennt ausgewiesen. Im Szenario ist zusätzlich die reine Fahrzeit 2027 wählbar. Bei vier Stunden ergeben sich 56,1 %, 54,0 % und 18,1 %. Die Abweichungen vom französischen Vorbild sind dokumentiert. Alle 80 Codezellen ausgeführt, die CSV-Dateien mit dem Ausgangsstand verglichen und für 201 Reglereinstellungen die gezeichneten Strecken, Anteile und Begleittexte geprüft.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

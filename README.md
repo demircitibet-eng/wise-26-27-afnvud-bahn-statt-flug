@@ -2,7 +2,7 @@
 
 Projekt im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften“ (TU Berlin, Wintersemester 2026/27).
 
-**Frage:** Hängt es mit der Bahnfahrzeit zusammen, wie viele Fluggäste innerdeutsche Flugstrecken von 2019 bis 2024 verloren haben? Und wie viel Inlandsflugverkehr träfe ein Verbot von Flügen, die die Bahn schnell genug ersetzt (wie in Frankreich)?
+**Frage:** Gingen die Fluggastzahlen von 2019 bis 2024 auf innerdeutschen Strecken mit kürzerer Bahnfahrzeit im Fahrplan 2024 prozentual stärker zurück? Welcher Anteil der gemeldeten Inlandsfluggäste 2024 entfällt auf Strecken, die eine vorgegebene Bahnfahrzeit und gegebenenfalls zusätzliche Bedingungen erfüllen?
 
 **Daten:** Fluggäste je Strecke von Eurostat, Bahnfahrzeiten selbst aus Fahrplandaten berechnet (Quellen unten). Auswertung in `ipynb-collection/current.ipynb`, alle Arbeitsschritte in `documentation/history.md`.
 

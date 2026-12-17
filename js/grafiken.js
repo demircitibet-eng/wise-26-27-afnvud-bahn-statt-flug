@@ -86,6 +86,37 @@
     setze(0);
   }
 
+  // Text und Kurve verwenden dieselben Werte. Die beiden Vergleichswerte bleiben
+  // auch dann ablesbar, wenn gerade nur eine der drei Varianten gezeichnet wird.
+  function szenarioText(el, spec, view) {
+    var figur = el.closest("figure");
+    var text = figur && figur.querySelector("[data-szenario-text]");
+    if (!text || !spec.vconcat) return;
+    var kurve = spec.vconcat[0].data.values;
+    var auswahl = spec.params.find(function (p) { return p.name === "regel"; }).bind;
+    var prozent = new Intl.NumberFormat("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+    function aktualisieren() {
+      var regel = view.signal("regel");
+      var s = +view.signal("schwelle");
+      var zeit = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+      var werte = kurve.filter(function (w) { return w.s === s; });
+      var aktiv = werte.find(function (w) { return w.regel === regel; });
+      if (!aktiv) return;
+      var vergleich = werte.filter(function (w) { return w !== aktiv; }).map(function (w) {
+        return auswahl.labels[auswahl.options.indexOf(w.regel)] + " (" + prozent.format(w.pct) + " %)";
+      });
+      var anzahl = aktiv.n === 1 ? "eine Strecke" : aktiv.n + " Strecken";
+      text.textContent = "Bis " + zeit + " Stunden erfasst die gewählte Variante " + anzahl +
+        " mit " + prozent.format(aktiv.pct) + " % der gemeldeten Inlandsfluggäste 2024. " +
+        "Zum Vergleich bei gleicher Zeitgrenze: " + vergleich.join(" und ") + ".";
+    }
+
+    view.addSignalListener("regel", aktualisieren);
+    view.addSignalListener("schwelle", aktualisieren);
+    aktualisieren();
+  }
+
   document.querySelectorAll(".vl-grafik").forEach(function (el) {
     fetch(el.dataset.src)
       .then(function (r) { return r.json(); })
@@ -114,6 +145,7 @@
           if (spec.usermeta && spec.usermeta.tabelle) tabelle(el, spec.usermeta.tabelle);
           if (spec.usermeta && spec.usermeta.breitenlegende) breitenlegende(el, spec.usermeta.breitenlegende);   // steht dann direkt unter der Grafik, vor der Tabelle
           if (spec.usermeta && spec.usermeta.schritte && view) schritte(el, spec.usermeta.schritte, view);   // Satz direkt unter der Grafik
+          if (view && spec.vconcat) szenarioText(el, spec, view);
           // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.
           // Grafiken mit "container"-Breite passen sich beim Ereignis "resize" an (sonst Scrollbalken unter der Grafik).
           setTimeout(function () { window.dispatchEvent(new Event("resize")); }, 250);

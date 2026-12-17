@@ -1,6 +1,6 @@
 ---
 pagetitle: "Datenexploration"
-description: "Antwort: Kein Beleg dafür, dass Strecken mit schneller Bahn mehr Fluggäste verloren haben. Ein Verbot wie in Frankreich träfe nur wenige Fluggäste."
+description: "Auf Strecken mit kurzer Bahnfahrt gingen die Fluggastzahlen nicht nachweisbar stärker zurück. Deutlich unterscheiden sich die Strecken mit und ohne Frankfurt oder München."
 title-block-banner: false
 ---
 
@@ -27,69 +27,58 @@ title-block-banner: false
 ```
 
 ```{=html}
-<header class="seitenkopf"><p class="seitenkopf-ober">Station 3 von 4</p><h1 class="seitenkopf-titel">Datenexploration</h1><p class="seitenkopf-unter">Antwort: Kein Beleg dafür, dass Strecken mit schneller Bahn mehr Fluggäste verloren haben. Ein Verbot wie in Frankreich träfe nur wenige Fluggäste.</p></header>
+<header class="seitenkopf"><p class="seitenkopf-ober">Station 3 von 4</p><h1 class="seitenkopf-titel">Datenexploration</h1><p class="seitenkopf-unter">Auf Strecken mit kurzer Bahnfahrt gingen die Fluggastzahlen nicht nachweisbar stärker zurück. Deutlich unterscheiden sich die Strecken mit und ohne Frankfurt oder München.</p></header>
 ```
 
 ::: {.kacheln}
 ::: {.kachel}
-[Kein Beleg]{.zahl}
-[dafür, dass Strecken mit schneller Bahn 2019–2024 mehr Fluggäste verloren haben als Strecken mit langsamer Bahn (32 Strecken)]{.text}
+[32]{.zahl}
+[Strecken mit Fluggastzahlen für 2019 und 2024 bilden die Grundlage des Vergleichs.]{.text}
 :::
 ::: {.kachel}
 [−25 %]{.zahl .klein .drehkreuz}
-[Strecken von oder nach Frankfurt oder München (Median je Strecke, 24 Strecken)]{.text}
+[Median der Veränderung auf 24 Strecken von oder nach Frankfurt oder München]{.text}
 [−79 %]{.zahl .klein .uebrig .zweite}
-[alle übrigen Strecken (Median je Strecke, 8 Strecken)]{.text}
+[Median auf den 8 übrigen Strecken]{.text}
 :::
 ::: {.kachel}
-[11 %]{.zahl}
-[der Fluggäste 2024 träfe ein Verbot bei Bahnfahrt unter 2,5 Stunden; mit allen Bedingungen wie in Frankreich 6 %]{.text}
+[11,1 %]{.zahl}
+[der Fluggäste 2024 entfallen auf fünf Strecken mit höchstens 2:30 h Bahnfahrt. Mit zusätzlichen Bedingungen sind es 6,2 %.]{.text}
 :::
-:::
-
-::: {.kurz}
-[Kurz gesagt]{.kurz-titel}
-**Forschungsfrage: Kein Beleg.** Dass Strecken mit schneller Bahn mehr Fluggäste verloren haben als andere, zeigen die Daten nicht. Über alle Strecken zeigt sich eher das Gegenteil, das liegt aber vor allem an kurzen Strecken nach Frankfurt, die wenig verloren haben. Viel deutlicher ist ein anderer Unterschied: [Strecken von und nach Frankfurt oder München]{.fm} verloren rund ein Viertel ihrer Fluggäste, [die übrigen]{.ue} rund vier Fünftel. Dort wurden auch die Sitzplätze ungefähr genauso stark gekürzt. **Teilfrage:** Ein Verbot bei einer Bahnfahrt unter 2,5 Stunden träfe 11 % der Fluggäste, mit allen Bedingungen wie in Frankreich 6 %.
 :::
 
 ## Vorgehen
 
-Die Auswertung hat drei Teile.
+Für jede Strecke vergleiche ich die prozentuale Veränderung der Fluggastzahl von 2019 bis 2024 mit der Bahnfahrzeit von 2024. Danach prüfe ich, wie sich die angebotenen Sitzplätze entwickelt haben. Das abschließende Szenario zählt den Verkehr auf Strecken, die unter verschiedene Zeitgrenzen fallen.
 
-**Zuerst die Forschungsfrage.** Für jede der 32 Strecken mit Zahlen für 2019 und 2024 wird ausgerechnet, wie viele Fluggäste sie verloren hat. Das wird neben ihre Bahnfahrzeit gelegt. Wie das Ergebnis bewertet wird, stand fest, bevor die Bahnfahrzeiten berechnet waren. Die Flugzahlen waren zu diesem Zeitpunkt allerdings schon bekannt.
+Die erste Frage gewichtet **jede Strecke gleich**. Im Szenario zählt **jeder gemeldete Fluggast**. Eine große Verbindung wie Berlin–Frankfurt hat dort entsprechend mehr Gewicht.
 
-**Dann eine Nachprüfung.** Dabei fiel ein anderer, viel deutlicherer Unterschied auf: der zwischen Strecken von und nach Frankfurt oder München und allen übrigen. Die Nachprüfung fragt, ob auf den übrigen Strecken eher die Fluggäste ausblieben oder eher die Fluggesellschaften Flüge strichen.
-
-**Zuletzt die Teilfrage.** Für verschiedene Grenzen der Bahnfahrzeit wird gezählt, wie viele Fluggäste 2024 unter ein Verbot fielen.
-
-**Drei Begriffe:**
-
-- **Median:** Wenn hier von „im Mittel“ die Rede ist, ist der Median gemeint, also die mittlere Strecke: Die Hälfte der Strecken verlor mehr, die andere Hälfte weniger.
-- **Prozentpunkte:** der Abstand zwischen zwei Prozentwerten. Von −25 % bis −79 % sind es 54 Prozentpunkte.
-- **[Frankfurt/München]{.fm} und [übrige Strecken]{.ue}:** Bei „Frankfurt/München“ ist ein Ende der Strecke Frankfurt oder München. Das sind die beiden Drehkreuze der Lufthansa, an denen viele Fluggäste in Auslandsflüge umsteigen. Alle anderen Strecken heißen hier „übrige Strecken“.
+- **Median** bezeichnet den mittleren Wert der sortierten Veränderungen. Bei einer geraden Zahl von Strecken ist er der Mittelwert der beiden mittleren Werte.
+- **Prozentpunkte** geben den Abstand zweier Prozentwerte an. Steigt die Auslastung von 71 auf 76 %, sind das fünf Prozentpunkte.
+- **[Frankfurt/München]{.fm}** umfasst jede Strecke mit mindestens einem dieser beiden Drehkreuze. Alle anderen Verbindungen gehören zur Gruppe [übrige Strecken]{.ue}. Ob Fluggäste tatsächlich umsteigen, ist unbekannt.
 
 ## 1. Forschungsfrage: Kein Beleg für größere Verluste bei schneller Bahn
 
 ```{=html}
 <figure class="grafik" aria-labelledby="g1-titel">
 <p class="g-titel" id="g1-titel">Veränderung der Fluggäste je Strecke und Bahnfahrzeit</p>
-<p class="g-unter">32 innerdeutsche Flugstrecken in drei Schritten: erst die Erwartung, dann die echten Strecken, dann die Erklärung. Klicken Sie auf „Weiter“. Punktgröße = Fluggäste 2019; fahren Sie mit der Maus über einen Punkt, erscheinen die Zahlen.</p>
+<p class="g-unter">32 innerdeutsche Flugstrecken in drei Schritten: erst die Erwartung, dann die echten Strecken, dann die Gruppen im Vergleich. Klicken Sie auf „Weiter“. Punktgröße = Fluggäste 2019; fahren Sie mit der Maus über einen Punkt, erscheinen die Zahlen.</p>
 <div class="vl-grafik" data-src="grafiken/streudiagramm.json"></div>
-<p class="g-text">Links unten liegt keine einzige Strecke: Alle Strecken mit einer Bahnfahrt unter 2,5 Stunden haben höchstens ein Viertel ihrer Fluggäste verloren. Rechts oben liegen nur Strecken von oder nach München.</p>
-<figcaption>Bahnfahrt: schnellste Verbindung Hauptbahnhof zu Hauptbahnhof. Linien (Schritt 3): Median je Gruppe. Graue Felder: Bahnfahrt unter 2,5 Stunden und mehr als die Hälfte der Fluggäste verloren (links unten) bzw. über 4,5 Stunden und weniger als die Hälfte verloren (rechts oben). Die Grenzen sind nur eine Lesehilfe; geprüft wird mit der Rangkorrelation (Text unten). Daten: Eurostat (avia_par_de), Fluggäste je Strecke 2019 und 2024; Bahnfahrzeiten eigene Berechnung aus den Soll-Fahrplandaten der Deutschen Bahn, Juli 2024.</figcaption>
+<p class="g-text">Alle fünf Strecken mit höchstens 2:30 Stunden Bahnfahrt und vollständigen Meldungen führen nach Frankfurt oder München. Vier verloren bis zu einem Viertel ihrer Fluggäste. Auf München–Stuttgart stieg die Zahl um 9,4 %.</p>
+<figcaption>Jeder Punkt steht für eine der 32 Strecken. Auf der waagerechten Achse steht das aufgerundete Mittel der schnellsten Hin- und Rückfahrt. Die Linien in Schritt 3 markieren die Gruppenmediane. Die Grenzen bei 2,5 und 4,5 Stunden sowie −50 % dienen der Orientierung. Quellen: Eurostat (avia_par_de) und eigene Suche im DB-Fahrplan Juli 2024. Frankfurt–Friedrichshafen beruht teilweise auf einer Übertragung aus dem Fahrplan 2027.</figcaption>
 </figure>
 ```
 
-Wäre die Bahn entscheidend, lägen die Punkte links unten (schnelle Bahn, viel verloren) und rechts oben (langsame Bahn, wenig verloren). Das ist nicht der Fall. Drei Rechnungen prüfen das, jede von einer anderen Seite: Eine Gerade zeigt, wie groß ein Zusammenhang wäre. Die Rangkorrelation ist die Prüfung, die vorher festgelegt wurde. Ein Vorhersagetest vergleicht, ob die Bahnfahrzeit oder der Streckentyp den Verlust besser erklärt.
+**Eine wichtige Lücke.** Die kürzeste Bahnverbindung der Auswahl, München–Nürnberg (1:00 h), fehlt im Diagramm. Für 2019 verzeichnet Eurostat 128.044 Fluggäste, für 2024 fehlt die Meldung. Bei angenommenem vollständigem Wegfall läge ihr Punkt links unten bei −100 %. Diese Annahme prüfe ich getrennt für alle sieben Lücken.
 
-**Die Gerade.** Legt man eine Gerade durch die Punkte, verloren Strecken mit jeder Stunde längerer Bahnfahrt rund 7 Prozentpunkte **mehr**, also eher das Gegenteil der Erwartung. Berechnet ist sie nach Theil-Sen: Die Steigung ist der Median der Steigungen zwischen allen Punktpaaren, deshalb ändern einzelne Ausreißer sie kaum. In der Grafik ist sie nicht eingezeichnet. Sie ist auch sehr unsicher: Das 95-%-Konfidenzintervall, also der Bereich plausibler Werte, reicht von −17 bis +1 Prozentpunkten und schließt damit auch null ein.
+**Wie wird die Erwartung geprüft?** Wenn kurze Fahrzeiten mit besonders großen Verlusten einhergehen, stehen kleine Fahrzeiten neben besonders negativen Veränderungen. Beide Werte haben dann niedrige Ränge. Erwartet wird deshalb eine **positive** Rangkorrelation nach Spearman (ρ). Die Prüfregel stand vor der Berechnung der Bahnfahrzeiten fest. Die Flugzahlen waren bereits bekannt.
 
-**Die festgelegte Prüfung.** Sie schaut nur auf die Reihenfolge: Haben die Strecken mit der kürzesten Bahnfahrt auch am meisten verloren? Das misst die Rangkorrelation nach Spearman (ρ, zwischen −1 und +1). Festgelegt war: Die Erwartung gilt als gestützt, wenn ρ in zwei Rechnungen deutlich positiv ist (einseitiger Test, p < 0,05). Die erste Rechnung nimmt die 32 Strecken mit Zahlen für 2024. Die zweite nimmt alle 39 und zählt die 7 Strecken ohne Meldung als ganz weggefallen (−100 %). Herausgekommen ist ρ = −0,33 (95-%-Konfidenzintervall −0,61 bis 0,06) und ρ = −0,20, also beide Male eher das Gegenteil, aber auch das nicht sicher. Die Erwartung ist damit **nicht gestützt**. Fünf weitere festgelegte Prüfungen und einige Zusatzrechnungen ändern daran nichts (Tabelle unten).
+**Ergebnis.** Für die 32 vollständigen Strecken beträgt ρ = −0,33 (95-%-Bootstrap-Intervall −0,61 bis +0,06). Setzt man die sieben fehlenden Werte für 2024 auf null, ergibt sich ρ = −0,20 für 39 Strecken. Für die erwartete Richtung müssten beide einseitigen p-Werte unter 0,05 liegen. Sie betragen 0,966 und 0,883. Damit ist die Erwartung **nicht gestützt**. Auch für die Gegenrichtung liefern die beiden Hauptrechnungen keinen eindeutigen Beleg.
 
-**Woran das liegt.** Die Strecken mit der kürzesten Bahnfahrt führen fast alle nach Frankfurt: Von Stuttgart, Düsseldorf, Nürnberg, Hannover und Leipzig aus verloren sie nur 4 bis 25 %. Am meisten verloren [lange Strecken ohne Frankfurt oder München]{.ue}, etwa Hamburg–Köln (−87 %) und Berlin–Köln (−82 %). Lässt man die Frankfurter Strecken weg, dreht sich die Richtung: ρ = +0,22 (20 Strecken). Bei den 8 übrigen Strecken allein ist ρ = +0,45. Beides geht in die erwartete Richtung, ist aber schwach oder beruht auf sehr wenigen Strecken. Ein Einfluss der Bahn ist also nicht ausgeschlossen. Die Daten können ihn nur nicht zeigen, weil Frankfurt und München das Bild bestimmen.
+**Welche Strecken sind vergleichbar?** Unter den 32 vollständigen Fällen führen alle sieben Strecken mit weniger als 3:10 Stunden Bahnfahrt nach Frankfurt oder München. In diesem Zeitbereich fehlt die Vergleichsgruppe ohne Drehkreuz. Ohne Frankfurt wechselt das Vorzeichen auf ρ = +0,22 (20 Strecken). Ohne München ergibt sich ρ = −0,62 (19 Strecken). Die Stärke und sogar die Richtung des Zusammenhangs hängen also davon ab, welche Flughäfen vertreten sind.
 
 ```{=html}
-<details class="pruefungen"><summary>Alle Prüfungen im Überblick</summary>
+<details class="pruefungen"><summary>Hauptrechnungen, Gegenproben und statistische Grenzen</summary>
 ```
 
 | Rechnung | Strecken | ρ |
@@ -112,93 +101,102 @@ Wäre die Bahn entscheidend, lägen die Punkte links unten (schnelle Bahn, viel 
 | ohne alle Strecken von und nach München | 19 | −0,62² |
 | nur die übrigen Strecken | 8 | +0,45 |
 
-Erwartet war jeweils ein deutlich positiver Wert. Keine Rechnung erfüllt das. ¹ Bei der Reisegeschwindigkeit wäre ein deutlich negativer Wert erwartet; −0,04 ist praktisch null. ² Das einzige gesicherte Ergebnis (p = 0,004), und zwar in Gegenrichtung. Die Strecken teilen sich Flughäfen und sind deshalb nicht unabhängig voneinander. Die Rechnungen ohne Frankfurt oder München zeigen, wie stark das Ergebnis an diesen beiden Flughäfen hängt. Alle Werte stehen im Notebook, Abschnitt 10.3.
+¹ Für die Reisegeschwindigkeit kehrt sich die erwartete Richtung um. ² Ohne München liegt der **zweiseitige** p-Wert bei 0,004. Diese Zusatzanalyse ist explorativ. Die p-Werte sind nicht für die Vielzahl der Vergleiche korrigiert, und Strecken mit gemeinsamen Flughäfen können voneinander abhängen. Deshalb sind auch die p-Werte und Bootstrap-Intervalle der Hauptanalyse als Näherungen zu lesen. Die vollständigen Ergebnisse stehen im Notebook in Abschnitt 10.3.
+
+**Größenordnung.** Die Theil-Sen-Gerade hat eine Steigung von −6,9 Prozentpunkten je Stunde zusätzlicher Bahnfahrzeit. Das 95-%-Intervall reicht von −16,8 bis +0,9 Prozentpunkten und schließt null ein. Die Steigung beschreibt Unterschiede zwischen Strecken. Sie sagt nicht voraus, was eine Fahrzeitverkürzung bewirken würde.
 
 ```{=html}
 </details>
 ```
 
-**Der Vorhersagetest.** Deutlich besser passt der Streckentyp. Man nimmt jeweils eine Strecke heraus, sagt ihren Verlust aus den anderen Strecken vorher und vergleicht mit dem echten Wert. Mit dem Streckentyp liegt man im Durchschnitt um 17 Prozentpunkte daneben, mit der Bahnfahrzeit um 25 – kaum besser als ganz ohne Angabe (26). Diesen Test gab es erst nach der festgelegten Prüfung: Er prüft einen Befund nach, war aber nicht vorher festgelegt.
+**Was hilft bei der Vorhersage?** Ich lasse jeweils eine Strecke weg und schätze ihre Veränderung aus den anderen 31. Der mittlere absolute Fehler liegt beim allgemeinen Median bei 25,9 Prozentpunkten, bei einer Geraden über die Bahnfahrzeit bei 25,3 und beim Median der jeweiligen Streckengruppe bei 16,6. Der Gruppentyp liefert in diesem nachträglichen Vergleich die genauere Schätzung. Das ist keine Prognose für künftige Jahre.
 
-**Wichtig:** Von den übrigen Strecken haben nur 8 vollständige Zahlen. Sechs weitere haben für 2024 keine Meldung. Zählt man sie als ganz weggefallen, wird der Unterschied noch größer: Die übrigen Strecken verlieren dann im Median 85 % statt 79 %.
+**Wie empfindlich ist der Gruppenvergleich?** Sechs der sieben fehlenden Meldungen betreffen Strecken ohne Frankfurt oder München. Wenn diese Verbindungen vollständig weggefallen wären, läge der Median dieser Gruppe bei −85 % statt −79 %.
 
-**Zusammenhang, keine Ursache:** Dass Strecken von und nach Frankfurt oder München weniger verloren haben, beschreibt einen Unterschied. Warum es ihn gibt, zeigt der Vergleich nicht. Die beiden Gruppen unterscheiden sich auch in anderem. Zum Beispiel steigen in Frankfurt und München viele Fluggäste in Auslandsflüge um.
+**Eine mögliche Erklärung** sind Anschlussflüge an den Drehkreuzen. Wer weiterfliegt, bewertet vermutlich auch die Anreise zum Flughafen. Wie viele Reisende umsteigen, lässt sich aus den Streckensummen nicht ablesen.
 
 ## 2. Nachprüfung: Angebot und Fluggäste gingen zusammen zurück
 
-Warum haben die übrigen Strecken so viel mehr verloren? Zwei Erklärungen sind denkbar: Es wollten weniger Menschen fliegen (Nachfrage), oder die Fluggesellschaften haben Flüge gestrichen (Angebot). Um das zu prüfen, werden die Fluggäste mit den angebotenen Sitzplätzen verglichen.
+Wurden auf den Strecken mit den größten Verlusten auch besonders viele Sitzplätze gestrichen? Die Zeitreihe vergleicht beide Entwicklungen. Für einen durchgängigen Vergleich bleiben 27 Strecken mit vollständigen Jahreswerten.
 
 ```{=html}
 <figure class="grafik" aria-labelledby="g2-titel">
 <p class="g-titel" id="g2-titel">Fluggäste und Sitzplätze je Streckentyp, 2019 = 100</p>
 <p class="g-unter">Farben: <span class="fm">Frankfurt/München</span>, <span class="ue">übrige Strecken</span>. Durchgezogen: Fluggäste, gestrichelt: angebotene Sitzplätze. Fahren Sie mit der Maus über ein Jahr, um die Werte in Millionen zu sehen.</p>
 <div class="vl-grafik" data-src="grafiken/angebot_nachfrage.json"></div>
-<p class="g-text">2020 fielen beide Gruppen auf rund ein Viertel. Danach erholten sich nur die Strecken von und nach Frankfurt und München, auf 73 % der Fluggäste von 2019. Die übrigen blieben bei 24 %. In beiden Gruppen laufen Sitzplätze und Fluggäste fast parallel.</p>
+<p class="g-text">2020 fielen die Fluggastzahlen beider Gruppen auf etwa ein Viertel des Ausgangswerts. 2024 erreichten die 19 Strecken mit Frankfurt oder München wieder 73 % des Werts von 2019. Die acht übrigen Strecken lagen bei 24 %.</p>
 <figcaption>27 Strecken mit Werten in allen Jahren; 12 weggelassen, darunter Berlin–Frankfurt und Berlin–München wegen des Wechsels von Tegel zum BER 2020. Daten: Eurostat (avia_par_de), Fluggäste und Sitzplätze je Strecke.</figcaption>
 </figure>
 ```
 
-Zählt man alle Fluggäste einer Gruppe zusammen, sanken von 2019 bis 2024 auf den [24 Strecken von und nach Frankfurt oder München]{.fm} die Fluggäste um 33 % und die Sitzplätze um 38 %. Auf den [8 übrigen Strecken]{.ue} sanken die Fluggäste um 76 % und die Sitzplätze um 73 %. In beiden Gruppen wurde das Angebot also ungefähr so stark gekürzt, wie Fluggäste wegblieben.
+**Vergleich der beiden Endjahre.** Hier können fünf weitere Strecken einbezogen werden. Auf den 24 Strecken [mit Frankfurt oder München]{.fm} sank die Summe der Fluggäste um 33,4 %, die der Sitzplätze um 37,8 %. Auf den [acht übrigen Strecken]{.ue} waren es 76,4 % und 73,1 %.
 
-Auch die Auslastung, also der Anteil besetzter Sitze, ändert daran wenig. Sie stieg bei [Frankfurt/München]{.fm} leicht von 71 auf 76 % und fiel bei den [übrigen Strecken]{.ue} von 70 auf 62 %. Nach der Regel, die vor dieser Rechnung festgelegt wurde, ist das aber **nicht eindeutig**: Je nachdem, ab wie vielen Prozentpunkten man einen Unterschied zählt (3, 5 oder 10), fällt die Einordnung anders aus. Ganz „vorab“ war diese Regel allerdings nicht: Beim Festlegen waren zwei Zeilen der Sitzplatz-Daten schon zu sehen. Was zuerst kam – weniger Fluggäste oder weniger Flüge –, lässt sich mit Jahreswerten nicht trennen.
+Die Auslastung stieg in der ersten Gruppe von 70,6 auf 75,5 % und sank in der zweiten von 70,0 auf 61,6 %. Ob die Veränderungen als klein gelten, hängt von der gewählten Toleranz ab (3, 5 oder 10 Prozentpunkte). Bei der Festlegung dieser Grenzen waren zwei Datenzeilen bereits bekannt. Aus Jahreswerten lässt sich nicht ableiten, ob zuerst Flüge gestrichen wurden oder die Nachfrage sank.
 
-**Warum hier andere Zahlen stehen als oben:** Oben steht der Median je Strecke (Frankfurt/München −25 %). Hier steht die Summe aller Fluggäste einer Gruppe (−33 %), und darin zählen große Strecken wie Berlin–Frankfurt stärker. Die Grafik zeigt außerdem nur 19 der 24 Frankfurt/München-Strecken, weil sie Werte für jedes Jahr braucht. Deshalb endet die blaue Linie bei 73 (also −27 %).
+**Warum stehen hier drei Werte für Frankfurt und München?** Der Median von −25 % gewichtet alle 24 Strecken gleich. Der Rückgang um 33 % bezieht sich auf die Summe ihrer Fluggäste. Die blaue Linie zeigt nur die 19 Strecken mit durchgängiger Zeitreihe. Deren Fluggastzahl sank um 27 % und liegt damit bei 73 % des Ausgangswerts.
 
-## 3. Teilfrage: Wie viele Fluggäste träfe ein Flugverbot?
+## 3. Teilfrage: Welchen Anteil der Fluggäste würde eine Zeitgrenze erfassen?
 
-**So funktioniert die Regel in Frankreich:** Ein Inlandsflug ist dort verboten, wenn es zwischen den beiden Städten einen Zug ohne Umstieg gibt, der unter 2,5 Stunden braucht und mehrmals am Tag fährt. Außerdem muss man morgens hinfahren, am Ziel mehr als 8 Stunden bleiben und abends zurückfahren können. Hat ein Flughafen einen eigenen Fernbahnhof, zählt dieser Bahnhof.
+**Was wird gezählt?** Das Szenario zeigt, welche Strecken unter ein mögliches Flugverbot fallen würden. Wie viele Fluggäste zur Bahn wechseln oder wie viel CO₂ dadurch eingespart würde, bleibt offen. Für jede Zeitgrenze addiere ich die Fluggastzahlen der erfassten Strecken. Der Nenner bleibt gleich, nämlich 11.782.176 gemeldete Inlandsfluggäste im Jahr 2024. Für die 39 ausgewählten Strecken liegen Bahnfahrzeiten vor. Der übrige Verkehr (0,2 %) geht nur in den Nenner ein.
 
-**Zwei Varianten:** „Nur Fahrzeit“ fragt einfach, ob die schnellste Bahnverbindung kürzer ist als die gewählte Grenze. „Wie in Frankreich“ prüft zusätzlich alle französischen Bedingungen. Zwei davon legt die Regel nicht genau fest, hier gilt eine eigene Auslegung: „Mehrmals am Tag“ heißt mindestens zwei Direktzüge in jede Richtung, also die mildeste Lesart. Und die 8 Stunden Aufenthalt müssen an beiden Enden möglich sein, also für Reisende aus beiden Städten. Dafür braucht es einen Fahrplan mit allen Zügen und den Bahnhöfen an den Flughäfen. Deshalb rechnet diese Variante mit dem Fahrplan 2027 (mehr dazu auf der Seite [Daten](02-data-analysis.qmd#wofür-zusätzlich-der-fahrplan-2027-gebraucht-wird)). Die Fluggäste sind in beiden Fällen die von 2024.
+**Was ändert sich durch den Fahrplan, was durch die Regel?** In den ersten beiden Varianten zählt die Bahnfahrzeit zwischen den Stadtbahnhöfen, auch mit Umstieg. Ich vergleiche die [Fahrplandaten 2024 und 2027](02-data-analysis.qmd#wofür-zusätzlich-der-fahrplan-2027-gebraucht-wird). Erst danach kommen beim gleichen Fahrplan 2027 zusätzliche Bedingungen hinzu.
+
+| Variante | Bis 2:30 h | Bis 4:00 h |
+|:--|--:|--:|
+| Nur Fahrzeit 2024 | 11,1 % | 56,1 % |
+| Nur Fahrzeit 2027 | 11,1 % | 54,0 % |
+| Zusatzbedingungen 2027 | 6,2 % | 18,1 % |
+
+Bei vier Stunden sinkt der erfasste Anteil beim Wechsel der Fahrplangrundlage um 2,1 Prozentpunkte. Mit den zusätzlichen Bedingungen sind es nochmals 35,9 Prozentpunkte weniger.
+
+**Vereinfachtes Szenario nach französischem Vorbild.** Für beide Richtungen müssen an jedem der drei Untersuchungstage mindestens zwei Direktzüge innerhalb der Zeitgrenze fahren. An beiden Zielen müssen mehr als acht Stunden Aufenthalt möglich sein. Wo im untersuchten Fahrplan Fernzüge am Flughafen halten, verwende ich dessen Bahnhof.
+
+**Unterschied zum französischen Vorbild von 2023.** Die damalige Vorschrift verlangte weniger als 2:30 Stunden je Richtung. Ihre Bahnhofsregel bezog sich auf den größeren der beiden Flughäfen bei direkter Hochgeschwindigkeitsanbindung. Auch die Bezahlbarkeit und die ganzjährige Verfügbarkeit spielten eine Rolle. Das Modell prüft drei Tage im Dezember und keine Preise. Es zählt die gewählte Grenze mit (≤). Ob man genau 150 Minuten mitzählt, ändert hier in keiner Variante das Ergebnis. [Originalregelung, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14)
 
 ```{=html}
 <figure class="grafik" aria-labelledby="g3a-titel">
 <p class="g-titel" id="g3a-titel">Betroffene Fluggäste 2024 bei einer Grenze von 2,5 Stunden Bahnfahrt</p>
 <p class="g-unter">100 Kästchen stehen für alle Fluggäste 2024 auf innerdeutschen Strecken; ein Kästchen ist etwa 1 %.</p>
 <div class="vl-grafik" data-src="grafiken/punktraster.json"></div>
-<p class="g-text">Selbst wenn nur die Fahrzeit zählt, bleiben fast neun von zehn Fluggästen unberührt.</p>
-<figcaption>Grenze 2,5 Stunden wie in Frankreich. „Nur Fahrzeit“: schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Fahrplan Juli 2024. „Wie in Frankreich“: alle Bedingungen der französischen Regel, Fahrplan 2027. Prozentwerte gerundet. Daten: Eurostat (avia_par_de); Fahrpläne: Deutsche Bahn, gtfs.de/DELFI.</figcaption>
+<p class="g-text">Bei 2:30 Stunden bleiben mit den Zusatzbedingungen drei der fünf Verbindungen übrig. Düsseldorf–Frankfurt und Frankfurt–Hannover haben an den gewählten Bahnhöfen zu wenige passende Direktzüge.</p>
+<figcaption>Gerundete Anteile am gemeldeten Inlandsverkehr 2024. Beide Fahrpläne erfassen bei 2:30 Stunden allein nach Fahrzeit dieselben fünf Strecken mit Verkehr. Die Zusatzbedingungen gelten hier für den Fahrplan 2027. Quellen: Eurostat, DB-Soll-Daten und gtfs.de/DELFI. Eigene Berechnung.</figcaption>
 </figure>
 ```
 
-Und bei anderen Grenzen? Das zeigt die nächste Grafik.
+Bei welcher Zeitgrenze wäre die Hälfte des gemeldeten Verkehrs erfasst?
 
 ```{=html}
 <figure class="grafik" aria-labelledby="g3-titel">
 <p class="g-titel" id="g3-titel">Anteil der Fluggäste 2024 auf Strecken, die ein Verbot treffen würde</p>
-<p class="g-unter">So funktioniert die Grafik: Oben wählen Sie die Regel, „nur Fahrzeit“ oder „wie in Frankreich“. Mit dem Regler legen Sie fest, bis zu welcher Bahnfahrzeit Flüge verboten wären. Die Kurve zeigt, welcher Anteil der Fluggäste 2024 dann betroffen wäre; darunter stehen die betroffenen Strecken.</p>
+<p class="g-unter">Wählen Sie eine Variante und verschieben Sie die Zeitgrenze. Die Liste zeigt nur Strecken mit gemeldeten Fluggästen im Jahr 2024.</p>
 <div class="vl-grafik" data-src="grafiken/szenario.json"></div>
-<p class="g-text">Bei 2,5 Stunden wie in Frankreich wären 11 % der Fluggäste betroffen (5 Strecken), mit allen französischen Bedingungen nur 6 % (3 Strecken). Erst ab etwa 4 Stunden Bahnfahrt wäre mehr als die Hälfte betroffen.</p>
-<figcaption>Anteil an allen Fluggästen 2024 auf den 48 Inlandsstrecken. „Nur Fahrzeit“: schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Fahrplan Juli 2024. „Wie in Frankreich“: alle Bedingungen der französischen Regel (siehe oben), Fahrplan 2027. Daten: Eurostat (avia_par_de); Fahrpläne: Deutsche Bahn, gtfs.de/DELFI.</figcaption>
+<p class="g-text" data-szenario-text aria-live="polite" aria-atomic="true">Bei höchstens 2:30 Stunden entfallen im Fahrplan 2024 auf fünf Strecken 11,1 % des gemeldeten Verkehrs.</p>
+<figcaption>Die Schwelle schließt die angegebene Zeit ein. Der Regler arbeitet in Fünf-Minuten-Schritten. Die genauen Schwellenwerte stammen aus den einzelnen Streckenzeiten. Bezugsgröße sind alle gemeldeten Inlandsfluggäste 2024. Quellen: Eurostat, Deutsche Bahn und gtfs.de/DELFI. Eigene Szenariorechnung.</figcaption>
 </figure>
 ```
 
 ## Einordnung
 
-Andere Studien finden über längere Zeiträume, dass schnellere Bahnverbindungen Fluggäste kosten (Oesingmann & Ennen 2025, für 2002 bis 2019). Das widerspricht diesem Ergebnis nicht unbedingt. Hier werden Strecken **untereinander** verglichen, und das in einer Zeit mit einem sehr großen Einbruch durch Corona. Ein so großer Einbruch kann den Einfluss der Bahn überdecken. Zum Ergebnis passt, dass auch die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt auf die Fluggäste hatte (Wozny 2025).
+Oesingmann und Ennen (2025) untersuchen, wie sich der Flugverkehr zwischen 2002 und 2019 veränderte, wenn der Zug schneller wurde. Sie finden einen Rückgang. Wozny (2025) findet für die Schnellfahrstrecke Berlin–München keinen statistisch eindeutigen Effekt auf die Gesamtzahl der Fluggäste. Hier geht es um eine andere Frage. Ich vergleiche unterschiedlich lange Bahnfahrzeiten zwischen Strecken im Jahr 2024. Das erlaubt keine Aussage über die Wirkung eines Bahnausbaus.
 
 ## Was heißt das?
 
-Die Daten beschreiben, was passiert ist; Ursachen zeigen sie nicht. Mit dieser Vorsicht lassen sich vier Folgerungen ziehen.
-
-- **Ein Verbot wie in Frankreich würde in Deutschland wenig bewegen.** Bei 2,5 Stunden träfe es 11 % der Fluggäste, mit allen französischen Bedingungen 6 %. Mehr als die Hälfte träfe es erst ab etwa 4 Stunden Bahnfahrt.
-- **Die Bahnfahrzeit allein erklärt nicht, wo Inlandsflüge verloren haben.** Für Strecken mit schneller Bahn zeigen die Daten keine größeren Verluste. Ob die Bahn auf den übrigen Strecken eine Rolle spielt, lässt sich mit 8 Strecken nicht klären.
-- **Auf den übrigen Strecken ist das meiste schon weg.** Dort sind seit 2019 rund drei Viertel der Sitzplätze verschwunden, und nach Corona kam kaum etwas zurück. Ein Verbot träfe dort nur noch wenige: 2024 flogen auf diesen Strecken 12 % aller Inlandsfluggäste, 2019 waren es knapp 30 %.
-- **Wer über Inlandsflüge entscheidet, muss Frankfurt und München mitdenken.** 2024 flogen fast neun von zehn Inlandsfluggästen von oder nach Frankfurt oder München, 2019 gut zwei Drittel. Ob sie auf die Bahn umsteigen würden, hängt vermutlich eher davon ab, wie gut die Bahn die Flughäfen anbindet, als von der Fahrzeit zwischen den Hauptbahnhöfen. Das ist eine Frage für weitere Arbeit, kein Ergebnis dieses Projekts.
+- **Die Zeitgrenze kann einzelne große Verbindungen einschließen.** Im Fahrplan 2024 steigt der erfasste Anteil von 44,1 % bei 3:53 Stunden auf 54,0 % bei 3:54 Stunden. Dann kommt Berlin–Frankfurt mit 1.166.945 Fluggästen hinzu. Der Sprung folgt aus der gewählten Grenze und dem aufgerundeten Fahrzeitmittel.
+- **Die Bedingungen entscheiden mit.** Nach reiner Fahrzeit wird die Hälfte in beiden Fahrplänen bei 3:54 Stunden überschritten. Mit den Zusatzbedingungen werden selbst bei 6:30 Stunden nur 21,2 % erreicht.
+- **Die Anbindung der Drehkreuze verdient eine eigene Untersuchung.** Der Anteil der Fluggäste auf Strecken mit Frankfurt oder München stieg von 68,4 % auf 87,8 %. Für eine Verkehrsentscheidung wäre wichtig, wie viele Menschen dort weiterfliegen und welche Bahnverbindungen ihre gesamte Reise abdecken.
 
 ## Ausblick: Was ein agentenbasiertes Modell ergänzen könnte
 
-Dieses Projekt zählt, **wen** eine Regel träfe. Wie sich die Menschen dann entscheiden – Bahn, Umweg über einen anderen Flughafen, Auto oder gar nicht reisen –, kann eine Zählung nicht zeigen. Das können agentenbasierte Modelle: Darin entscheiden viele einzelne Personen nach eigenen Regeln, das Gesamtbild ergibt sich aus diesen Entscheidungen, und eine Maßnahme wie ein Flugverbot lässt sich als Szenario durchspielen.
+Die Zählung beschreibt, welche Verbindungen eine Regel erfasst. Ein agentenbasiertes Modell könnte anschließend verschiedene Reaktionen abbilden. Reisende könnten die Bahn wählen, einen anderen Flughafen nutzen, Auto fahren oder auf die Reise verzichten.
 
-Ein Beispiel aus der Forschung an der TU Berlin zeigt, wo dabei eine Lücke liegt. Das Mobility Transition Model (MoTMo) lässt Flugreisen und den Fernverkehr der Bahn bewusst weg, weil Menschen darüber in einem ganz anderen Zusammenhang entscheiden als über ihre Alltagswege (Schutera, Scholz & Wolf 2026). Genau diesen Teil des Verkehrs beschreibt dieses Projekt mit Daten. Für ein eigenes Modell fehlen aber Daten: einzelne Reisen von Haustür zu Haustür, der Anteil der Umsteiger in Frankfurt und München, Preise und Takte.
+Schutera, Scholz und Wolf (2026) konzentrieren sich auf Alltagsmobilität und grenzen Flugreisen und öffentlichen Fernverkehr wegen anderer Entscheidungssituationen aus. Für diese Reisen wären etwa Tür-zu-Tür-Zeiten, Preise, Takte und Anschlussflüge als Eingaben nötig.
 
 ::: {.grenzen}
 **Was diese Ergebnisse nicht zeigen**
 
-- **Keine Ursache.** Die Ergebnisse zeigen Zusammenhänge. Frankfurt und München sind Drehkreuze, an denen viele Fluggäste in Auslandsflüge umsteigen. Das erklärt vermutlich einen Teil des Unterschieds, lässt sich mit diesen Daten aber nicht trennen.
-- **Nicht, was nach einem Verbot passiert.** Das Szenario zählt nur, wen eine Regel träfe. Wie viele Menschen dann wirklich mit der Bahn fahren würden, sagt es nicht.
-- **Wenige übrige Strecken.** Es gibt nur 8 übrige Strecken mit vollständigen Zahlen. Einzelne Strecken können das Bild dort verschieben.
-- **Abhängig von Frankfurt und München.** Lässt man die Frankfurter Strecken weg, dreht sich die Richtung des Zusammenhangs; ohne die Münchner wird er deutlich gegenläufig. Die Strecken teilen sich Flughäfen und sind deshalb nicht unabhängig voneinander.
-- **Keine Veränderung der Bahn.** Verglichen wird die Bahnfahrzeit von 2024 zwischen den Strecken. Ob die Bahn auf einzelnen Strecken zwischen 2019 und 2024 schneller geworden ist und gerade dort mehr Fluggäste fehlen, wurde nicht untersucht.
+- Die beiden Vergleichsjahre umfassen den Einbruch während der Pandemie. Andere Veränderungen des Angebots oder der Nachfrage lassen sich nicht isolieren.
+- Acht vollständige Strecken ohne die beiden Drehkreuze sind eine schmale Vergleichsbasis. Gemeinsame Flughäfen verbinden die Beobachtungen auch statistisch.
+- Erfasste Fluggäste sind weder prognostizierte Bahnreisende noch eingesparte Emissionen.
 :::
 
 ## Nachrechnen
@@ -208,6 +206,8 @@ Alle Rechnungen stehen im Notebook [`ipynb-collection/current.ipynb`](https://gi
 ## Literatur
 
 ::: {.literatur}
+Frankreich. *Code des transports*, [Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14), Fassung vom 14.05.2026. Historischer Bezug für die Modellannahmen zum Dekret Nr. 2023-385 vom 22.05.2023.
+
 Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy*, 21, 101549. <https://doi.org/10.1016/j.cstp.2025.101549>. Frei zugänglich: <https://elib.dlr.de/215637>
 
 Schutera, S., Scholz, G. & Wolf, S. (2026). MOZAIC: A mathematical approach to formalizing behavioral theories – applied to an agent-based model of mobility. *Frontiers in Social Psychology*, 4, 1772740. <https://doi.org/10.3389/frsps.2026.1772740>

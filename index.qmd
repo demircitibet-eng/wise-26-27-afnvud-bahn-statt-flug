@@ -1,6 +1,6 @@
 ---
-pagetitle: "Haben Flugstrecken mit schneller Bahn mehr Fluggäste verloren?"
-description: "Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit"
+pagetitle: "Sanken die Fluggastzahlen bei schneller Bahn stärker?"
+description: "Prozentuale Veränderung je Inlandsstrecke von 2019 bis 2024 und Bahnfahrzeit 2024"
 title-block-banner: false
 ---
 
@@ -28,8 +28,8 @@ title-block-banner: false
 ```{=html}
 <section class="einstieg" aria-labelledby="einstieg-titel">
 <p class="einstieg-ober">Datenprojekt · TU Berlin · Wintersemester 2026/27</p>
-<h1 id="einstieg-titel" class="einstieg-titel">Haben Flugstrecken mit schneller Bahn mehr Fluggäste verloren?</h1>
-<p class="einstieg-unter">Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit</p>
+<h1 id="einstieg-titel" class="einstieg-titel">Sanken die Fluggastzahlen bei schneller Bahn stärker?</h1>
+<p class="einstieg-unter">Prozentuale Veränderung je Inlandsstrecke von 2019 bis 2024 und Bahnfahrzeit 2024</p>
 <svg class="einstieg-szene" viewBox="0 0 800 170" aria-hidden="true" focusable="false">
   <g class="wolken" fill="#e3eaf1">
     <g transform="translate(110,30)"><ellipse cx="26" cy="16" rx="26" ry="8"/><circle cx="18" cy="11" r="8"/><circle cx="31" cy="8" r="10"/></g>
@@ -74,15 +74,15 @@ title-block-banner: false
 ::: {.kacheln #kennzahlen}
 ::: {.kachel}
 [−49 %]{.zahl zaehlen="-49" einheit="prozent"}
-[weniger Fluggäste auf innerdeutschen Strecken 2024 als 2019 (22,9 → 11,8 Mio.)]{.text}
+[Veränderung auf allen 48 Inlandsstrecken von 2019 bis 2024 (22,9 auf 11,8 Mio. Fluggäste)]{.text}
 :::
 ::: {.kachel}
 [39]{.zahl zaehlen="39"}
-[Strecken untersucht, zusammen 99,8 % aller Inlandsfluggäste 2024; für 32 davon gibt es Zahlen für 2019 und 2024]{.text}
+[Strecken mit mindestens 100.000 Fluggästen 2019. Für 32 liegen auch 2024 Zahlen vor.]{.text}
 :::
 ::: {.kachel}
 [1:00–6:17]{.zahl}
-[Stunden braucht die Bahn zwischen den Flughafenstädten: von München–Nürnberg bis Dresden–Düsseldorf]{.text}
+[Stunden beträgt die Spannweite der Bahnfahrzeiten auf den 39 ausgewählten Strecken.]{.text}
 :::
 :::
 
@@ -91,41 +91,41 @@ title-block-banner: false
 <p class="g-titel" id="karte-titel">Innerdeutsche Flugstrecken 2019 und 2024</p>
 <p class="g-unter">So lesen Sie die Karte: Je breiter die Linie, desto mehr Fluggäste. Schalten Sie rechts zwischen 2019 und 2024 um. Links können Sie einen Flughafen wählen; fahren Sie mit der Maus über eine Strecke, erscheinen die Zahlen.</p>
 <div class="vl-grafik kartengrafik" data-src="grafiken/karte_strecken.json"></div>
-<p class="g-text">Beim Umschalten von 2019 auf 2024 werden fast alle Linien schmaler. Von den 32 Strecken mit Meldung 2024 hat nur eine Fluggäste dazugewonnen (München–Stuttgart). 7 Strecken haben 2024 gar keine Meldung; sie erscheinen dann gestrichelt.</p>
-<figcaption>39 Strecken mit 99,8 % der Fluggäste 2024; Strecken ohne Meldung 2024 zählen dort als 0. Auf diesen 39 Strecken sanken die Fluggäste von 22,5 auf 11,8 Mio. (−48 %); die −49 % oben beziehen sich auf alle 48 Inlandsstrecken. Daten: Eurostat (avia_par_de), Fluggäste je Strecke; Flughafen-Koordinaten: OurAirports; Umriss: Natural Earth.</figcaption>
+<p class="g-text">Auf 31 der 32 Strecken mit Zahlen für beide Jahre sank die Fluggastzahl. Nur München–Stuttgart legte zu. Sieben gestrichelte Verbindungen haben 2024 keine Meldung.</p>
+<figcaption>Für die 39 ausgewählten Strecken sank die Summe der gemeldeten Fluggäste von 22,5 auf 11,8 Mio. (−48 %). Fehlende Werte tragen zur Summe nichts bei. Die −49 % oben beziehen sich auf alle 48 Strecken. Quellen: Eurostat (avia_par_de), OurAirports und Natural Earth.</figcaption>
 </figure>
 ```
 
 ## Worum es geht
 
-Zwischen 2019 und 2024 hat sich die Zahl der Fluggäste auf innerdeutschen Strecken fast halbiert. Das Deutsche Zentrum für Luft- und Raumfahrt kommt für den Inlandsluftverkehr auf einen ähnlichen Rückgang von 51 % (DLR 2025). Gleichzeitig wird diskutiert, ob die Bahn Inlandsflüge ersetzen kann. Frankreich verbietet seit Mai 2023 Inlandsflüge, wenn ein Zug ohne Umstieg dieselbe Strecke in weniger als 2,5 Stunden schafft (Décret n° 2023-385). Betroffen waren damit nur drei Strecken ab Paris-Orly (Ministère de la Transition écologique 2023).
+2019 meldeten die Flughäfen für innerdeutsche Verbindungen 22,9 Millionen Fluggäste, 2024 waren es 11,8 Millionen. Könnte die Bahn gerade dort Flüge ersetzen, wo sie besonders schnell ist? Frankreich legte 2023 für bestimmte Inlandsflüge eine Grenze von weniger als zweieinhalb Stunden Zugfahrt fest. Dabei spielten auch Direktverbindungen und die Zeit am Ziel eine Rolle ([Code des transports, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14)).
 
-Für Deutschland gibt es dazu schon Studien. Reiter u. a. (2022) schätzen für 87 Flugverbindungen, wie viel CO₂ es sparen würde, sie durch die Bahn zu ersetzen. Bruno u. a. (2025) rechnen Verbote mit Grenzen zwischen 2,5 und 6,5 Stunden Bahnfahrt durch. Oesingmann und Ennen (2025) zeigen für die Jahre 2002 bis 2019, dass schnellere Bahnverbindungen Fluggäste kosten. Wozny (2025) findet dagegen für die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt.
+Reiter u. a. (2022) untersuchen für 87 Flugverbindungen in Deutschland, wie sich ein Wechsel zur Bahn auf die Emissionen auswirken könnte. Bruno u. a. (2025) vergleichen unter anderem Reisezeiten und Bahnkapazitäten bei unterschiedlichen Verboten. Andere Arbeiten untersuchen, was nach einem Bahnausbau mit dem Flugverkehr geschah, etwa Oesingmann und Ennen (2025) für 2002 bis 2019 und Wozny (2025) für Berlin–München.
 
-**Was fehlt:** Zwei dieser Studien rechnen Szenarien durch, eine endet 2019, eine betrachtet nur eine einzige Strecke. Was zwischen 2019 und 2024 auf allen Inlandsstrecken tatsächlich passiert ist – Strecke für Strecke und neben der Bahnfahrzeit –, zeigen sie nicht. Genau das macht dieses Projekt.
+**Der Beitrag dieser Untersuchung** liegt im Vergleich einzelner Strecken über den Einbruch des Flugverkehrs hinweg. Dazu verbinde ich die Fluggastzahlen mit Bahnfahrzeiten, die ich aus Zugfahrplänen berechnet habe.
 
 ## Fragen und Ziel
 
 ::: {.frage}
-**Forschungsfrage:** Haben innerdeutsche Flugstrecken, auf denen die Bahn eine schnelle Alternative ist, seit 2019 mehr Fluggäste verloren als andere?
+**Forschungsfrage** — Ging die Fluggastzahl von 2019 bis 2024 auf innerdeutschen Strecken mit kürzerer Bahnfahrzeit im Jahr 2024 prozentual stärker zurück?
 
-**Teilfrage:** Wie viele Fluggäste träfe ein Flugverbot, das gilt, wenn die Bahn unter einer bestimmten Fahrzeit bleibt (wie in Frankreich)?
+**Teilfrage** — Welcher Anteil der 2024 gemeldeten Fluggäste entfällt auf Strecken, die bei verschiedenen Zeitgrenzen unter ein mögliches Flugverbot fielen?
 
 **Ziel:** Zahlen aus offenen Daten für die aktuelle Debatte um Inlandsflugverbote liefern.
 :::
 
-**Was erwartet wurde:** Wo die Bahn schnell ist, steigen mehr Menschen vom Flugzeug auf den Zug um. Dann müssten gerade diese Strecken viele Fluggäste verloren haben. Diese Erwartung und die Regel, mit der sie geprüft wird, standen fest, bevor die Bahnfahrzeiten berechnet waren. Die Flugzahlen waren da allerdings schon bekannt.
+**Erwartung.** Wenn eine kurze Bahnreise den Wechsel zum Zug erleichtert, könnten die Fluggastzahlen auf diesen Strecken stärker gesunken sein. Als ich diese Erwartung und die Prüfregel festlegte, kannte ich die Fluggastzahlen bereits. Die Bahnfahrzeiten für 2024 hatte ich noch nicht berechnet.
 
-**Wie vorgegangen wird:** Für jede Inlandsstrecke wird verglichen, wie viele Fluggäste 2019 und 2024 geflogen sind. Das wird neben die schnellste Bahnfahrt zwischen den beiden Städten gelegt. Für die Teilfrage wird gezählt, wie viele Fluggäste 2024 auf Strecken flogen, die unter ein solches Verbot fallen würden.
+**Vorgehen.** Die Hauptanalyse vergleicht 32 Verbindungen mit gemeldeten Fluggastzahlen in beiden Jahren. Für die sieben weiteren Strecken prüfe ich gesondert, was sich bei einem angenommenen vollständigen Wegfall ändert. Das Szenario zählt anschließend für jede Zeitgrenze, wie viele Fluggäste die jeweiligen Strecken 2024 hatten.
 
 ::: {.grenzen}
 **Was die Daten zeigen können – und was nicht**
 
-Die Daten zeigen, ob die Bahnfahrzeit und der Rückgang der Fluggäste zusammenhängen. Ob die Bahn den Rückgang verursacht hat, zeigen sie nicht.
+Der Vergleich zeigt, ob kurze Bahnfahrzeiten mit größeren Rückgängen einhergingen. Er misst die Fahrzeit im Jahr 2024. Ob eine Beschleunigung der Bahn auf derselben Strecke Menschen zum Umsteigen bewegt hat, bleibt offen.
 
-Außerdem zählen sie nur, wie viele Menschen im Jahr auf einer Strecke geflogen sind, nicht, wer wohin weiterreist. Wer zum Beispiel in Frankfurt in einen Auslandsflug umsteigt, ist darin nicht zu erkennen.
+Eurostat zählt beförderte Fluggäste je Strecke. Wer mehrfach fliegt, kann mehrfach eingehen. Auch eine Weiterreise über Frankfurt oder München lässt sich aus diesen Summen nicht ablesen.
 
-Und die Bahnfahrzeit ist die schnellste Verbindung laut Fahrplan. Preis, Takt, Verspätungen und der Weg zum Bahnhof sind darin nicht enthalten.
+Die Bahnfahrzeit ist der auf volle Minuten aufgerundete Mittelwert der schnellsten planmäßigen Hin- und Rückfahrt. Preise, Verspätungen und Wege zum Bahnhof bleiben außen vor.
 :::
 
 ## Überblick über das Projekt
@@ -135,7 +135,7 @@ Die Seite folgt dem Weg der Untersuchung: erst die Daten, dann die Auswertung.
 ::: {.karten}
 [**Daten**<span>Woher die Zahlen kommen, wie die Bahnfahrzeiten berechnet wurden und wo die Grenzen der Daten liegen.</span>](02-data-analysis.qmd){.karte}
 
-[**Datenexploration**<span>Die Antwort auf die Forschungsfrage, eine Nachprüfung und die Antwort auf die Teilfrage – in drei Grafiken, mit Regler zum Ausprobieren.</span>](03-data-exploration.qmd){.karte}
+[**Datenexploration**<span>Welche Strecken verloren besonders viele Fluggäste? Welche würde ein Verbot erfassen? Mit interaktiven Grafiken und Gegenproben.</span>](03-data-exploration.qmd){.karte}
 
 [**Über das Projekt**<span>Worum es in wenigen Sätzen geht, wer es gemacht hat und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
 :::
@@ -143,13 +143,9 @@ Die Seite folgt dem Weg der Untersuchung: erst die Daten, dann die Auswertung.
 ## Literatur
 
 ::: {.literatur}
-Bruno, F., Maghrour Zefreh, M., Fröidh, O. & Cats, O. (2025). Replacing short-haul flights with train travel: Exploring impacts, capacity requirements and policy implications. *Transport Policy*, 171, 326–343.
+Bruno, F., Maghrour Zefreh, M., Fröidh, O. & Cats, O. (2025). Replacing short-haul flights with train travel: Exploring impacts, capacity requirements and policy implications. *Transport Policy*, 171, 326–343. <https://doi.org/10.1016/j.tranpol.2025.05.031>
 
-Décret n° 2023-385 du 22 mai 2023 précisant les conditions d'application de l'interdiction des services réguliers de transport aérien public de passagers intérieurs dont le trajet est également assuré par voie ferrée en moins de deux heures trente. *Journal officiel* vom 23.05.2023, Text Nr. 9.
-
-DLR – Deutsches Zentrum für Luft- und Raumfahrt (2025). *Executive Summary* des Berichts im Auftrag des BMDV zu Luftverkehr und Standortkosten in Deutschland (Kölker, K., Oesingmann, K., Plesch, D., Timmer, M. & Wozny, F.). Berlin, 20.03.2025.
-
-Ministère de la Transition écologique (2023). Clément Beaune salue la publication du décret qui rend effective l'interdiction des lignes aériennes en cas d'alternative de moins de 2h30 en train. Pressemitteilung, 23.05.2023.
+Frankreich. *Code des transports*, [Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14), Fassung vom 14.05.2026. Historischer Bezug für die Modellannahmen zum Dekret Nr. 2023-385 vom 22.05.2023.
 
 Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy*, 21, 101549. <https://doi.org/10.1016/j.cstp.2025.101549>. Frei zugänglich: <https://elib.dlr.de/215637>
 
