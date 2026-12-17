@@ -2,7 +2,7 @@
 title: "Über das Projekt"
 ---
 
-Dieses Projekt untersucht, ob innerdeutsche Flugstrecken mit schneller Bahnverbindung zwischen 2019 und 2024 mehr Fluggäste verloren haben als Strecken mit langsamer Bahn, und schätzt ab, wie viel Inlandsflugverkehr eine Regel wie in Frankreich in Deutschland treffen würde. Grundlage sind Fluggastzahlen von Eurostat und selbst aus Fahrplänen berechnete Bahnfahrzeiten. Es entstand im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften“ an der TU Berlin im Wintersemester 2026/27.
+Dieses Projekt fragt, ob innerdeutsche Flugstrecken, auf denen die Bahn eine schnelle Alternative ist, seit 2019 mehr Fluggäste verloren haben als andere, und wie viele Fluggäste ein Flugverbot wie in Frankreich in Deutschland träfe. Ziel ist es, Zahlen aus offenen Daten für die Debatte um Inlandsflugverbote zu liefern. Grundlage sind Fluggastzahlen von Eurostat und selbst aus Fahrplänen berechnete Bahnfahrzeiten. Das Projekt entstand im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften“ an der TU Berlin im Wintersemester 2026/27.
 
 **Autor:** Tibet Demirci  
 **Code und Daten:** [github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug)  

@@ -16,24 +16,26 @@ subtitle: "Antwort: Nein. Strecken mit schneller Bahn haben nicht mehr Fluggäst
 :::
 ::: {.kachel}
 [11 %]{.zahl}
-[der Fluggäste 2024 träfe ein Verbot bei Bahnfahrt unter 2,5 Stunden (Fahrplan 2024); mit allen Bedingungen wie in Frankreich 6 % (Fahrplan 2027)]{.text}
+[der Fluggäste 2024 träfe ein Verbot bei Bahnfahrt unter 2,5 Stunden; mit allen Bedingungen wie in Frankreich 6 %]{.text}
 :::
 :::
 
 ::: {.kurz}
 [Kurz gesagt]{.kurz-titel}
-**Antwort auf die Forschungsfrage: Nein.** Strecken mit schneller Bahn haben nicht mehr Fluggäste verloren als Strecken mit langsamer Bahn. Viel deutlicher ist ein anderer Unterschied: Strecken von und nach Frankfurt oder München verloren rund ein Viertel ihrer Fluggäste, die übrigen rund vier Fünftel – und dort wurden auch die Sitzplätze ungefähr genauso stark gekürzt. **Zum Ziel:** Ein Verbot bei Bahnfahrt unter 2,5 Stunden träfe 11 % der Fluggäste, mit allen Bedingungen wie in Frankreich 6 %.
+**Forschungsfrage: Nein.** Strecken, auf denen die Bahn schnell ist, haben nicht mehr Fluggäste verloren als andere. Viel deutlicher ist ein anderer Unterschied: Strecken von und nach Frankfurt oder München verloren rund ein Viertel ihrer Fluggäste, die übrigen rund vier Fünftel. Dort wurden auch die Sitzplätze ungefähr genauso stark gekürzt. **Teilfrage:** Ein Verbot bei einer Bahnfahrt unter 2,5 Stunden träfe 11 % der Fluggäste, mit allen Bedingungen wie in Frankreich 6 %.
 :::
 
 ## Vorgehen
 
-Die Auswertung hat drei Schritte:
+Die Auswertung hat drei Teile.
 
-1. **Forschungsfrage:** Für jede der 32 Strecken mit vollständigen Daten 2019 und 2024 wird die Veränderung der Fluggäste neben die schnellste Bahnfahrt 2024 gelegt. Geprüft wird mit einer Rangkorrelation (Spearman) nach einer Regel, die festgelegt wurde, bevor die Bahnfahrzeiten berechnet waren.
-2. **Nachprüfung:** Der Vergleich zeigt einen anderen, deutlicheren Unterschied: zwischen Strecken von und nach Frankfurt oder München und den übrigen. Geprüft wird, ob dort eher das Angebot oder eher die Nachfrage zurückging.
-3. **Ziel:** Für verschiedene Schwellen der Bahnfahrzeit wird gezählt, welcher Anteil der Fluggäste 2024 unter ein Verbot fiele.
+**Zuerst die Forschungsfrage.** Für jede der 32 Strecken mit Zahlen für 2019 und 2024 wird ausgerechnet, wie viele Fluggäste sie verloren hat. Das wird neben ihre Bahnfahrzeit gelegt. Wie das Ergebnis bewertet wird, stand fest, bevor die Bahnfahrzeiten berechnet waren.
 
-**Median:** Bei „im Mittel“ ist hier immer der Median gemeint – die mittlere Strecke: Die Hälfte der Strecken verlor mehr, die andere Hälfte weniger.
+**Dann eine Nachprüfung.** Dabei fiel ein anderer, viel deutlicherer Unterschied auf: der zwischen Strecken von und nach Frankfurt oder München und allen übrigen. Die Nachprüfung fragt, ob auf den übrigen Strecken eher die Fluggäste ausblieben oder eher die Fluggesellschaften Flüge strichen.
+
+**Zuletzt die Teilfrage.** Für verschiedene Grenzen der Bahnfahrzeit wird gezählt, wie viele Fluggäste 2024 unter ein Verbot fielen.
+
+**Ein Wort vorab:** Wenn hier von „im Mittel“ die Rede ist, ist der Median gemeint, also die mittlere Strecke: Die Hälfte der Strecken verlor mehr, die andere Hälfte weniger.
 
 ## 1. Forschungsfrage: Mit schneller Bahn nicht mehr Fluggäste verloren
 
@@ -47,17 +49,19 @@ Die Auswertung hat drei Schritte:
 </figure>
 ```
 
-Wäre die Bahn entscheidend, lägen die Punkte links unten (schnelle Bahn, starker Rückgang) und rechts oben. Das ist nicht der Fall. Rechnerisch verloren Strecken je Stunde längerer Bahnfahrt sogar rund 7 Prozentpunkte **mehr** – also eher umgekehrt als erwartet. Die Unsicherheit ist aber groß: Das 95-%-Konfidenzintervall reicht von −17 bis +1 Prozentpunkten und schließt null ein.
+Wäre die Bahn entscheidend, lägen die Punkte links unten (schnelle Bahn, viel verloren) und rechts oben (langsame Bahn, wenig verloren). Das ist nicht der Fall, eher im Gegenteil: Legt man eine Gerade durch die Punkte, verloren Strecken mit jeder Stunde längerer Bahnfahrt rund 7 Prozentpunkte **mehr**. Diese Zahl ist aber sehr unsicher. Das 95-%-Konfidenzintervall, also der Bereich plausibler Werte, reicht von −17 bis +1 Prozentpunkten und schließt damit auch null ein.
 
-Nach der vorab festgelegten Regel ist die Erwartung damit **nicht gestützt** (Rangkorrelation zwischen Bahnfahrzeit und Veränderung ρ = −0,33, 95-%-Konfidenzintervall −0,61 bis 0,06; erwartet war ein positiver Wert, also kurze Bahnfahrt zusammen mit starkem Rückgang).
+Die vorab festgelegte Prüfung schaut nur auf die Reihenfolge: Haben die Strecken mit der kürzesten Bahnfahrt auch am meisten verloren? Das misst die Rangkorrelation nach Spearman (ρ, zwischen −1 und +1). Erwartet war ein deutlich positiver Wert. Herausgekommen ist ρ = −0,33, also eher das Gegenteil, und auch das nicht sicher (95-%-Konfidenzintervall −0,61 bis 0,06). Die Erwartung ist damit **nicht gestützt**.
 
-Deutlich besser passt der Streckentyp. Sagt man den Rückgang jeder Strecke vorher, ohne sie selbst zu kennen, liegt man mit dem Streckentyp durchschnittlich um 17 Prozentpunkte daneben, mit der Bahnfahrzeit um 25 – kaum besser als ganz ohne Angabe (26). **Wichtig:** Die Gruppe „übrige Strecken“ hat nur 8 Strecken mit vollständigen Daten. Sechs weitere übrige Strecken haben für 2024 keine Meldung; zählt man sie als komplett weggefallen, wird der Unterschied noch größer (Median der übrigen Strecken dann −85 % statt −79 %).
+Deutlich besser passt der Streckentyp. Das zeigt ein einfacher Test: Man nimmt jeweils eine Strecke heraus, sagt ihren Verlust aus den anderen Strecken vorher und vergleicht mit dem echten Wert. Mit dem Streckentyp liegt man im Durchschnitt um 17 Prozentpunkte daneben, mit der Bahnfahrzeit um 25 – kaum besser als ganz ohne Angabe (26).
 
-**Zusammenhang, keine Ursache:** Dass Strecken von und nach Frankfurt oder München weniger verloren, beschreibt einen Unterschied zwischen den Gruppen. Warum das so ist, zeigt der Vergleich nicht. Die Gruppen unterscheiden sich auch in anderem, zum Beispiel darin, dass in Frankfurt und München viele Fluggäste in Auslandsflüge umsteigen.
+**Wichtig:** Von den übrigen Strecken haben nur 8 vollständige Zahlen. Sechs weitere haben für 2024 keine Meldung. Zählt man sie als ganz weggefallen, wird der Unterschied noch größer: Die übrigen Strecken verlieren dann im Median 85 % statt 79 %.
+
+**Zusammenhang, keine Ursache:** Dass Strecken von und nach Frankfurt oder München weniger verloren haben, beschreibt einen Unterschied. Warum es ihn gibt, zeigt der Vergleich nicht. Die beiden Gruppen unterscheiden sich auch in anderem. Zum Beispiel steigen in Frankfurt und München viele Fluggäste in Auslandsflüge um.
 
 ## 2. Nachprüfung: Angebot und Fluggäste gingen zusammen zurück
 
-Die übrigen Strecken haben viel mehr Fluggäste verloren als die Strecken von und nach Frankfurt oder München. Lag das daran, dass weniger Menschen fliegen wollten (Nachfrage), oder daran, dass Fluggesellschaften Flüge gestrichen haben (Angebot)? Dafür werden Fluggäste und angebotene Sitzplätze je Gruppe verglichen.
+Warum haben die übrigen Strecken so viel mehr verloren? Zwei Erklärungen sind denkbar: Es wollten weniger Menschen fliegen (Nachfrage), oder die Fluggesellschaften haben Flüge gestrichen (Angebot). Um das zu prüfen, werden die Fluggäste mit den angebotenen Sitzplätzen verglichen.
 
 ```{=html}
 <figure class="grafik" aria-labelledby="g2-titel">
@@ -69,13 +73,17 @@ Die übrigen Strecken haben viel mehr Fluggäste verloren als die Strecken von u
 </figure>
 ```
 
-Zählt man alle Fluggäste einer Gruppe zusammen, sanken von 2019 bis 2024 auf den 24 Strecken von und nach Frankfurt oder München die Fluggäste um 33 % und die Sitzplätze um 38 %. Auf den 8 übrigen Strecken sanken die Fluggäste um 76 % und die Sitzplätze um 73 %. Das Angebot wurde also in beiden Gruppen ungefähr so stark gekürzt, wie die Fluggäste wegblieben.
+Zählt man alle Fluggäste einer Gruppe zusammen, sanken von 2019 bis 2024 auf den 24 Strecken von und nach Frankfurt oder München die Fluggäste um 33 % und die Sitzplätze um 38 %. Auf den 8 übrigen Strecken sanken die Fluggäste um 76 % und die Sitzplätze um 73 %. In beiden Gruppen wurde das Angebot also ungefähr so stark gekürzt, wie Fluggäste wegblieben.
 
-Die Auslastung (Fluggäste je Sitzplatz) stieg auf den Frankfurt/München-Strecken leicht (von 71 auf 76 %) und fiel auf den übrigen (von 70 auf 62 %). Nach der vorab festgelegten Regel ist das aber **nicht eindeutig**: Ob man Unterschiede ab 3, 5 oder 10 Prozentpunkten zählt, ändert die Einordnung. Was zuerst kam – weniger Nachfrage oder weniger Angebot – lässt sich mit Jahreswerten nicht trennen.
+Auch die Auslastung, also der Anteil besetzter Sitze, ändert daran wenig. Sie stieg bei Frankfurt/München leicht von 71 auf 76 % und fiel bei den übrigen Strecken von 70 auf 62 %. Nach der vorab festgelegten Regel ist das aber **nicht eindeutig**: Je nachdem, ab wie vielen Prozentpunkten man einen Unterschied zählt (3, 5 oder 10), fällt die Einordnung anders aus. Was zuerst kam – weniger Fluggäste oder weniger Flüge –, lässt sich mit Jahreswerten nicht trennen.
 
-**Warum hier andere Zahlen stehen als oben:** Oben steht der Median je Strecke (Frankfurt/München −25 %), hier die Summe aller Fluggäste der Gruppe (−33 %); große Strecken wie Berlin–Frankfurt zählen in der Summe stärker. Die Grafik zeigt nur 19 der 24 Frankfurt/München-Strecken, weil sie Werte für jedes Jahr braucht; deshalb endet die blaue Linie bei 73 (−27 %).
+**Warum hier andere Zahlen stehen als oben:** Oben steht der Median je Strecke (Frankfurt/München −25 %). Hier steht die Summe aller Fluggäste einer Gruppe (−33 %), und darin zählen große Strecken wie Berlin–Frankfurt stärker. Die Grafik zeigt außerdem nur 19 der 24 Frankfurt/München-Strecken, weil sie Werte für jedes Jahr braucht. Deshalb endet die blaue Linie bei 73 (also −27 %).
 
-## 3. Ziel: Wie viel träfe ein Verbot?
+## 3. Teilfrage: Wie viele Fluggäste träfe ein Flugverbot?
+
+**So funktioniert die Regel in Frankreich:** Ein Inlandsflug ist dort verboten, wenn es zwischen den beiden Städten einen Zug ohne Umstieg gibt, der unter 2,5 Stunden braucht und mehrmals am Tag fährt. Außerdem muss man morgens hinfahren, am Ziel mehr als 8 Stunden bleiben und abends zurückfahren können. Hat ein Flughafen einen eigenen Fernbahnhof, zählt dieser Bahnhof.
+
+**Zwei Varianten:** „Nur Fahrzeit“ fragt einfach, ob die schnellste Bahnverbindung kürzer ist als die gewählte Grenze. „Wie in Frankreich“ prüft zusätzlich alle französischen Bedingungen, mit mindestens zwei Direktzügen am Tag in jede Richtung. Dafür braucht es einen Fahrplan mit allen Zügen und den Bahnhöfen an den Flughäfen. Deshalb rechnet diese Variante mit dem Fahrplan 2027 (mehr dazu auf der Seite [Daten](02-data-analysis.qmd#wofür-zusätzlich-der-fahrplan-2027-gebraucht-wird)). Die Fluggäste sind in beiden Fällen die von 2024.
 
 ```{=html}
 <figure class="grafik" aria-labelledby="g3-titel">
@@ -83,41 +91,41 @@ Die Auslastung (Fluggäste je Sitzplatz) stieg auf den Frankfurt/München-Streck
 <p class="g-unter">Wählen Sie die Regel und verschieben Sie den Regler: Ab welcher Bahnfahrzeit soll ein Flug verboten sein? Darunter erscheinen die betroffenen Strecken.</p>
 <div class="vl-grafik" data-src="grafiken/szenario.json"></div>
 <p class="g-text">Bei 2,5 Stunden wie in Frankreich wären 11 % der Fluggäste betroffen (5 Strecken), mit allen französischen Bedingungen nur 6 % (3 Strecken). Erst ab etwa 4 Stunden Bahnfahrt wäre mehr als die Hälfte betroffen.</p>
-<figcaption>Anteil an allen 48 Inlandsstrecken. „Nur Fahrzeit“: schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Fahrplan Juli 2024. „Wie in Frankreich“: Direktverbindung (ab Fernbahnhof am Flughafen, wo vorhanden), mindestens 2 Fahrten je Tag und Richtung, mehr als 8 Stunden Aufenthalt am Ziel möglich, Fahrplan 2027. Daten: Eurostat (avia_par_de); Fahrpläne: Deutsche Bahn, gtfs.de/DELFI.</figcaption>
+<figcaption>Anteil an allen Fluggästen 2024 auf den 48 Inlandsstrecken. „Nur Fahrzeit“: schnellste Verbindung Hauptbahnhof zu Hauptbahnhof, Fahrplan Juli 2024. „Wie in Frankreich“: alle Bedingungen der französischen Regel (siehe oben), Fahrplan 2027. Daten: Eurostat (avia_par_de); Fahrpläne: Deutsche Bahn, gtfs.de/DELFI.</figcaption>
 </figure>
 ```
 
 ## Einordnung
 
-Andere Studien finden über längere Zeiträume, dass schnellere Bahnverbindungen Fluggäste kosten (Oesingmann & Ennen 2025, für 2002 bis 2019). Das widerspricht diesem Ergebnis nicht unbedingt: Hier werden Strecken **untereinander** verglichen, und das in einer Zeit mit einem sehr großen Einbruch durch Corona. Ein solcher Einbruch kann den Einfluss der Bahn überdecken. Zum Ergebnis passt, dass auch die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt auf die Fluggäste hatte (Wozny 2025).
+Andere Studien finden über längere Zeiträume, dass schnellere Bahnverbindungen Fluggäste kosten (Oesingmann & Ennen 2025, für 2002 bis 2019). Das widerspricht diesem Ergebnis nicht unbedingt. Hier werden Strecken **untereinander** verglichen, und das in einer Zeit mit einem sehr großen Einbruch durch Corona. Ein so großer Einbruch kann den Einfluss der Bahn überdecken. Zum Ergebnis passt, dass auch die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt auf die Fluggäste hatte (Wozny 2025).
 
 ## Was heißt das?
 
-Vorsicht: Die Daten beschreiben, was passiert ist; Ursachen zeigen sie nicht. Mit dieser Einschränkung lassen sich vier Folgerungen ziehen:
+Die Daten beschreiben, was passiert ist; Ursachen zeigen sie nicht. Mit dieser Vorsicht lassen sich vier Folgerungen ziehen.
 
 - **Ein Verbot wie in Frankreich würde in Deutschland wenig bewegen.** Bei 2,5 Stunden träfe es 11 % der Fluggäste, mit allen französischen Bedingungen 6 %. Mehr als die Hälfte träfe es erst ab etwa 4 Stunden Bahnfahrt.
 - **Die Bahnfahrzeit allein erklärt nicht, wo Inlandsflüge verloren haben.** Strecken mit schneller Bahn haben nicht mehr Fluggäste verloren als Strecken mit langsamer Bahn.
-- **Auf den übrigen Strecken ist das meiste schon weg.** Dort sind seit 2019 rund drei Viertel der Sitzplätze verschwunden, und nach Corona kam kaum etwas zurück. Ein Verbot träfe dort nur noch wenige: 2024 flogen auf diesen Strecken 12 % aller Inlandsfluggäste (2019: knapp 30 %).
-- **Wer über Inlandsflüge entscheidet, muss Frankfurt und München mitdenken.** 2024 flogen fast neun von zehn Inlandsfluggästen von oder nach Frankfurt oder München (2019: gut zwei Drittel). Ob sie auf die Bahn umsteigen würden, hängt vermutlich eher davon ab, wie gut die Bahn die Flughäfen anbindet, als von der Fahrzeit zwischen den Hauptbahnhöfen. Das ist eine Frage für weitere Arbeit, kein Ergebnis dieses Projekts.
+- **Auf den übrigen Strecken ist das meiste schon weg.** Dort sind seit 2019 rund drei Viertel der Sitzplätze verschwunden, und nach Corona kam kaum etwas zurück. Ein Verbot träfe dort nur noch wenige: 2024 flogen auf diesen Strecken 12 % aller Inlandsfluggäste, 2019 waren es knapp 30 %.
+- **Wer über Inlandsflüge entscheidet, muss Frankfurt und München mitdenken.** 2024 flogen fast neun von zehn Inlandsfluggästen von oder nach Frankfurt oder München, 2019 gut zwei Drittel. Ob sie auf die Bahn umsteigen würden, hängt vermutlich eher davon ab, wie gut die Bahn die Flughäfen anbindet, als von der Fahrzeit zwischen den Hauptbahnhöfen. Das ist eine Frage für weitere Arbeit, kein Ergebnis dieses Projekts.
 
 ## Ausblick: Was ein agentenbasiertes Modell ergänzen könnte
 
-Dieses Projekt zählt, **wen** eine Regel träfe. Wie sich die Menschen dann entscheiden – Bahn, Umweg über einen anderen Flughafen, Auto oder gar nicht reisen –, kann eine Zählung nicht zeigen. Das können agentenbasierte Modelle: Viele einzelne Personen entscheiden dort nach eigenen Regeln, das Gesamtbild ergibt sich aus diesen Entscheidungen, und eine Maßnahme wie ein Flugverbot lässt sich als Szenario durchspielen.
+Dieses Projekt zählt, **wen** eine Regel träfe. Wie sich die Menschen dann entscheiden – Bahn, Umweg über einen anderen Flughafen, Auto oder gar nicht reisen –, kann eine Zählung nicht zeigen. Das können agentenbasierte Modelle: Darin entscheiden viele einzelne Personen nach eigenen Regeln, das Gesamtbild ergibt sich aus diesen Entscheidungen, und eine Maßnahme wie ein Flugverbot lässt sich als Szenario durchspielen.
 
-Ein Beispiel aus der Forschung an der TU Berlin zeigt, wo dabei eine Lücke liegt: Das Mobility Transition Model (MoTMo) klammert Flugreisen und den Fernverkehr der Bahn aus, weil sie von einem ganz anderen Entscheidungskontext abhängen als die Alltagsmobilität (Schutera, Scholz & Wolf 2026). Genau diesen Teil des Verkehrs beschreibt dieses Projekt mit Daten. Für ein eigenes Modell fehlen aber Daten: einzelne Reisen von Haustür zu Haustür, der Anteil der Umsteiger in Frankfurt und München, Preise und Takte.
+Ein Beispiel aus der Forschung an der TU Berlin zeigt, wo dabei eine Lücke liegt. Das Mobility Transition Model (MoTMo) lässt Flugreisen und den Fernverkehr der Bahn bewusst weg, weil Menschen darüber in einem ganz anderen Zusammenhang entscheiden als über ihre Alltagswege (Schutera, Scholz & Wolf 2026). Genau diesen Teil des Verkehrs beschreibt dieses Projekt mit Daten. Für ein eigenes Modell fehlen aber Daten: einzelne Reisen von Haustür zu Haustür, der Anteil der Umsteiger in Frankfurt und München, Preise und Takte.
 
 ::: {.grenzen}
 **Was diese Ergebnisse nicht zeigen**
 
-- Einen **Zusammenhang**, keine Ursache. Frankfurt und München sind Drehkreuze: Viele Fluggäste steigen dort in Auslandsflüge um. Das erklärt vermutlich einen Teil des Unterschieds, lässt sich mit diesen Daten aber nicht trennen.
-- Das Szenario zählt nur, **wen** eine Regel träfe. Wie viele Menschen dann tatsächlich mit der Bahn fahren würden, sagt es nicht.
-- Bei nur 8 übrigen Strecken mit vollständigen Daten können einzelne Strecken das Bild verschieben.
-- Verglichen wird die Bahnfahrzeit **2024** zwischen den Strecken. Ob die Bahn auf einzelnen Strecken zwischen 2019 und 2024 schneller geworden ist und ob gerade dort mehr Fluggäste fehlen, wurde nicht untersucht.
+- **Keine Ursache.** Die Ergebnisse zeigen Zusammenhänge. Frankfurt und München sind Drehkreuze, an denen viele Fluggäste in Auslandsflüge umsteigen. Das erklärt vermutlich einen Teil des Unterschieds, lässt sich mit diesen Daten aber nicht trennen.
+- **Nicht, was nach einem Verbot passiert.** Das Szenario zählt nur, wen eine Regel träfe. Wie viele Menschen dann wirklich mit der Bahn fahren würden, sagt es nicht.
+- **Wenige übrige Strecken.** Es gibt nur 8 übrige Strecken mit vollständigen Zahlen. Einzelne Strecken können das Bild dort verschieben.
+- **Keine Veränderung der Bahn.** Verglichen wird die Bahnfahrzeit von 2024 zwischen den Strecken. Ob die Bahn auf einzelnen Strecken zwischen 2019 und 2024 schneller geworden ist und gerade dort mehr Fluggäste fehlen, wurde nicht untersucht.
 :::
 
 ## Nachrechnen
 
-Alle Rechnungen lassen sich im Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) nachvollziehen: Auswertung in Abschnitt 10, Szenario in 11, Modell und Validierung in 12, Angebot und Nachfrage in 13, die Grafiken dieser Seite in 14. Die vollständigen Angaben zu den Datensätzen stehen auf der Seite [Daten](02-data-analysis.qmd#datenquellen-und-lizenzen).
+Alle Rechnungen stehen im Notebook [`ipynb-collection/current.ipynb`](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb): die Auswertung in Abschnitt 10, das Verbots-Szenario in 11, die Gerade und der Test mit herausgenommenen Strecken in 12, Angebot und Nachfrage in 13 und die Grafiken dieser Seite in 14. Die vollständigen Angaben zu den Datensätzen stehen auf der Seite [Daten](02-data-analysis.qmd#datenquellen-und-lizenzen).
 
 ## Literatur
 

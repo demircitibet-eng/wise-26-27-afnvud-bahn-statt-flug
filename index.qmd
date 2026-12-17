@@ -12,50 +12,54 @@ subtitle: "Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit"
 :::
 ::: {.kachel}
 [2,5 Std.]{.zahl}
-[Bahnfahrt: Darunter verbietet Frankreich seit Mai 2023 Inlandsflüge, wenn es eine direkte Zugverbindung gibt]{.text}
+[Unter dieser Bahnfahrzeit verbietet Frankreich seit Mai 2023 Inlandsflüge, wenn ein Direktzug fährt]{.text}
 :::
 ::: {.kachel}
 [3 Strecken]{.zahl}
-[traf das Verbot in Frankreich, alle ab Paris-Orly. Wie viel träfe eine solche Regel in Deutschland?]{.text}
+[waren davon in Frankreich betroffen, alle ab Paris-Orly. Wie viele wären es in Deutschland?]{.text}
 :::
 :::
 
 ```{=html}
 <figure class="grafik" aria-labelledby="karte-titel">
 <p class="g-titel" id="karte-titel">Innerdeutsche Flugstrecken 2019 und 2024</p>
-<p class="g-unter">Grau: Fluggäste 2019. Darüber dunkelblau: Fluggäste 2024, gleiche Linienbreite je Fluggast. Wählen Sie oben einen Flughafen; oben links in der Karte steht die Summe der Auswahl.</p>
+<p class="g-unter">Grau: Fluggäste 2019. Darüber rot: Fluggäste 2024. Beide im selben Maßstab: Je breiter die Linie, desto mehr Fluggäste. Wählen Sie oben einen Flughafen; oben links in der Karte steht die Summe der Auswahl.</p>
 <div class="vl-grafik" data-src="grafiken/karte_strecken.json"></div>
-<p class="g-text">Wo die blaue Linie viel schmaler ist als die graue, hat die Strecke viel verloren. Von den 32 Strecken mit Meldung 2024 hat nur eine Fluggäste dazugewonnen (München–Stuttgart); 7 Strecken haben 2024 gar keine Meldung.</p>
+<p class="g-text">Wo die rote Linie viel schmaler ist als die graue, hat die Strecke viel verloren. Von den 32 Strecken mit Meldung 2024 hat nur eine Fluggäste dazugewonnen (München–Stuttgart); 7 Strecken haben 2024 gar keine Meldung.</p>
 <figcaption>39 Strecken mit 99,8 % der Fluggäste 2024; Strecken ohne Meldung 2024 zählen dort als 0. Daten: Eurostat (avia_par_de), Fluggäste je Strecke; Flughafen-Koordinaten: OurAirports; Umriss: Natural Earth.</figcaption>
 </figure>
 ```
 
 ## Worum es geht
 
-Zwischen 2019 und 2024 hat sich die Zahl der Fluggäste auf innerdeutschen Strecken fast halbiert. Das Deutsche Zentrum für Luft- und Raumfahrt kommt für den Inlandsluftverkehr auf einen ähnlichen Rückgang von 51 % (DLR 2025). Gleichzeitig wird diskutiert, ob die Bahn Inlandsflüge ersetzen kann. Frankreich verbietet seit Mai 2023 Inlandsflüge, wenn eine direkte Bahnverbindung dieselbe Strecke in weniger als 2,5 Stunden schafft (Décret n° 2023-385). Betroffen waren damit nur drei Strecken ab Paris-Orly (Ministère de la Transition écologique 2023).
+Zwischen 2019 und 2024 hat sich die Zahl der Fluggäste auf innerdeutschen Strecken fast halbiert. Das Deutsche Zentrum für Luft- und Raumfahrt kommt für den Inlandsluftverkehr auf einen ähnlichen Rückgang von 51 % (DLR 2025). Gleichzeitig wird diskutiert, ob die Bahn Inlandsflüge ersetzen kann. Frankreich verbietet seit Mai 2023 Inlandsflüge, wenn ein Zug ohne Umstieg dieselbe Strecke in weniger als 2,5 Stunden schafft (Décret n° 2023-385). Betroffen waren damit nur drei Strecken ab Paris-Orly (Ministère de la Transition écologique 2023).
 
-Für Deutschland gibt es dazu bereits Studien. Reiter u. a. (2022) schätzen für 87 Flugkorridore, wie viel CO₂ ein Ersatz durch die Bahn sparen würde, und Bruno u. a. (2025) rechnen Verbotsschwellen von 2,5 bis 6,5 Stunden durch. Oesingmann und Ennen (2025) finden für 2002 bis 2019, dass schnellere Bahnverbindungen die Zahl der Fluggäste senken. Wozny (2025) findet dagegen für die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt.
+Für Deutschland gibt es dazu schon Studien. Reiter u. a. (2022) schätzen für 87 Flugverbindungen, wie viel CO₂ es sparen würde, sie durch die Bahn zu ersetzen. Bruno u. a. (2025) rechnen Verbote mit Grenzen zwischen 2,5 und 6,5 Stunden Bahnfahrt durch. Oesingmann und Ennen (2025) zeigen für die Jahre 2002 bis 2019, dass schnellere Bahnverbindungen Fluggäste kosten. Wozny (2025) findet dagegen für die neue Schnellfahrstrecke Berlin–München keinen deutlichen Effekt.
 
-**Was fehlt:** Zwei dieser Studien rechnen Szenarien durch, eine nutzt Daten bis 2019, eine betrachtet eine einzelne Strecke. Was zwischen 2019 und 2024 auf allen Inlandsstrecken tatsächlich passiert ist – Strecke für Strecke, neben der Bahnfahrzeit –, zeigen sie nicht. Genau das macht dieses Projekt.
+**Was fehlt:** Zwei dieser Studien rechnen Szenarien durch, eine endet 2019, eine betrachtet nur eine einzige Strecke. Was zwischen 2019 und 2024 auf allen Inlandsstrecken tatsächlich passiert ist – Strecke für Strecke und neben der Bahnfahrzeit –, zeigen sie nicht. Genau das macht dieses Projekt.
 
-## Forschungsfrage und Ziel
+## Fragen und Ziel
 
 ::: {.frage}
-**Forschungsfrage:** Haben innerdeutsche Flugstrecken mit schneller Bahnverbindung zwischen 2019 und 2024 mehr Fluggäste verloren als Strecken mit langsamer Bahnverbindung?
+**Forschungsfrage:** Haben innerdeutsche Flugstrecken, auf denen die Bahn eine schnelle Alternative ist, seit 2019 mehr Fluggäste verloren als andere?
 
-**Ziel:** abschätzen, wie viel des innerdeutschen Flugverkehrs eine Regel wie in Frankreich in Deutschland treffen würde.
+**Teilfrage:** Wie viele Fluggäste träfe ein Flugverbot, das gilt, wenn die Bahn unter einer bestimmten Fahrzeit bleibt (wie in Frankreich)?
+
+**Ziel:** Zahlen aus offenen Daten für die aktuelle Debatte um Inlandsflugverbote liefern.
 :::
 
-**Erwartung:** Wo die Bahn schnell ist, steigen mehr Menschen vom Flugzeug auf den Zug um. Dann müssten diese Strecken mehr Fluggäste verloren haben. Die Erwartung und die Regel, nach der sie geprüft wird, wurden festgelegt, bevor die Bahnfahrzeiten berechnet waren.
+**Was erwartet wurde:** Wo die Bahn schnell ist, steigen mehr Menschen vom Flugzeug auf den Zug um. Dann müssten gerade diese Strecken viele Fluggäste verloren haben. Diese Erwartung und die Regel, mit der sie geprüft wird, standen fest, bevor die Bahnfahrzeiten berechnet waren.
 
-**Vorgehen:** Für jede Inlandsstrecke werden die Fluggäste 2019 und 2024 neben die schnellste Bahnfahrt zwischen den beiden Städten gelegt. Die Bahnfahrzeiten sind selbst aus den Fahrplänen berechnet.
+**Wie vorgegangen wird:** Für jede Inlandsstrecke wird verglichen, wie viele Fluggäste 2019 und 2024 geflogen sind. Das wird neben die schnellste Bahnfahrt zwischen den beiden Städten gelegt. Für die Teilfrage wird gezählt, wie viele Fluggäste 2024 auf Strecken flogen, die unter ein solches Verbot fallen würden.
 
 ::: {.grenzen}
 **Was die Daten zeigen können – und was nicht**
 
-- Sie zeigen, ob Bahnfahrzeit und Rückgang **zusammenhängen**, aber nicht, ob die Bahn den Rückgang **verursacht** hat.
-- Es sind Jahreswerte je Strecke, keine einzelnen Reisen. Wer in Frankfurt oder München in einen Auslandsflug umsteigt, ist nicht getrennt erkennbar.
-- Die Bahnfahrzeit ist die schnellste Verbindung laut Fahrplan, ohne Preis, Takt, Pünktlichkeit und Weg zum Flughafen.
+Die Daten zeigen, ob die Bahnfahrzeit und der Rückgang der Fluggäste zusammenhängen. Ob die Bahn den Rückgang verursacht hat, zeigen sie nicht.
+
+Außerdem zählen sie nur, wie viele Menschen im Jahr auf einer Strecke geflogen sind, nicht, wer wohin weiterreist. Wer zum Beispiel in Frankfurt in einen Auslandsflug umsteigt, ist darin nicht zu erkennen.
+
+Und die Bahnfahrzeit ist die schnellste Verbindung laut Fahrplan. Preis, Takt, Verspätungen und der Weg zum Bahnhof sind darin nicht enthalten.
 :::
 
 ## Überblick über das Projekt
@@ -65,9 +69,9 @@ Die Seite folgt dem Weg der Untersuchung: erst die Daten, dann die Auswertung.
 ::: {.karten}
 [**Daten**<span>Woher die Zahlen kommen, wie die Bahnfahrzeiten berechnet wurden und wo die Grenzen der Daten liegen.</span>](02-data-analysis.qmd){.karte}
 
-[**Datenexploration**<span>Die Antwort auf die Forschungsfrage, eine Nachprüfung und das Verbots-Szenario – in drei Grafiken, mit Regler zum Ausprobieren.</span>](03-data-exploration.qmd){.karte}
+[**Datenexploration**<span>Die Antwort auf die Forschungsfrage, eine Nachprüfung und die Antwort auf die Teilfrage – in drei Grafiken, mit Regler zum Ausprobieren.</span>](03-data-exploration.qmd){.karte}
 
-[**Über das Projekt**<span>Worum es in zwei Sätzen geht, wer es gemacht hat und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
+[**Über das Projekt**<span>Worum es in wenigen Sätzen geht, wer es gemacht hat und wo Code und Daten liegen.</span>](04-about.qmd){.karte}
 :::
 
 ## Literatur

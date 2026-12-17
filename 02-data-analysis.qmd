@@ -5,44 +5,38 @@ subtitle: "Fluggäste je Strecke von Eurostat, Bahnfahrzeiten selbst aus den Fah
 
 ::: {.kurz}
 [Kurz gesagt]{.kurz-titel}
-Zwei Datenquellen, eine Einheit: die **Strecke zwischen zwei deutschen Flughäfen**. Für jede Strecke gibt es Fluggäste, Flüge und Sitzplätze 2019 bis 2024 und die schnellste Bahnfahrt zwischen den beiden Städten.
+Zwei Datenquellen, eine Einheit: die **Strecke zwischen zwei deutschen Flughäfen**. Für jede Strecke gibt es die Fluggäste, Flüge und Sitzplätze der Jahre 2019 bis 2024 und die schnellste Bahnfahrt zwischen den beiden Städten.
 :::
 
 ## Fluggäste, Flüge und Sitzplätze
 
-- **Quelle:** Eurostat, Datensatz `avia_par_de` (Luftverkehr zwischen deutschen Flughäfen und ihren Partnerflughäfen, Jahreswerte), abgerufen am 09.12.2026 (Eurostat 2025).
-- **Zeitraum und Gebiet:** Jahreswerte 2019 bis 2024; Deutschland, alle 48 innerdeutschen Strecken.
-- **Beobachtungseinheit:** eine Strecke zwischen zwei Flughäfen, beide Richtungen zusammen.
-- **Aufbereitung:** Die Berliner Flughäfen (Tegel, Schönefeld, BER) sind zusammengefasst. Je Strecke zählt die Meldung eines Flughafens, damit niemand doppelt gezählt wird.
-- **Auswahl:** 39 Strecken mit 99,8 % aller Fluggäste 2024. Davon haben 32 vollständige Daten für 2019 und 2024; für 7 Strecken gibt es 2024 keine Meldung.
+Die Flugdaten kommen von Eurostat, dem Statistikamt der Europäischen Union (Datensatz `avia_par_de`, abgerufen am 09.12.2026; Eurostat 2025). Eurostat veröffentlicht für jeden großen deutschen Flughafen, wie viele Fluggäste, Flüge und Sitzplätze es im Jahr auf jeder Strecke gab. Verwendet werden die Jahre 2019 bis 2024 und alle 48 Strecken innerhalb Deutschlands.
+
+Eine **Strecke** ist die Verbindung zwischen zwei Flughäfen, beide Richtungen zusammen, zum Beispiel Berlin–München. Sie ist die Einheit der ganzen Auswertung.
+
+Zwei Schritte bereiten die Daten auf. Die Berliner Flughäfen Tegel, Schönefeld und BER werden zu „Berlin“ zusammengefasst, damit die Zahlen vor und nach dem Umzug zum BER vergleichbar sind. Und weil beide Flughäfen einer Strecke dieselben Flüge melden, zählt je Strecke nur eine Meldung. Sonst würde jeder Fluggast doppelt gezählt.
+
+Ausgewählt sind alle Strecken, auf denen 2019 mindestens 100.000 Menschen geflogen sind. Ausgewählt wird nach dem Jahr **vor** dem Rückgang, damit stark geschrumpfte Strecken nicht herausfallen. Das sind 39 Strecken mit 99,8 % aller Inlandsfluggäste 2024. 32 davon haben Zahlen für 2019 und 2024, für 7 gibt es 2024 keine Meldung.
 
 ## Bahnfahrzeiten: selbst berechnet
 
-Eine fertige Tabelle mit Bahnfahrzeiten zwischen den Flughafenstädten gibt es nicht. Deshalb wurde sie aus den Fahrplänen berechnet: für 2024 aus den Soll-Fahrplandaten der Deutschen Bahn (Brömmel o. J.), zur Kontrolle und für die französische Regel aus dem Fahrplan 2027 (DELFI e. V. / gtfs.de 2026).
+Eine fertige Tabelle mit Bahnfahrzeiten zwischen den Flughafenstädten gibt es nicht. Deshalb wurden sie für dieses Projekt selbst berechnet – so, wie es eine Fahrplanauskunft im Internet auch tut, nur für alle Strecken auf einmal und nachprüfbar.
 
-::: {.schritte}
-::: {.schritt}
-**Fahrplan laden**
-Soll-Fahrplan der Deutschen Bahn vom Juli 2024
-:::
-::: {.schritt}
-**Tage festlegen**
-Di 2. bis Do 4. Juli 2024, Abfahrt 6 bis 20 Uhr
-:::
-::: {.schritt}
-**Verbindungen suchen**
-eigene Suche in Python, höchstens 3 Umstiege, 7 Minuten Umsteigezeit
-:::
-::: {.schritt}
-**Schnellste wählen**
-schnellste Fahrt je Richtung, beide Richtungen gemittelt
-:::
-:::
+**Grundlage** ist der Fahrplan der Deutschen Bahn vom Juli 2024 (Brömmel o. J.). Darin steht für 108 große Bahnhöfe, welcher Zug wann planmäßig ankommt und abfährt. Juli 2024 passt zu den Flugdaten von 2024. Außerdem begann Mitte Juli 2024 eine große Baustelle zwischen Frankfurt und Mannheim, die die Fahrzeiten danach verfälscht hätte.
 
-- **Zeitraum:** Fahrplan Juli 2024, an drei Werktagen; Kontrolle mit dem Fahrplan 2027 (Dezember 2026).
-- **Beobachtungseinheit:** dieselbe Strecke wie bei den Flugdaten, gemessen von Hauptbahnhof zu Hauptbahnhof der beiden Städte (Friedrichshafen: Bahnhof Friedrichshafen Stadt).
+**Die Suche:** Ein eigenes Python-Programm sucht für jede Strecke die schnellste Zugverbindung zwischen den Hauptbahnhöfen der beiden Städte. Gesucht wird an drei normalen Werktagen (Dienstag, 2., bis Donnerstag, 4. Juli 2024), mit Abfahrt zwischen 6 und 20 Uhr, mit höchstens drei Umstiegen und mit 7 Minuten Zeit zum Umsteigen. Sonderzüge, zum Beispiel zur Fußball-EM, zählen nicht. Gesucht wird in beide Richtungen. Die Bahnfahrzeit einer Strecke ist der Mittelwert aus der schnellsten Fahrt hin und der schnellsten Fahrt zurück.
 
-Die Regeln wurden festgelegt, bevor die Ergebnisse bekannt waren. Für die Flughafenbahnhöfe Frankfurt und München fehlen Daten 2024; dort wurde die Zeit aus dem Fahrplan 2027 übertragen.
+**Beispiel:** Für Berlin–München ergibt das 3 Stunden 48 Minuten.
+
+Diese Regeln standen fest, bevor die Ergebnisse bekannt waren.
+
+## Wofür zusätzlich der Fahrplan 2027 gebraucht wird
+
+Neben dem Fahrplan 2024 wird ein zweiter, aktueller Fahrplan verwendet: der Fahrplan 2027, der seit dem 13. Dezember 2026 gilt. Er enthält alle Züge in Deutschland, auch im Regionalverkehr und an den Bahnhöfen der Flughäfen (Daten von DELFI e. V. über gtfs.de; DELFI e. V. / gtfs.de 2026). Er wird für zwei Dinge gebraucht.
+
+**Zur Kontrolle.** Dieselbe Suche lief mit diesem Fahrplan noch einmal. Auf 6 Strecken liegen die beiden Fahrpläne mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Die sechste, Bremen–Frankfurt, erklärt sich durch einen anderen Anschluss beim Umsteigen in Hannover.
+
+**Für die Regel wie in Frankreich.** Diese Regel verlangt mehr als eine kurze Fahrzeit: Es muss einen Zug ohne Umstieg geben, der mehrmals am Tag fährt, und hat ein Flughafen einen eigenen Fernbahnhof, zählt dieser (genau erklärt in der [Datenexploration, Abschnitt 3](03-data-exploration.qmd#teilfrage-wie-viele-fluggäste-träfe-ein-flugverbot)). Im Fahrplan 2024 fehlen aber die Bahnhöfe an den Flughäfen Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb wird diese Regel mit dem Fahrplan 2027 geprüft. Die Fluggäste bleiben die von 2024.
 
 ## Größen in der Auswertung
 
@@ -88,9 +82,9 @@ OurAirports (o. J.). *airports.csv* [Datensatz]. Gemeinfrei. Abgerufen am 10.12.
 ::: {.grenzen}
 **Grenzen der Daten – und was sie für die Ergebnisse heißen**
 
-- **Jahreswerte je Strecke, keine einzelnen Reisen.** Saison, Preise und Umsteiger lassen sich nicht trennen. *Folge:* Ob Strecken von und nach Frankfurt oder München wegen der Umsteiger in Auslandsflüge weniger verloren haben, kann die Auswertung nur vermuten, nicht zeigen.
-- **Fahrplanzeit von Hauptbahnhof zu Hauptbahnhof.** Verspätungen, Preis, Takt und der Weg zum Bahnhof oder Flughafen fehlen. *Folge:* Die Bahnfahrzeit misst nur ungefähr, wie gut die Bahn wirklich ist. Ungenaue Messung macht einen Zusammenhang eher schwächer; ein schwacher Zusammenhang heißt deshalb nicht sicher, dass es keinen gibt.
-- **7 der 39 Strecken haben 2024 keine Meldung.** *Folge:* Die Hauptrechnung nutzt die 32 Strecken mit Werten. Zählt man die 7 als ganz weggefallen, ändert sich die Antwort auf die Forschungsfrage nicht; der Unterschied zwischen Frankfurt/München und den übrigen Strecken wird größer.
-- **Flughafenbahnhöfe Frankfurt und München: Zeit aus dem Fahrplan 2027 übertragen.** *Folge:* Das betrifft nur eine Nebenrechnung (Prüfung mit dem Bahnhof am Flughafen), nicht die Hauptrechnung.
-- **2020 wechselte Berlin von Tegel zum BER.** Für zwei Berliner Strecken ist die Zeitreihe in diesem Jahr unterbrochen. *Folge:* Sie fehlen in der Kurve 2019–2024 (Datenexploration, Abschnitt 2), nicht aber im Vergleich 2019 mit 2024.
+- **Jahreswerte, keine einzelnen Reisen.** Die Daten zählen nur, wie viele Menschen im Jahr auf einer Strecke geflogen sind. Wer in Frankfurt oder München in einen Auslandsflug umsteigt, ist nicht zu erkennen. Deshalb kann die Auswertung nur vermuten, dass Umsteiger ein Grund sind, warum diese Strecken weniger verloren haben.
+- **Fahrplanzeit von Hauptbahnhof zu Hauptbahnhof.** Verspätungen, Preis, Takt und der Weg zum Bahnhof fehlen. Die Bahnfahrzeit misst also nur ungefähr, wie gut die Bahn wirklich ist. Eine ungenaue Messung macht einen Zusammenhang eher schwächer. Dass kein Zusammenhang herauskommt, heißt deshalb nicht sicher, dass es keinen gibt.
+- **7 der 39 Strecken haben 2024 keine Meldung.** Die Hauptrechnung nutzt deshalb die 32 Strecken mit Zahlen. Zählt man die 7 als ganz weggefallen, bleibt die Antwort auf die Forschungsfrage gleich, und der Unterschied zwischen Frankfurt/München und den übrigen Strecken wird noch größer.
+- **Einige Bahnhöfe fehlen im Fahrplan 2024.** Für die Bahnhöfe an den Flughäfen Frankfurt und München und für Friedrichshafen gibt es 2024 keine Daten. Dort wurde die Zeit aus dem Fahrplan 2027 genommen und um die Änderung korrigiert, die sich auf dem Hauptteil der Fahrt zwischen 2024 und 2027 messen ließ (bei Friedrichshafen auf dem Stück Frankfurt–Ulm). Das betrifft eine Strecke der Hauptrechnung (Frankfurt–Friedrichshafen) und eine Nebenrechnung mit den Flughafenbahnhöfen.
+- **Berlin wechselte 2020 von Tegel zum BER.** Für zwei Berliner Strecken ist die Zeitreihe in diesem Jahr unterbrochen. Sie fehlen deshalb in der Kurve 2019–2024 (Datenexploration, Abschnitt 2), nicht aber im Vergleich von 2019 mit 2024.
 :::
