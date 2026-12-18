@@ -258,7 +258,7 @@
         if (spec.vconcat) {
           // Vega-Lite kennt "container" nicht in untereinander gestellten Grafiken: Breite hier setzen.
           spec.vconcat.forEach(function (v) {
-            if (v.width === "container") v.width = Math.max(150, el.clientWidth - 165);   // links stehen die Streckennamen, beide Teile sind gleich ausgerichtet
+            if (v.width === "container") v.width = Math.max(150, el.clientWidth - 215);   // links stehen die Streckennamen, beide Teile sind gleich ausgerichtet
           });
         }
         var optionen = { actions: false, renderer: "svg", formatLocale: deutsch };

@@ -193,6 +193,12 @@
 - **Why:** Ein Regler in Fünf-Minuten-Schritten übersprang den Wechsel von 3:53 auf 3:54 Stunden. Bei den Zusatzbedingungen war der Einfluss der Bahnhofswahl bisher nur im Notebook erkennbar.
 - **Result:** Für jede Grenze von 60 bis 390 Minuten nutzt Abschnitt 14 die Streckenwerte aus Abschnitt 11. Die Werte am bisherigen Fünf-Minuten-Raster werden mit der CSV-Datei abgeglichen. Bei vier Stunden und gleichen Zusatzbedingungen im Fahrplan 2027 entfallen je nach Bahnhofswahl 39,2 % oder 18,1 % der gemeldeten Inlandsfluggäste 2024 auf die erfassten Strecken.
 
+## 18.12.2026 – Paket 4.1 – Vollständige Streckenliste im Szenario
+
+- **What:** Die Zeichenfläche passt sich bei jeder Änderung der Zeitgrenze oder Variante an die Streckenliste an. Die Achse reserviert Platz für lange Namen.
+- **Why:** Die Höhe blieb auf dem Anfangswert für fünf Strecken stehen. Bei 3:54 Stunden im Fahrplan 2024 waren nur sieben von 16 Balken sichtbar.
+- **Result:** Die SVG-Ausgabe wächst und schrumpft mit der Auswahl. Die Kontrolle umfasst die Grafikgrenzen, die Streckennamen und die Anteile bei allen 1.324 Einstellungen.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.
