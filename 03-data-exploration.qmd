@@ -36,12 +36,12 @@ title-block-banner: false
 <p class="rubrik">Fluggastzahlen · Median der Veränderung 2019–2024</p>
 <div class="gruppenwert"><span>Mit Frankfurt oder München <small>24 Strecken</small></span><b>−25 %</b></div>
 <div class="messband"><i style="width:25%"></i></div>
-<div class="gruppenwert"><span>Übrige Verbindungen <small>8 Strecken</small></span><b>−79 %</b></div>
+<div class="gruppenwert"><span>Übrige Strecken <small>8 Strecken</small></span><b>−79 %</b></div>
 <div class="messband orange"><i style="width:79%"></i></div>
 </div>
 <div class="zaehlung"><p class="rubrik">Szenario · bis 2:30 h</p>
 <strong>11,1 %</strong>
-<p>der gemeldeten Inlandsfluggäste 2024 entfallen bei reiner Fahrzeit auf fünf Strecken. Mit Zusatzbedingungen und Flughafenbahnhöfen im Fahrplan 2027 sind es 6,2 % auf drei Strecken.</p>
+<p>der gemeldeten Inlandsfluggäste 2024 entfallen auf fünf Strecken, wenn nur die Fahrzeit im Fahrplan 2024 zählt. Mit Zusatzbedingungen und Flughafenbahnhöfen im Fahrplan 2027 sind es 6,2 % auf drei Strecken.</p>
 <a href="#szenario">Zum Szenario <span aria-hidden="true">↓</span></a></div>
 </div>
 ```
@@ -126,7 +126,9 @@ Wenn kurze Fahrzeiten mit besonders großen Verlusten einhergehen, stehen kleine
 
 ¹ Für die Reisegeschwindigkeit kehrt sich die erwartete Richtung um. ² Ohne München liegt der **zweiseitige** p-Wert bei 0,004. Diese Zusatzanalyse ist explorativ. Die p-Werte sind nicht für die Vielzahl der Vergleiche korrigiert, und Strecken mit gemeinsamen Flughäfen können voneinander abhängen. Deshalb sind auch die p-Werte und Bootstrap-Intervalle der Hauptanalyse als Näherungen zu lesen. Die vollständigen Ergebnisse stehen im Notebook in Abschnitt 10.3.
 
-**Größenordnung.** Die Theil-Sen-Methode verwendet den Median der Steigungen zwischen je zwei Strecken mit unterschiedlicher Fahrzeit. So fallen einzelne Extremwerte weniger ins Gewicht. Die geschätzte Steigung beträgt −6,9 Prozentpunkten je Stunde zusätzlicher Bahnfahrzeit. Das 95-%-Intervall reicht von −16,8 bis +0,9 Prozentpunkten und schließt null ein. Die Steigung beschreibt Unterschiede zwischen Strecken. Sie sagt nicht voraus, was eine Fahrzeitverkürzung bewirken würde.
+**Was bedeutet die Gerade?** Die geschätzte Steigung beträgt −6,9 Prozentpunkte je Stunde. Das bedeutet für den Vergleich der 32 Strecken, dass die Fluggastzahlen bei einer Stunde längerer Bahnfahrt rechnerisch um rund sieben Prozentpunkte stärker zurückgingen. Ich hatte den stärkeren Rückgang bei kürzerer Bahnfahrt erwartet. Das 95-%-Intervall von −16,8 bis +0,9 Prozentpunkten schließt auch null ein.
+
+Für die Theil-Sen-Gerade berechne ich die Steigung zwischen je zwei Strecken mit unterschiedlicher Fahrzeit und verwende den Median dieser Steigungen. So fallen einzelne Extremwerte weniger ins Gewicht. Aus dem Vergleich lässt sich nicht ableiten, wie sich eine Fahrzeitverkürzung auf einer bestimmten Strecke auswirken würde.
 
 ```{=html}
 </details>
@@ -179,17 +181,19 @@ Die Auslastung stieg in der ersten Gruppe von 70,6 auf 75,5 % und sank in der z
 | 2027 mit Zusatzbedingungen an Stadtbahnhöfen | 11,1 % | 39,2 % |
 | 2027 mit Zusatzbedingungen und Flughafenbahnhöfen, wo verfügbar | 6,2 % | 18,1 % |
 
-**Zusatzbedingungen.** An jedem der drei Untersuchungstage müssen je Richtung mindestens zwei Direktzüge innerhalb der Zeitgrenze fahren. An beiden Zielen müssen mehr als acht Stunden Aufenthalt möglich sein. In der letzten Variante verwende ich den Flughafenbahnhof, wo im untersuchten Fahrplan Fernzüge am Flughafen halten. Diese Variante orientiert sich am französischen Vorbild.
+**Zusatzbedingungen.** An jedem der drei Untersuchungstage müssen je Richtung mindestens zwei Direktzüge innerhalb der Zeitgrenze fahren. An beiden Zielen müssen mehr als acht Stunden Aufenthalt möglich sein. In der letzten Variante verwende ich den Flughafenbahnhof, wo im untersuchten Fahrplan Fernzüge am Flughafen halten. Diese Variante orientiert sich an der französischen Regel von 2023.
+
+**Warum dreimal 11,1 %?** Bei 2:30 Stunden erfassen die ersten drei Varianten genau dieselben fünf Strecken mit gemeldeten Fluggästen. Im Fahrplan 2027 erfüllen alle fünf an den Stadtbahnhöfen auch die Anforderungen an Direktzüge und Aufenthalt.
 
 **Welche Strecken erfasst die Regel bei vier Stunden?** Von zehn Strecken mit gemeldeten Fluggästen bleiben fünf in beiden Varianten erfasst. Fünf fallen beim Wechsel zum Flughafenbahnhof heraus, darunter Berlin–München. Frankfurt–Münster kommt neu hinzu. Damit sind es sechs Strecken.
 
 Die Hälfte des Verkehrs wird bei reiner Fahrzeit in beiden Fahrplänen erstmals bei 3:54 Stunden erfasst. Mit den Zusatzbedingungen am Stadtbahnhof verschiebt sich diese Grenze im Fahrplan 2027 auf 4:16 Stunden. Mit Flughafenbahnhöfen liegt der Anteil selbst bei 6:30 Stunden erst bei 21,2 %.
 
 ```{=html}
-<details class="pruefungen"><summary>Wie unterscheidet sich das Modell vom französischen Vorbild?</summary>
+<details class="pruefungen"><summary>Wie unterscheidet sich das Modell von der französischen Regel von 2023?</summary>
 ```
 
-Die französische Regelung von 2023 verlangte weniger als 2:30 Stunden je Richtung. Ihre Bahnhofsregel bezog sich auf den größeren der beiden Flughäfen bei direkter Hochgeschwindigkeitsanbindung. Auch die Bezahlbarkeit und die ganzjährige Verfügbarkeit spielten eine Rolle. Das Modell prüft drei Tage im Dezember und keine Preise. Es zählt die gewählte Grenze mit (≤). Ob man genau 150 Minuten mitzählt, ändert hier in keiner Variante das Ergebnis. [Originalregelung, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14)
+Die französische Regel von 2023 setzt weniger als 2:30 Stunden je Richtung voraus. Hat der größere der beiden Flughäfen einen direkten Anschluss an den Hochgeschwindigkeitsverkehr, zählt dort der Flughafenbahnhof. Die Regel berücksichtigt auch die Bezahlbarkeit und verlangt ganzjährig mehr als acht Stunden Aufenthalt am Ziel innerhalb eines Tages. Das Modell nutzt an beiden Enden den Flughafenbahnhof, sofern dort Fernzüge halten. Es prüft drei Tage im Dezember und keine Preise. Es zählt die gewählte Grenze mit (≤). Ob man genau 150 Minuten mitzählt, ändert hier in keiner Variante das Ergebnis. [Originalregelung, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552)
 
 ```{=html}
 </details>
@@ -198,10 +202,10 @@ Die französische Regelung von 2023 verlangte weniger als 2:30 Stunden je Richt
 ```{=html}
 <figure class="grafik" id="raster" data-kurz="2:30 Stunden" aria-labelledby="g3a-titel">
 <p class="g-titel" id="g3a-titel">Welche Rolle spielt die Bahnhofswahl bei 2:30 Stunden?</p>
-<p class="g-unter">Im Fahrplan 2027 gelten für beide Varianten dieselben Anforderungen an Direktzüge und Aufenthalt. Ein Kästchen entspricht etwa 1 % aller gemeldeten Inlandsfluggäste 2024.</p>
-<div class="vl-grafik" data-src="grafiken/punktraster.json?v=7"></div>
-<p class="g-text">An Stadtbahnhöfen erfüllen fünf Strecken die Regel (11,1 %). Nutzt man überall dort, wo Fernzüge halten, die Flughafenbahnhöfe, bleiben drei (6,2 %). Auf Düsseldorf–Frankfurt und Frankfurt–Hannover gibt es dann zu wenige passende Direktzüge. Auf diese beiden Strecken entfielen 2024 zusammen <strong>583.390 Fluggäste</strong>.</p>
-<figcaption>Dunkelblau zeigt die drei gemeinsamen Strecken, Hellblau die zwei zusätzlichen Strecken bei Wahl der Stadtbahnhöfe. Die Zahl der Kästchen ist auf ganze Prozentpunkte gerundet. Quellen: Eurostat und gtfs.de/DELFI. Eigene Berechnung.</figcaption>
+<p class="g-unter">Stadtbahnhöfe und Flughafenbahnhöfe im Fahrplan 2027, jeweils mit denselben Zusatzbedingungen. Ein Kästchen steht für etwa 1 % der gemeldeten Inlandsfluggäste 2024.</p>
+<div class="vl-grafik" data-src="grafiken/punktraster.json?v=8"></div>
+<p class="g-text">An Stadtbahnhöfen erfüllen fünf Strecken die Regel (11,1 %). Mit Flughafenbahnhöfen, wo Fernzüge halten, bleiben drei (6,2 %). Auf Düsseldorf–Frankfurt und Frankfurt–Hannover gibt es dann zu wenige passende Direktzüge. Auf diese beiden Strecken entfielen 2024 zusammen <strong>583.390 Fluggäste</strong>.</p>
+<figcaption>Die Kästchen zeigen ganze Prozentpunkte. Die drei Anteile sind einzeln auf eine Nachkommastelle gerundet und ergeben deshalb 100,1 %. Der hellblaue Anteil von 5,0 % entspricht 583.390 von 11.782.176 gemeldeten Fluggästen. Quellen: Eurostat und gtfs.de/DELFI. Eigene Berechnung.</figcaption>
 </figure>
 ```
 
@@ -219,13 +223,15 @@ Die französische Regelung von 2023 verlangte weniger als 2:30 Stunden je Richt
 
 ## Einordnung
 
-Oesingmann und Ennen (2025) untersuchen, wie sich der Flugverkehr zwischen 2002 und 2019 veränderte, wenn der Zug schneller wurde. Sie finden einen Rückgang. Wozny (2025) findet für die Schnellfahrstrecke Berlin–München keinen statistisch eindeutigen Effekt auf die Gesamtzahl der Fluggäste. Hier geht es um eine andere Frage. Ich vergleiche unterschiedlich lange Bahnfahrzeiten zwischen Strecken im Jahr 2024. Das erlaubt keine Aussage über die Wirkung eines Bahnausbaus.
+Oesingmann und Ennen (2025, S. 1) untersuchen, wie sich die Nachfrage nach Flügen von 2002 bis 2019 veränderte, wenn der Zug schneller wurde. Auf innerdeutschen Strecken ging eine um 1 % höhere Reisegeschwindigkeit der Bahn im Mittel mit 0,74 % weniger Fluggästen einher. Wozny (2025) findet für die Schnellfahrstrecke Berlin–München keinen statistisch eindeutigen Effekt auf die Gesamtzahl der Fluggäste.
+
+Die Ergebnisse sind nur eingeschränkt vergleichbar. Ich vergleiche Strecken mit unterschiedlich langen Bahnfahrzeiten im Fahrplan 2024. Damit lässt sich nicht bestimmen, wie sich der Ausbau einer Bahnstrecke auf die Fluggastzahlen auswirkt.
 
 ## Was heißt das?
 
 ```{=html}
 <div class="fazit-zeile"><strong>Bahnfahrzeit</strong><p>Auf den 32 Strecken mit vollständigen Meldungen gingen die Fluggastzahlen von 2019 bis 2024 bei kürzerer Bahnfahrt nicht nachweisbar stärker zurück. Ob und wie viele Reisende zur Bahn wechselten, lässt sich aus den Fluggastzahlen je Strecke nicht ablesen.</p></div>
-<div class="fazit-zeile"><strong>Zeitgrenze</strong><p>Eine Minute mehr zulässige Fahrzeit bringt Berlin–Frankfurt mit 1.166.945 Fluggästen hinzu. Dadurch steigt der erfasste Anteil von 44,1 % bei 3:53 Stunden auf 54,0 % bei 3:54 Stunden. Der Fahrplan 2024 bleibt derselbe. <a href="#zeitgrenze">Im Szenario prüfen</a></p></div>
+<div class="fazit-zeile"><strong>Zeitgrenze</strong><p>Eine Minute mehr zulässige Fahrzeit bringt Berlin–Frankfurt mit 1.166.945 Fluggästen hinzu. Dadurch steigt der erfasste Anteil von 44,1 % bei 3:53 Stunden auf 54,0 % bei 3:54 Stunden. Nur die Zeitgrenze ändert sich. Der Fahrplan 2024 und die Fluggastzahlen bleiben gleich. <a href="#zeitgrenze">Im Szenario prüfen</a></p></div>
 <div class="fazit-zeile"><strong>Bahnhofswahl</strong><p>Bei vier Stunden erfasst die Regel im Fahrplan 2027 an Stadtbahnhöfen 39,2 % der Inlandsfluggäste von 2024. Mit Flughafenbahnhöfen, wo verfügbar, sind es 18,1 %. Allein die Bahnhofswahl macht bei gleichen Anforderungen an Direktzüge und Aufenthalt 21,1 Prozentpunkte aus.</p></div>
 ```
 
@@ -235,12 +241,12 @@ Auf Strecken mit Frankfurt oder München entfielen 2019 noch 68,4 % und 2024 be
 
 Die Zählung beschreibt, welche Verbindungen eine Regel erfasst. Ein agentenbasiertes Modell könnte anschließend verschiedene Reaktionen abbilden. Reisende könnten die Bahn wählen, einen anderen Flughafen nutzen, Auto fahren oder auf die Reise verzichten.
 
-Schutera, Scholz und Wolf (2026) konzentrieren sich auf Alltagsmobilität und grenzen Flugreisen und öffentlichen Fernverkehr wegen anderer Entscheidungssituationen aus. Für diese Reisen wären etwa Tür-zu-Tür-Zeiten, Preise, Takte und Anschlussflüge als Eingaben nötig.
+Schutera, Scholz und Wolf (2026, S. 7) konzentrieren sich auf Alltagsmobilität. Sie klammern Flugreisen und den öffentlichen Fernverkehr aus, weil Reisende dabei unter anderen Bedingungen entscheiden. Für diese Reisen wären etwa Tür-zu-Tür-Zeiten, Preise, Takte und Anschlussflüge als Eingaben nötig.
 
 ::: {.grenzen}
 **Was diese Ergebnisse nicht zeigen**
 
-- Zwischen 2019 und 2024 brach der Flugverkehr während der Pandemie ein. Der Vergleich der beiden Jahre trennt die Folgen der Pandemie nicht von anderen Veränderungen des Angebots oder der Nachfrage.
+- Der Einbruch während der Pandemie und die unterschiedliche Erholung der Strecken können einen Zusammenhang mit der Bahnfahrzeit überlagern. Dass sich der erwartete Zusammenhang nicht nachweisen lässt, schließt einen Einfluss der Bahn nicht aus.
 - Acht vollständige Strecken ohne die beiden Drehkreuze sind eine schmale Vergleichsbasis. Gemeinsame Flughäfen verbinden die Beobachtungen auch statistisch.
 - Erfasste Fluggäste sind weder prognostizierte Bahnreisende noch eingesparte Emissionen.
 :::
@@ -252,7 +258,7 @@ Alle Rechnungen stehen im Notebook [`ipynb-collection/current.ipynb`](https://gi
 ## Literatur
 
 ::: {.literatur}
-Frankreich. *Code des transports*, [Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14), Fassung vom 14.05.2026. Historischer Bezug für die Modellannahmen zum Dekret Nr. 2023-385 vom 22.05.2023.
+Frankreich. *Code des transports*, [Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552). Grundlage der Modellannahmen ist die Regelung des Dekrets Nr. 2023-385 vom 22.05.2023.
 
 Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy*, 21, 101549. <https://doi.org/10.1016/j.cstp.2025.101549>. Frei zugänglich: <https://elib.dlr.de/215637>
 

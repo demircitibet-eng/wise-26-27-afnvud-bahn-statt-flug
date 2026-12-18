@@ -10,6 +10,7 @@ project:
     - grafiken/
 
 website:
+  favicon: grafiken/favicon.svg
   title: "Bahn statt Flugzeug?"
   description: "Innerdeutscher Flugverkehr 2019–2024 und die Bahnfahrzeit. Projekt im Kurs Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften, TU Berlin."
   site-url: https://demircitibet-eng.github.io/wise-26-27-afnvud-bahn-statt-flug/

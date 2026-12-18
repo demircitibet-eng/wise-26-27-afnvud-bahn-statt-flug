@@ -217,6 +217,12 @@
 - **Why:** Ein Vergleich bei gleichem Fahrplan und gleichen Zusatzbedingungen macht den Unterschied durch die Bahnhofswahl sichtbar. Das Fazit trennt die beobachtete Entwicklung der Fluggastzahlen von der Frage, wer zur Bahn gewechselt ist.
 - **Result:** Auf Düsseldorf–Frankfurt und Frankfurt–Hannover entfielen 2024 zusammen 583.390 Fluggäste. Bei 2:30 Stunden sinkt der erfasste Anteil durch die Wahl der Flughafenbahnhöfe von 11,1 % auf 6,2 %. Das Notebook prüft die Teilmenge für diese Grenze. Die zugrunde liegenden Daten und die Einleitung bleiben unverändert.
 
+## 18.12.2026 – Paket 8 – Quellen, Interpretation und Punktraster
+
+- **What:** Die Einleitung beschreibt die französische Regel von 2023 und ihre ursprüngliche Befristung. Die Datenseite erläutert mögliche Messfehler. Die Exploration erklärt die Theil-Sen-Steigung, die Folgen der Pandemie und die Unterschiede zum Untersuchungsansatz von Oesingmann und Ennen. Der Bezug zu Schutera, Scholz und Wolf enthält die Seitenangabe. Alle vier Seiten verwenden ein gemeinsames Favicon.
+- **Why:** Ein Vergleich von Strecken mit unterschiedlichen Fahrzeiten beantwortet eine andere Frage als die Untersuchung einer Beschleunigung auf derselben Strecke. Im Szenario sollen sich Unterschiede der Regeln und bloße Rundungseffekte auseinanderhalten lassen.
+- **Result:** Bei 2:30 Stunden erfassen die reine Fahrzeit in beiden Fahrplänen und die Variante mit Zusatzbedingungen an Stadtbahnhöfen dieselben fünf Strecken mit gemeldeten Fluggästen. Die drei Anteile im Punktraster sind einzeln gerundet. Das Notebook prüft den Anteil der zwei zusätzlichen Strecken anhand ihrer Fluggastzahlen.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Bahn statt Flugzeug?</title>
+  <rect width="32" height="32" rx="7" fill="#243447"/>
+  <path d="M7 28l5-7m8 0 5 7M9 26h14" fill="none" stroke="#f6bc69" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="6" y="4" width="20" height="19" rx="5" fill="#f3fbfa"/>
+  <path d="M9 10q0-2 2-2h10q2 0 2 2v5H9Z" fill="#086969"/>
+  <path stroke="#f3fbfa" stroke-width="2" d="M16 8v7"/>
+  <g fill="#243447"><circle cx="11" cy="19" r="1.7"/><circle cx="21" cy="19" r="1.7"/></g>
+</svg>

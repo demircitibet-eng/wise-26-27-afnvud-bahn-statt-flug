@@ -165,7 +165,7 @@ OurAirports (o. J.). [*airports.csv*](https://github.com/davidmegginson/ourairpo
 **Grenzen der Daten – und was sie für die Ergebnisse heißen**
 
 - **Jahreswerte.** Aus den Streckensummen lassen sich weder einzelne Reisewege noch der Anteil der Umsteiger bestimmen.
-- **Fahrplanzeit.** Preis, Zuverlässigkeit, Häufigkeit und Anreise zum Bahnhof können die Wahl beeinflussen. Die schnellste Verbindung erfasst davon nur einen Aspekt.
+- **Fahrplanzeit.** Preis, Zuverlässigkeit, Häufigkeit und Anreise zum Bahnhof können die Wahl beeinflussen. Die schnellste Verbindung an drei Werktagen kann vom üblichen Angebot im Jahresverlauf abweichen. Ändert sich dadurch die Rangfolge der Strecken nach Fahrzeit, kann ein Zusammenhang schwächer erscheinen oder verzerrt sein.
 - **Fehlende Meldungen.** Sechs der sieben Lücken liegen in der Gruppe ohne Frankfurt und München. Die 32 vollständigen Fälle bilden diese Gruppe daher nur teilweise ab. Die Gegenprobe setzt alle sieben fehlenden Werte versuchsweise auf null.
 - **Übertragene Fahrzeiten.** Neben Frankfurt–Friedrichshafen betrifft dies den Vergleich mit den Flughafenbahnhöfen Frankfurt und München in der Robustheitsprüfung. Dabei nehme ich an, dass sich die Dauer des Zubringerabschnitts zwischen den beiden Fahrplänen nicht verändert hat.
 - **Berlin wechselte 2020 von Tegel zum BER.** Für zwei Berliner Strecken ist die Zeitreihe in diesem Jahr unterbrochen. Sie fehlen deshalb in der Kurve 2019–2024 (Datenexploration, Abschnitt 2), nicht aber im Vergleich von 2019 mit 2024.

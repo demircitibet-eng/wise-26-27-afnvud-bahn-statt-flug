@@ -117,7 +117,7 @@ title-block-banner: false
 
 ## Worum es geht
 
-2019 meldeten die Flughäfen für innerdeutsche Verbindungen 22,9 Millionen Fluggäste, 2024 waren es 11,8 Millionen. Könnte die Bahn gerade dort Flüge ersetzen, wo sie besonders schnell ist? Frankreich legte 2023 für bestimmte Inlandsflüge eine Grenze von weniger als zweieinhalb Stunden Zugfahrt fest. Dabei spielten auch Direktverbindungen und die Zeit am Ziel eine Rolle ([Code des transports, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14)).
+2019 meldeten die Flughäfen für innerdeutsche Verbindungen 22,9 Millionen Fluggäste, 2024 waren es 11,8 Millionen. Könnte die Bahn gerade dort Flüge ersetzen, wo sie besonders schnell ist? Frankreich führte 2023 eine zunächst auf drei Jahre befristete Regel ein. Sie sieht vor, bestimmte Inlandsflüge zu untersagen, wenn mehrmals täglich direkte Züge in beiden Richtungen weniger als zweieinhalb Stunden benötigen und weitere Voraussetzungen erfüllt sind ([Code des transports, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552)).
 
 Reiter u. a. (2022) untersuchen für 87 Flugverbindungen in Deutschland, wie sich ein Wechsel zur Bahn auf die Emissionen auswirken könnte. Bruno u. a. (2025) vergleichen unter anderem Reisezeiten und Bahnkapazitäten bei unterschiedlichen Verboten. Andere Arbeiten untersuchen, was nach einem Bahnausbau mit dem Flugverkehr geschah, etwa Oesingmann und Ennen (2025) für 2002 bis 2019 und Wozny (2025) für Berlin–München.
 
@@ -162,7 +162,7 @@ Die Bahnfahrzeit ist der auf volle Minuten aufgerundete Mittelwert der schnellst
 ::: {.literatur}
 Bruno, F., Maghrour Zefreh, M., Fröidh, O. & Cats, O. (2025). Replacing short-haul flights with train travel: Exploring impacts, capacity requirements and policy implications. *Transport Policy*, 171, 326–343. <https://doi.org/10.1016/j.tranpol.2025.05.031>
 
-Frankreich. *Code des transports*, [Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14), Fassung vom 14.05.2026. Historischer Bezug für die Modellannahmen zum Dekret Nr. 2023-385 vom 22.05.2023.
+Frankreich. *Code des transports*, [Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552). Grundlage der Modellannahmen ist die Regelung des Dekrets Nr. 2023-385 vom 22.05.2023.
 
 Oesingmann, K. & Ennen, D. (2025). The impacts of high-speed rail expansion on short-haul air passenger transport – Evidence from German domestic and international traffic. *Case Studies on Transport Policy*, 21, 101549. <https://doi.org/10.1016/j.cstp.2025.101549>. Frei zugänglich: <https://elib.dlr.de/215637>
 

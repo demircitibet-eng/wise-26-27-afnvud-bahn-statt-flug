@@ -1,6 +1,6 @@
 # Szenario „Schwelle s“
 
-Erstellt am 17.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 11. Zählrechnung, kein Verhaltensmodell.
+Erstellt am 18.12.2026 von `ipynb-collection/current.ipynb`, Abschnitt 11. Zählrechnung, kein Verhaltensmodell.
 
 ## Bezugsgröße
 Gesamter innerdeutscher Verkehr 2024 laut Eurostat `avia_par_de` (alle 48 Strecken, Abschnitt 6): 11.782.176 Passagiere, 112.985 Flüge, 16.037.152 Sitzplätze, 4.978.964.546 Personenkilometer.
@@ -23,7 +23,7 @@ Die 39 Strecken der Auswahl decken davon ab: Passagiere 99,8 %, Flüge 99,2 %, S
 ## Quellen
 - Verkehr: Eurostat `avia_par_de` (siehe `strecken_2019_2024_info.md`, `strecken_angebot_2019_2024_info.md`).
 - Bahnfahrzeiten: `bahnfahrzeiten_2024.csv` (Abschnitt 9), `bahnfahrzeiten_2027.csv` und Fahrplandaten 2027 (Abschnitt 7).
-- Historisches Vorbild: [Code des transports, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552/2026-05-14).
+- Französische Regel von 2023 als Grundlage der Modellannahmen [Code des transports, Art. R6412-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048324552).
 - Vereinfachungen: inklusive Zeitgrenze, Fernbahnhof an beiden Flughäfen, sofern vorhanden, drei Tage im Dezember, keine Preisprüfung.
 
 ## Spalten von szenario_kurve.csv
