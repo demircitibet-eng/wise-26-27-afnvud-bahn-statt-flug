@@ -29,11 +29,22 @@ title-block-banner: false
 <header class="seitenkopf"><p class="seitenkopf-ober">Station 4 von 4</p><h1 class="seitenkopf-titel">Über das Projekt</h1></header>
 ```
 
-Wie hat sich der innerdeutsche Flugverkehr von 2019 bis 2024 verändert? Ich vergleiche die prozentuale Veränderung der Fluggastzahl je Strecke mit der Bahnfahrzeit aus dem Fahrplan 2024. Ein Szenario zeigt, wie viele Fluggäste 2024 auf Strecken mit einer passenden Bahnverbindung flogen.
-
-**Autor:** Tibet Demirci · TU Berlin · Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften · WiSe 2026/27<br>
-**Code und Daten:** [github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug)  
-**Nachrechnen:** [Analysenotebook](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb) · [Arbeitsprotokoll](https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/documentation/history.md)
+```{=html}
+<div class="steckbrief">
+<div><p class="rubrik">TU Berlin · WiSe 2026/27</p>
+<p class="autor">Tibet Demirci</p>
+<p>Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften</p>
+</div>
+<div><p class="rubrik">Bahn statt Flugzeug?</p>
+<p>Ich untersuche, ob die Fluggastzahlen von 2019 bis 2024 auf Strecken mit kurzer Bahnfahrzeit stärker zurückgingen. Dafür verbinde ich die Meldungen von Eurostat mit Fahrzeiten, die ich aus Zugfahrplänen berechnet habe.</p>
+<p>Ein zweiter Vergleich zeigt, wie viele der 2024 gemeldeten Fluggäste unter verschiedene Zeitgrenzen für ein mögliches Flugverbot fielen.</p>
+</div></div>
+<div class="projektlinks">
+<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb"><b>Analysenotebook</b><span>Berechnungen und Grafiken</span></a>
+<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug"><b>GitHub-Repository</b><span>Daten, Code und Quellen</span></a>
+<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/documentation/history.md"><b>Arbeitsprotokoll</b><span>Entscheidungen und Prüfungen</span></a>
+</div>
+```
 
 ```{=html}
 <a class="naechster-halt" href="index.html"><svg class="nh-zug" viewBox="0 0 46 14" aria-hidden="true" focusable="false"><path d="M2 1 H36 C40 1 44 5 45 11 H2 Q0 11 0 9 V3 Q0 1 2 1 Z" fill="#1d6b72"/><g fill="#fff" opacity=".9"><rect x="4" y="3.5" width="6" height="3" rx="1"/><rect x="12" y="3.5" width="6" height="3" rx="1"/><rect x="20" y="3.5" width="6" height="3" rx="1"/><rect x="28" y="3.5" width="6" height="3" rx="1"/><path d="M36 3.5 C38.5 3.5 40.5 5 41.5 6.5 H36 Z"/></g><g fill="#243447"><circle cx="8" cy="12.3" r="1.5"/><circle cx="37" cy="12.3" r="1.5"/></g></svg><span class="nh-text"><span class="nh-klein">Endstation</span><span class="nh-gross">Zurück zum Start</span><span class="nh-unter">Noch einmal von vorn: Einleitung und Karte</span></span><span class="nh-pfeil" aria-hidden="true">→</span></a>

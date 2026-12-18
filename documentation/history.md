@@ -175,6 +175,12 @@
 - **Why:** Ein fehlender Wert lässt offen, wie viele Menschen noch geflogen sind. Die gemeinsame Nutzung von Flughäfen begrenzt die statistische Aussagekraft. Der Vergleich der reinen Fahrzeit 2024 mit den Zusatzbedingungen 2027 änderte bisher gleichzeitig Fahrplan und Kriterien.
 - **Result:** Die einseitigen Tests der Hypothese und die explorativen Vergleiche ohne einzelne Flughäfen sind getrennt ausgewiesen. Im Szenario ist zusätzlich die reine Fahrzeit 2027 wählbar. Bei vier Stunden ergeben sich 56,1 %, 54,0 % und 18,1 %. Die Abweichungen vom französischen Vorbild sind dokumentiert. Alle 80 Codezellen ausgeführt, die CSV-Dateien mit dem Ausgangsstand verglichen und für 201 Reglereinstellungen die gezeichneten Strecken, Anteile und Begleittexte geprüft.
 
+## 18.12.2026 – Paket 3 – Gestaltung für Monitor und Vortrag
+
+- **What:** Die Startseite zeigt eine eigene animierte Berliner Stadtszene mit Zug und Flugzeug. Die vier Quarto-Seiten behalten ihre Reihenfolge und die beiden Navigationen. Der Projektsteckbrief verlinkt Notebook, Repository und Arbeitsprotokoll.
+- **Why:** Auf breiten Monitoren blieb viel Platz neben der Untersuchung frei. Im Vortrag sollen die wichtigsten Ergebnisse sofort lesbar und die Grafiken auch einzeln bedienbar sein.
+- **Result:** Zentrierte Spalten, kompaktere Überschriften, aufklappbare Methodendetails und eine Großansicht für die fünf interaktiven Grafiken. Auf der Ergebnisseite stehen die Mediane je Streckengruppe neben dem fluggastgewichteten Szenario. Der Link von der Datenseite zum Szenario wurde korrigiert. Berechnungen und Datensätze bleiben unverändert.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

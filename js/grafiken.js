@@ -117,6 +117,65 @@
     aktualisieren();
   }
 
+  // Die vorhandene Grafik bleibt im Dokument. So bleiben die Auswahl, die
+  // aktuelle Stufe und die Vega-Tooltips beim Vergrößern erhalten.
+  function grossansicht(el) {
+    var figur = el.closest("figure.grafik");
+    if (!figur || !("inert" in HTMLElement.prototype)) return;
+    var knopf = document.createElement("button");
+    knopf.type = "button";
+    knopf.className = "g-zoom";
+    knopf.textContent = "Großansicht";
+    knopf.setAttribute("aria-expanded", "false");
+    figur.prepend(knopf);
+    var ruhe = [];
+    var platz, x, y;
+
+    function taste(e) {
+      if (e.key === "Escape" && !e.defaultPrevented) schliessen();
+    }
+
+    function schliessen() {
+      if (!platz) return;
+      document.removeEventListener("keydown", taste);
+      figur.classList.remove("gross");
+      platz.replaceWith(figur);
+      platz = null;
+      document.documentElement.classList.remove("grafik-offen");
+      ruhe.forEach(function (element) { element.inert = false; });
+      ruhe = [];
+      knopf.textContent = "Großansicht";
+      knopf.setAttribute("aria-expanded", "false");
+      knopf.focus({ preventScroll: true });
+      window.scrollTo({ left: x, top: y, behavior: "instant" });
+      window.dispatchEvent(new Event("resize"));
+    }
+
+    knopf.addEventListener("click", function () {
+      if (platz) { schliessen(); return; }
+      x = window.scrollX;
+      y = window.scrollY;
+      platz = document.createElement("div");
+      platz.style.height = figur.offsetHeight + "px";
+      figur.before(platz);
+      // Außerhalb des Layout-Rasters bleiben auch auf kleineren Beamern
+      // Überschrift und Bedienelemente jederzeit erreichbar.
+      document.body.appendChild(figur);
+      ruhe = Array.from(document.body.children).filter(function (k) {
+        return k !== figur && !k.inert && k.matches("header, footer, main, nav, #quarto-content");
+      });
+      ruhe.forEach(function (k) { k.inert = true; });
+      document.documentElement.classList.add("grafik-offen");
+      figur.classList.add("gross");
+      figur.scrollTop = 0;
+      knopf.textContent = "Schließen · Esc";
+      knopf.setAttribute("aria-expanded", "true");
+      knopf.focus({ preventScroll: true });
+      document.addEventListener("keydown", taste);
+      window.dispatchEvent(new Event("resize"));
+    });
+  }
+
   document.querySelectorAll(".vl-grafik").forEach(function (el) {
     fetch(el.dataset.src)
       .then(function (r) { return r.json(); })
@@ -146,6 +205,7 @@
           if (spec.usermeta && spec.usermeta.breitenlegende) breitenlegende(el, spec.usermeta.breitenlegende);   // steht dann direkt unter der Grafik, vor der Tabelle
           if (spec.usermeta && spec.usermeta.schritte && view) schritte(el, spec.usermeta.schritte, view);   // Satz direkt unter der Grafik
           if (view && spec.vconcat) szenarioText(el, spec, view);
+          grossansicht(el);
           // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.
           // Grafiken mit "container"-Breite passen sich beim Ereignis "resize" an (sonst Scrollbalken unter der Grafik).
           setTimeout(function () { window.dispatchEvent(new Event("resize")); }, 250);

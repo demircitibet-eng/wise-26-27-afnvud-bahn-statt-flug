@@ -1,6 +1,6 @@
 ---
 pagetitle: "Daten"
-description: "Fluggäste je Strecke von Eurostat, Bahnfahrzeiten selbst aus den Fahrplänen berechnet."
+description: "Wie werden aus den Jahresmeldungen der Flughäfen und den Fahrplänen der Bahn 32 vergleichbare Strecken?"
 title-block-banner: false
 ---
 
@@ -27,13 +27,8 @@ title-block-banner: false
 ```
 
 ```{=html}
-<header class="seitenkopf"><p class="seitenkopf-ober">Station 2 von 4</p><h1 class="seitenkopf-titel">Daten</h1><p class="seitenkopf-unter">Fluggäste je Strecke von Eurostat, Bahnfahrzeiten selbst aus den Fahrplänen berechnet.</p></header>
+<header class="seitenkopf"><p class="seitenkopf-ober">Station 2 von 4</p><h1 class="seitenkopf-titel">Daten</h1><p class="seitenkopf-unter">Wie werden aus den Jahresmeldungen der Flughäfen und den Fahrplänen der Bahn 32 vergleichbare Strecken?</p></header>
 ```
-
-::: {.kurz}
-[Kurz gesagt]{.kurz-titel}
-Eine **Strecke** verbindet zwei Flughäfen und fasst beide Flugrichtungen zusammen. Die Zahl der Fluggäste, der Flüge und der Sitzplätze stammt aus Jahresmeldungen. Die Bahnfahrzeit berechne ich aus einzelnen Zugverbindungen.
-:::
 
 ```{=html}
 <figure class="datenweg" aria-labelledby="dw-titel">
@@ -74,7 +69,7 @@ Ich wähle alle Strecken mit mindestens 100.000 gemeldeten Fluggästen im Jahr 2
 
 **Was fehlt?** 2024 meldeten die Flughäfen für 33 der 48 Verbindungen Zahlen. Eine davon, Berlin–Saarbrücken, lag 2019 unter der Auswahlgrenze. So verbleiben 32 auswertbare Strecken. Fehlt bei einer Verbindung nur eine der beiden Meldungen, zählt die andere. Fehlen beide, bleibt offen, wie viele Menschen noch geflogen sind.
 
-## Bahnfahrzeiten: selbst berechnet
+## Berechnung der Bahnfahrzeiten
 
 Aus den planmäßigen Ankunfts- und Abfahrtszeiten einzelner Züge berechne ich für jedes Städtepaar eine vergleichbare Reisezeit. Dazu muss die Suche auch dann einen passenden Anschluss finden, wenn ein Umstieg schneller ist als der direkte Zug.
 
@@ -97,7 +92,7 @@ Aus den planmäßigen Ankunfts- und Abfahrtszeiten einzelner Züge berechne ich 
 
 **38 von 39** Fahrzeiten ließen sich direkt aus den Fahrplandaten von 2024 ermitteln. Für Frankfurt–Friedrichshafen fehlt der Zielbahnhof im Datensatz. Ich gehe deshalb von der Gesamtfahrzeit 2027 aus und korrigiere sie um die Fahrzeitdifferenz zwischen 2024 und 2027 auf dem Abschnitt Frankfurt–Ulm. Ohne diese Strecke ändert sich die Rangkorrelation von −0,33 auf −0,35.
 
-## Wofür zusätzlich der Fahrplan 2027 gebraucht wird
+## Fahrplan 2027 als Vergleich {#fahrplan-2027}
 
 Für den Fahrplan 2027 nutze ich die Zugverbindungen vom 15. bis 17. Dezember 2026 (DELFI e. V. / gtfs.de). Diese Daten enthalten zusätzliche Regionalzüge und Flughafenbahnhöfe. Damit lassen sich die berechneten Zeiten auf Plausibilität prüfen und zwei Szenarien mit demselben Fahrplan vergleichen.
 
@@ -113,7 +108,7 @@ Die Angaben stammen aus Presseinformationen der Deutschen Bahn zu den Fahrpläne
 
 Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 Strecken liegen sie mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Bei der sechsten, Bremen–Frankfurt, war die Bahn 2024 sogar 22 Minuten schneller als 2027. Dort wurde die Rechnung Zug für Zug nachgeprüft: An allen drei Tagen fuhren 2024 dieselben Züge wie im Beispiel oben.
 
-**Für das Szenario.** Im Datensatz von 2024 fehlen unter anderem die Flughafenbahnhöfe Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb vergleiche ich im Fahrplan 2027 zunächst die schnellsten Stadtverbindungen und prüfe dann zusätzliche Anforderungen an Bahnhof, Direktzüge und Aufenthalt. So lassen sich die Folgen der zusätzlichen Bedingungen getrennt vom Wechsel der Fahrplangrundlage ablesen. Die Fluggastzahlen stammen immer aus 2024. [Zum Szenario](03-data-exploration.qmd#teilfrage-wie-viele-fluggäste-träfe-ein-flugverbot)
+**Für das Szenario.** Im Datensatz von 2024 fehlen unter anderem die Flughafenbahnhöfe Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb vergleiche ich im Fahrplan 2027 zunächst die schnellsten Stadtverbindungen und prüfe dann zusätzliche Anforderungen an Bahnhof, Direktzüge und Aufenthalt. So lassen sich die Folgen der zusätzlichen Bedingungen getrennt vom Wechsel der Fahrplangrundlage ablesen. Die Fluggastzahlen stammen immer aus 2024. [Zum Szenario](03-data-exploration.qmd#szenario)
 
 ## Größen in der Auswertung
 
@@ -141,7 +136,9 @@ Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 St
 | Flughafen-Koordinaten | OurAirports | gemeinfrei |
 | Umriss Deutschland (Karte) | Natural Earth, über das Paket world-atlas | gemeinfrei |
 
-**Vollständige Angaben**
+```{=html}
+<details class="pruefungen"><summary>Vollständige Quellenangaben und Lizenzen</summary>
+```
 
 ::: {.literatur}
 Brömmel, P. (o. J.). [*deutsche-bahn-data*](https://huggingface.co/datasets/piebro/deutsche-bahn-data) [Datensatz], Hugging Face, Datei `data-2024-07.parquet`. Lizenz CC BY 4.0 (Deutsche Bahn). Abgerufen am 10.12.2026.
@@ -156,6 +153,10 @@ Natural Earth (o. J.). [*Admin 0 – Countries*](https://www.naturalearthdata.co
 
 OurAirports (o. J.). [*airports.csv*](https://github.com/davidmegginson/ourairports-data/blob/main/airports.csv) [Datensatz]. Gemeinfrei. Abgerufen am 10.12.2026.
 :::
+
+```{=html}
+</details>
+```
 
 ::: {.grenzen}
 **Grenzen der Daten – und was sie für die Ergebnisse heißen**

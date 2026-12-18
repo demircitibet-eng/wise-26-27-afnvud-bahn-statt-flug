@@ -11,3 +11,165 @@
   height: auto;
   border: 0;
 }
+
+/* Desktop-Satz für den vierteiligen Quarto-Bericht */
+:root {
+  --tinte: #162f42;
+  --petrol: #086969;
+  --sekundaer: #465e6b;
+  --linie: #cedcde;
+  --papier: #eff6f5;
+}
+@media (min-width: 1200px) {
+  /* Die benannten Spalten und beide sticky Quarto-Navigationen bleiben erhalten. */
+  #quarto-content.page-columns {
+    max-width: 1630px;
+    margin-inline: auto;
+    width: 100%;
+    grid-template-columns: [screen-start] 24px [screen-start-inset page-start] 88px
+      [page-start-inset] 46px [body-start-outset] 52px [body-start] clamp(22px,2.1vw,36px)
+      [body-content-start] minmax(0,1fr) [body-content-end] clamp(22px,2.1vw,36px)
+      [body-end] 52px [body-end-outset] 88px [page-end-inset] 70px
+      [page-end screen-end-inset] 0 [screen-end];
+  }
+  #quarto-sidebar.sidebar { border: none; padding-right: 1rem; }
+  #quarto-sidebar .sidebar-item-text.sidebar-link {
+    display: block; padding: .5rem .65rem; color: var(--sekundaer);
+    font-size: .94rem; border-left: 3px solid transparent; text-decoration: none;
+  }
+  #quarto-sidebar .sidebar-item-text.sidebar-link.active {
+    color: var(--petrol); background: var(--papier); border-color: var(--petrol); font-weight: 650;
+  }
+  #quarto-sidebar .sidebar-item-text.sidebar-link:hover { color: var(--petrol); background: #f4f8f8; }
+  #quarto-margin-sidebar #TOC a.nav-link { padding-block: .29rem; line-height: 1.35; color: var(--sekundaer); }
+  #quarto-margin-sidebar #TOC a.nav-link.active { color: var(--petrol) !important; border-left: 2px solid var(--petrol) !important; font-weight: 650; }
+  #quarto-margin-sidebar #toc-title { font-size: .95rem; font-weight: 700; color: var(--tinte); margin-bottom: .65rem; }
+  #quarto-header .navbar-container { max-width: 1630px; width: 100%; margin: auto; }
+  main#quarto-document-content { padding-top: 0; min-width: 0; }
+}
+main { color: #233942; line-height: 1.6; }
+main a { text-underline-offset: .17em; }
+main :focus-visible { outline: 3px solid #e29b43; outline-offset: 3px; }
+main :where(section.level2, .pruefungen, .grenzen, .frage) > :where(p, ul) { max-width: 81ch; }
+main section.level2 { scroll-margin-top: 5rem; }
+main h2 { font-size: clamp(1.45rem,1.9vw,1.9rem); font-weight: 700; color: var(--tinte); letter-spacing: -.024em; line-height: 1.2; margin-top: 2.45rem; border-color: var(--linie); }
+main .fahrt { margin-bottom: 1.25rem; }
+main .fahrt li { font-size: .9rem; }
+main .fahrt li[aria-current] a { color: var(--petrol); }
+main .fahrt li a:hover { color: var(--petrol); }
+.einstieg { position: relative; container-type: inline-size; isolation: isolate; overflow: hidden; border-radius: 6px; background: #dfedf2; }
+.einstieg-szene { display: block; width: 100%; height: auto; }
+.titeltext { position: absolute; z-index: 1; inset: 8.5% 0 auto 4.7%; color: var(--tinte); }
+.einstieg-ober, .rubrik, .seitenkopf-ober, .kennwerte span {
+  display: block; margin: 0; font-size: .77rem; letter-spacing: .095em;
+  font-weight: 720; line-height: 1.4; color: var(--petrol); text-transform: uppercase;
+}
+.einstieg-ober { font-size: 1.42cqw; }
+.einstieg-ober span { padding-inline: .35em; }
+.titeltext h1.einstieg-titel {
+  font: normal 700 6.1cqw/1.1 Georgia, "Times New Roman", serif;
+  margin: 1.1cqw 0 1.4cqw; letter-spacing: -.047em; color: var(--tinte);
+}
+.einstieg-titel em { color: var(--petrol); }
+.einstieg-unter { font-size: 2.12cqw; max-width: 54cqw; margin: 0; line-height: 1.38; text-wrap: pretty; }
+.kennwerte { display: grid; grid-template-columns: repeat(3,1fr); margin: 1.4rem 0 .6rem; padding-bottom: 1.35rem; border-bottom: 1px solid var(--linie); }
+.kennwerte > div { padding: 0 1.25rem; }
+.kennwerte > div:first-child { padding-left: 0; }
+.kennwerte > div:last-child { padding-right: 0; }
+.kennwerte > div + div { border-left: 1px solid var(--linie); }
+.kennwerte strong, .zaehlung strong {
+  display: block; margin: .26rem 0; line-height: 1.14; letter-spacing: -.04em;
+  color: var(--tinte); font-size: clamp(1.7rem,2.55vw,2.55rem); font-weight: 720; font-variant-numeric: tabular-nums;
+}
+.kennwerte small { font-size: .52em; font-weight: 500; letter-spacing: normal; color: var(--sekundaer); }
+.kennwerte p, .zaehlung p:not(.rubrik) { color: var(--sekundaer); font-size: .958rem; line-height: 1.42; margin: 0; }
+.datenstand { font-size: .84rem; color: var(--sekundaer); margin: 0 0 1.8rem; }
+.seitenkopf { padding: 1.18rem 0 1.28rem; border-top: 2px solid var(--tinte); border-bottom: 1px solid var(--linie); }
+.seitenkopf .seitenkopf-titel { font: 700 clamp(2.4rem,3.8vw,3.6rem)/1.07 Georgia, "Times New Roman", serif; letter-spacing: -.039em; color: var(--tinte); margin: .4rem 0 0; }
+.seitenkopf-unter { font-size: 1.13rem; line-height: 1.45; color: var(--sekundaer); max-width: 74ch; margin: .65rem 0 0; text-wrap: pretty; }
+.befund { display: grid; grid-template-columns: 1.45fr 1fr; gap: 2rem; margin: 1.65rem 0 1.2rem; align-items: center; }
+.gruppenwert { display: flex; align-items: baseline; justify-content: space-between; gap: .55rem; margin: .82rem 0 .28rem; font-weight: 600; font-size: .97rem; }
+.gruppenwert small { color: var(--sekundaer); font-weight: 400; padding-left: .3em; white-space: nowrap; }
+.gruppenwert b { color: var(--tinte); font-size: 1.4rem; line-height: 1.2; white-space: nowrap; }
+.messband { height: .66rem; background: #e6edef; }
+.messband i { display: block; background: #257de0; height: 100%; }
+.messband.orange i { background: #f47230; }
+.zaehlung { padding-left: 1.65rem; border-left: 1px solid var(--linie); }
+.zaehlung a { display: inline-block; font-size: .92rem; color: var(--petrol); font-weight: 650; margin-top: .35rem; }
+.begriffe { display:grid; grid-template-columns: auto 1fr; gap: .6rem 1.2rem; font-size:.95rem; margin:.8rem 0; }
+.begriffe dd { margin: 0; }
+.steckbrief { display: grid; grid-template-columns: .9fr 1.5fr; gap: 2.3rem; padding: 2.1rem 0; }
+.steckbrief > div + div { border-left: 1px solid var(--linie); padding-left: 2rem; }
+.steckbrief .rubrik { margin-bottom: .65rem; }
+.steckbrief p:last-child { margin-bottom: 0; }
+.autor { font-size: 1.6rem; color: var(--tinte); line-height: 1.16; letter-spacing: -.025em; font-weight: 700; margin-bottom: .5rem; }
+.projektlinks { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.35rem; }
+.projektlinks a, .karten a.karte { display: block; text-decoration: none; color: var(--tinte); border: 0; border-top: 2px solid var(--petrol); padding: .8rem 0; border-radius: 0; }
+.projektlinks b::after { content: " ↗"; color: var(--petrol); }
+.projektlinks span { display: block; color: var(--sekundaer); font-size: .91rem; }
+.projektlinks a:hover b, .karten a.karte:hover strong { color: var(--petrol); text-decoration: underline; }
+.karten a.karte:hover { box-shadow: none; }
+.karten > p { margin: 0; }
+main .naechster-halt, main .frage, main .beispiel-fahrt, main .grenzen { background: var(--papier); border-radius: 4px; border: 0; border-left: 4px solid var(--petrol); }
+main .grenzen { background: #f8f6f0; border-color: #b3803b; }
+main .naechster-halt { margin-top: 1.6rem; }
+main details.pruefungen { margin: .65rem 0; border: 0; border-top: 1px solid var(--linie); padding: .7rem .2rem; border-radius: 0; background: transparent; }
+main details.pruefungen + p { margin-top: 1.2rem; }
+main details.pruefungen p { font-size: .96rem; color: #334c59; }
+main details.pruefungen summary { color: var(--petrol); }
+main details.pruefungen summary:hover { text-decoration: underline; }
+main .table { --bs-table-striped-bg: #f3f7f7; font-size: .93rem; font-variant-numeric: tabular-nums; }
+main .table th { background: var(--papier); color: var(--tinte); }
+:is(main,body) .grafik, main .datenweg { display: block; margin: 1.6rem 0 2.1rem; }
+:is(main,body) .grafik { position: relative; padding: 1.2rem 1.35rem .95rem; border-radius: 5px; border: 1px solid var(--linie); border-top: 3px solid var(--tinte); }
+:is(main,body) .grafik .g-titel, main .datenweg .g-titel { font-size: 1.27rem; letter-spacing: -.015em; line-height: 1.32; text-align: left; }
+:is(main,body) .grafik .g-unter { font-size: .93rem; line-height: 1.45; margin: .42rem 0 1rem; }
+:is(main,body) .grafik .g-text { padding: .7rem .9rem; margin: .75rem 0; font-size: 1rem; line-height: 1.5; background: var(--papier); border-left: 3px solid var(--petrol); }
+:is(main,body) .grafik figcaption { line-height: 1.48; text-align: left; }
+:is(main,body) .grafik .vl-grafik.vega-embed > svg { align-self: center; flex-shrink: 0; }
+:is(main,body) .grafik .vl-grafik .vega-bindings { background: #f0f5f7; border-radius: 4px; padding: .65rem .85rem; text-align: left; }
+:is(main,body) .grafik .vega-bind { margin: .28rem 0; line-height: 1.6; accent-color: var(--petrol); }
+:is(main,body) .grafik .vega-bind input { margin-inline-end: .32rem; vertical-align: middle; }
+:is(main,body) .grafik .vega-bind label, :is(main,body) .grafik .vega-bind input { cursor: pointer; }
+:is(main,body) .grafik .vega-bind select { border: 1px solid #9aafb7; background: white; border-radius: 4px; padding: .18rem .4rem; color: var(--tinte); }
+:is(main,body) .grafik .vega-bind input[type=range] { width: min(440px,51%); accent-color: var(--petrol); }
+:is(main,body) .grafik .schritt-text { font-size: 1rem; padding: .8rem 0; margin-bottom: 0; min-height: 0; background: transparent; }
+:is(main,body) .grafik .schritt-text + .g-tabelle { margin-bottom: .6rem; }
+main .dw-strang { border-radius: 4px; border-color: var(--linie); }
+main .dw-trichter li, main .dw-ziel { border-radius: 3px; }
+main .dw-kette li, main .dw-trichter li span:last-child { font-size: .92rem; }
+main .dw-ziel { background: var(--tinte); }
+main .dw-ziel b { color: white; }
+@media (max-width: 800px) {
+  .befund, .steckbrief, .projektlinks, .kennwerte, .dw-spalten { grid-template-columns: 1fr; gap: 1rem; }
+  .kennwerte > div, .steckbrief > div + div, .zaehlung { padding: 0; border: 0; }
+  .kennwerte > div + div { border: 0; }
+}
+
+/* Die Originalgrafik samt Bedienelementen füllt die verfügbare Fläche. */
+.g-zoom { float: right; position: relative; z-index: 2; margin: 0 0 .45rem 1rem; padding: .35rem .7rem; color: var(--petrol); background: white; border: 1px solid #aac4c5; border-radius: 4px; font-size: .88rem; font-weight: 650; cursor: pointer; }
+.g-zoom::before { content: "⤢"; margin-right: .42rem; }
+.g-zoom:hover, .g-zoom:focus-visible { background: var(--papier); border-color: var(--petrol); }
+.grafik .g-unter { clear: both; }
+html.grafik-offen, html.grafik-offen body { overflow: hidden; }
+html.grafik-offen #vg-tooltip-element { z-index: 1150; }
+body > figure.grafik.gross {
+  position: fixed; inset: 0; z-index: 1090; height: 100dvh; width: 100%;
+  margin: 0; padding: 1.2rem max(3vw, (100vw - 1440px)/2) 2rem;
+  overflow: auto; overscroll-behavior: contain; border: none; border-radius: 0;
+  background: white; color: var(--tinte); line-height: 1.45;
+}
+.grafik.gross .g-zoom { position: sticky; top: 0; background: var(--tinte); color: white; border-color: var(--tinte); }
+.grafik.gross .g-zoom::before { content: "×"; }
+.grafik.gross .g-titel { font-size: clamp(1.45rem,2vw,2rem); }
+.grafik.gross .g-unter { margin-bottom: .65rem; }
+.grafik.gross .g-text, .grafik.gross .schritt-text { font-size: 1.08rem; }
+.grafik.gross .vl-grafik.vega-embed > svg { width: 100%; height: auto; max-height: 65vh; }
+.grafik.gross .vl-grafik.vega-embed[data-src*="szenario"] > svg { max-height: none; }
+.grafik.gross .vl-grafik.vega-embed[data-src*="punktraster"] > svg { width: min(100%, 1120px); }
+.grafik.gross .vl-grafik .vega-bind { font-size: 1.05rem; }
+.grafik.gross .schritt-leiste { margin-block: .6rem; }
+@media print {
+  .g-zoom { display: none; }
+  .pruefungen { break-inside: auto; }
+}
