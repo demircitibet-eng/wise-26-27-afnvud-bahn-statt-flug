@@ -45,9 +45,95 @@
     el.insertAdjacentElement("afterend", zeile);
   }
 
+  // Im vierten Schritt filtern Grafik und Tabelle nach denselben Flughafenpaaren.
+  // Die Rangkorrelation stammt für jede Auswahl aus dem Notebook.
+  function gegenprobe(el, spec, view, satz) {
+    var werte = spec.usermeta.gegenprobe;
+    var figur = el.closest("figure");
+    var tabelle = figur.querySelector(".g-tabelle tbody");
+    var zeilen = tabelle ? Array.from(tabelle.rows) : [];
+    var daten = spec.data.values.concat(spec.layer.find(function (l) {
+      return l.mark.type === "point" && l.mark.shape === "diamond";
+    }).data.values);
+    var strecken = new Map(daten.map(function (p) { return [p.strecke, p]; }));
+    var block = document.createElement("div");
+    block.className = "gegenprobe";
+    block.hidden = true;
+    block.innerHTML =
+      '<div class="probe-wahl" role="group" aria-label="Flughafen ausschließen">' +
+        '<button type="button" data-code="">Alle</button>' +
+        '<button type="button" data-code="EDDF">Ohne Frankfurt</button>' +
+        '<button type="button" data-code="EDDM">Ohne München</button>' +
+        '<select aria-label="Weitere Flughäfen ausschließen"><option value="">Weitere …</option></select>' +
+      '</div>' +
+      '<label class="probe-luecken"><input type="checkbox"> Fehlende Meldungen als vollständigen Wegfall annehmen (−100 %)</label>' +
+      '<div class="probe-ergebnis">' +
+        '<div><span>Spearmans ρ</span><strong></strong></div>' +
+        '<div class="probe-skala" aria-hidden="true"><div><i></i><b></b></div><span>−1</span><span>0</span><span>+1</span></div>' +
+        '<div class="probe-zahl"><span>Strecken</span><strong></strong></div>' +
+      '</div>';
+    el.insertAdjacentElement("beforebegin", block);
+    var knoepfe = Array.from(block.querySelectorAll("button"));
+    var liste = block.querySelector("select");
+    var ersatz = block.querySelector("input");
+    var ausgabe = block.querySelectorAll("strong");
+    var code = "";
+    var aktiv = false;
+    var format = new Intl.NumberFormat("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2, signDisplay: "exceptZero" });
+    function rho(w) { return format.format(w.rho).replace("-", "−"); }
+    function pos(w) { return (w.rho + 1) * 50 + "%"; }
+    werte.forEach(function (w) {
+      if (w.ersatz || knoepfe.some(function (k) { return k.dataset.code === w.ohne; })) return;
+      var option = document.createElement("option");
+      option.value = w.ohne;
+      option.textContent = "Ohne " + w.stadt;
+      liste.appendChild(option);
+    });
+    function aktualisieren() {
+      var mit = aktiv && ersatz.checked;
+      var ohne = aktiv ? code : "";
+      view.signal("ohne", ohne).signal("ersatz", mit);
+      zeilen.forEach(function (z) {
+        var p = strecken.get(z.cells[0].textContent);
+        z.hidden = p.enden.includes(ohne) || (!mit && !!p.status);
+      });
+      if (!aktiv) return;
+      var w = werte.find(function (r) { return r.ohne === ohne && r.ersatz === mit; });
+      var bezug = werte.find(function (r) { return !r.ohne && r.ersatz === mit; });
+      knoepfe.forEach(function (k) { k.setAttribute("aria-pressed", String(k.dataset.code === code)); });
+      liste.value = knoepfe.some(function (k) { return k.dataset.code === code; }) ? "" : code;
+      ausgabe[0].textContent = rho(w);
+      ausgabe[1].textContent = w.n + " / " + bezug.n;
+      block.querySelector("i").style.left = pos(bezug);
+      block.querySelector("b").style.left = pos(w);
+      var auswahl = code ? "Ohne " + w.stadt : "Alle Flughäfen";
+      var vergleich = code ? " Mit allen Flughäfen liegt ρ bei " + rho(bezug) + " (Strich)." : "";
+      var luecken = mit ? " Die " + w.luecken + " offenen Rauten sind angenommene Werte." : " Nur vollständige Meldungen zählen.";
+      satz.textContent = auswahl + " · " + w.n + " Strecken, ρ = " + rho(w) + "." + vergleich + luecken +
+        (w.rho > 0 ? " Das Vorzeichen entspricht der Erwartung. Ein positiver Wert allein belegt sie nicht." :
+        " Das Vorzeichen ist der erwarteten Richtung entgegengesetzt.");
+    }
+    function waehlen(neu) {
+      code = neu;
+      aktualisieren();
+      view.runAsync();
+    }
+    knoepfe.forEach(function (k) { k.addEventListener("click", function () { waehlen(k.dataset.code); }); });
+    liste.addEventListener("change", function () { waehlen(liste.value); });
+    ersatz.addEventListener("change", function () { waehlen(code); });
+    return function (zeigen) {
+      aktiv = zeigen;
+      block.hidden = !zeigen;
+      figur.classList.toggle("probe-aktiv", zeigen);
+      if (!zeigen) { code = ""; ersatz.checked = false; }
+      aktualisieren();
+    };
+  }
+
   // Grafik in Schritten (usermeta.schritte): Knöpfe über der Grafik setzen den Parameter "schritt",
   // darunter steht der Satz zum aktuellen Schritt.
-  function schritte(el, liste, view) {
+  function schritte(el, spec, view) {
+    var liste = spec.usermeta.schritte;
     var leiste = document.createElement("div");
     leiste.className = "schritt-leiste";
     leiste.setAttribute("role", "group");
@@ -70,19 +156,23 @@
     weiter.className = "schritt-weiter";
     weiter.addEventListener("click", function () { setze(aktuell < liste.length - 1 ? aktuell + 1 : 0); });
     leiste.appendChild(weiter);
+    var pruefen;
     function setze(i) {
       aktuell = i;
-      view.signal("schritt", i + 1).runAsync();
+      view.signal("schritt", i + 1);
       knoepfe.forEach(function (b, j) {
         b.classList.toggle("aktiv", j === i);
         b.classList.toggle("erledigt", j < i);
         b.setAttribute("aria-pressed", j === i ? "true" : "false");
       });
       if (liste[i].html) satz.innerHTML = liste[i].html; else satz.textContent = liste[i].text;
+      if (pruefen) pruefen(i === 3);
+      view.runAsync();
       weiter.textContent = i < liste.length - 1 ? "Weiter →" : "Von vorn ↺";
     }
     el.insertAdjacentElement("beforebegin", leiste);
     el.insertAdjacentElement("afterend", satz);
+    if (spec.usermeta.gegenprobe) pruefen = gegenprobe(el, spec, view, satz);
     setze(0);
   }
 
@@ -278,7 +368,7 @@
         return zeichnen(0).then(function () {
           if (spec.usermeta && spec.usermeta.tabelle) tabelle(el, spec.usermeta.tabelle);
           if (spec.usermeta && spec.usermeta.breitenlegende) breitenlegende(el, spec.usermeta.breitenlegende);   // steht dann direkt unter der Grafik, vor der Tabelle
-          if (spec.usermeta && spec.usermeta.schritte && view) schritte(el, spec.usermeta.schritte, view);   // Satz direkt unter der Grafik
+          if (spec.usermeta && spec.usermeta.schritte && view) schritte(el, spec, view);   // Satz direkt unter der Grafik
           if (view && spec.vconcat) szenarioText(el, spec, view);
           grossansicht(el);
           // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.

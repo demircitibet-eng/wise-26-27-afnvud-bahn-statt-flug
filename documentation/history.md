@@ -199,6 +199,12 @@
 - **Why:** Die Höhe blieb auf dem Anfangswert für fünf Strecken stehen. Bei 3:54 Stunden im Fahrplan 2024 waren nur sieben von 16 Balken sichtbar.
 - **Result:** Die SVG-Ausgabe wächst und schrumpft mit der Auswahl. Die Kontrolle umfasst die Grafikgrenzen, die Streckennamen und die Anteile bei allen 1.324 Einstellungen.
 
+## 18.12.2026 – Paket 5 – Gegenprobe nach Flughafen und fehlenden Meldungen
+
+- **What:** Im vierten Schritt des Streudiagramms lassen sich alle Verbindungen eines Flughafens gemeinsam ausschließen. Für fehlende Meldungen sind zwei Annahmen wählbar. Grafik, Tabelle und Rangkorrelation beziehen sich jeweils auf dieselben Strecken.
+- **Why:** Einzelne Flughäfen sind auf vielen Strecken vertreten. Die Gegenprobe zeigt, wie stark die Zusammensetzung der Stichprobe das Ergebnis beeinflusst.
+- **Result:** Abschnitt 14.2 berechnet 34 Kombinationen und gleicht die 16 Einzelausschlüsse der vollständigen Fälle sowie beide Hauptrechnungen mit Abschnitt 10 ab. Nur ohne Frankfurt wechselt das Vorzeichen bei beiden Behandlungen fehlender Meldungen. Die zusätzlichen Kombinationen sind explorativ.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

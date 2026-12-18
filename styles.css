@@ -201,3 +201,28 @@ body > figure.grafik.gross {
   .grafik.gross .vl-grafik.vega-embed:is([data-src*="streudiagramm"],[data-src*="angebot_nachfrage"]) { zoom: 1.2; }
   .grafik.gross .vl-grafik.vega-embed.kartengrafik > svg { max-height: min(74vh, 810px); }
 }
+
+
+/* Gegenprobe im Streudiagramm */
+.gegenprobe { padding: .65rem .85rem; margin-bottom: .65rem; background: var(--papier); color: var(--tinte); font-size: .94rem; }
+.gegenprobe[hidden], .grafik.probe-aktiv > .g-text, .g-tabelle tr[hidden] { display: none !important; }
+.probe-wahl { display: flex; flex-wrap: wrap; gap: .45rem; }
+.probe-wahl button, .probe-wahl select {
+  border: 1px solid #9bb9b9; border-radius: 4px; background: white; color: var(--petrol);
+  font: inherit; font-weight: 600; padding: .24rem .65rem; cursor: pointer;
+}
+.probe-wahl button:hover, .probe-wahl select:hover { border-color: var(--petrol); }
+.probe-wahl button[aria-pressed=true], .probe-wahl select:has(option:checked:not([value=""])) { background: var(--petrol); color: white; }
+.probe-wahl option { background: white; color: var(--tinte); }
+.gegenprobe :focus-visible { outline: 3px solid #ad5400; outline-offset: 3px; }
+.probe-luecken { display: inline-flex; gap: .5rem; align-items: center; margin: .45rem 0; cursor: pointer; }
+.probe-luecken input { accent-color: var(--petrol); width: 1rem; height: 1rem; margin: 0; }
+.probe-ergebnis { display: grid; grid-template-columns: auto minmax(6rem,1fr) auto; gap: 1.7rem; align-items: center; border-top: 1px solid var(--linie); padding-top: .35rem; font-variant-numeric: tabular-nums; }
+.probe-ergebnis strong { display: inline-block; margin-left: .5rem; font-size: 1.45em; min-width: 3em; line-height: 1.25; vertical-align: middle; }
+.probe-skala { display: flex; justify-content: space-between; flex-wrap: wrap; font-size: .82em; line-height: 1; color: var(--sekundaer); }
+.probe-skala > div { position: relative; flex-basis: 100%; margin: .45rem 0 .4rem; height: 4px; background: #b6cbcc; }
+.probe-skala > div::before, .probe-skala i, .probe-skala b { position: absolute; top: 50%; transform: translate(-50%, -50%); }
+.probe-skala > div::before { content: ""; left: 50%; width: 1px; height: 12px; background: var(--sekundaer); }
+.probe-skala i { width: 3px; height: 17px; background: var(--tinte); }
+.probe-skala b { width: 15px; height: 15px; border: 2px solid white; border-radius: 50%; background: var(--petrol); }
+.grafik.gross .gegenprobe { font-size: 1.03rem; }

@@ -62,14 +62,14 @@ Im Vergleich zählt **jede der 32 Strecken gleich**. Im Szenario zählt **jeder 
 ```{=html}
 <figure class="grafik" aria-labelledby="g1-titel">
 <p class="g-titel" id="g1-titel">Veränderung der Fluggäste je Strecke und Bahnfahrzeit</p>
-<p class="g-unter">„Weiter“ zeigt die 32 Strecken und anschließend die Gruppen. Vergleichen Sie im dritten Schritt die Verbindungen von Berlin nach Frankfurt und Köln. Je größer der Punkt, desto mehr Fluggäste hatte die Strecke 2019. Details erscheinen beim Überfahren.</p>
-<div class="vl-grafik" data-src="grafiken/streudiagramm.json"></div>
+<p class="g-unter">„Weiter“ führt durch die Grafik. Vergleichen Sie in Schritt 3 Berlin–Frankfurt und Berlin–Köln. Lassen Sie in Schritt 4 erst Frankfurt, dann München weg. Größere Kreise stehen für mehr Fluggäste im Jahr 2019.</p>
+<div class="vl-grafik" data-src="grafiken/streudiagramm.json?v=5"></div>
 <p class="g-text">Alle fünf Strecken mit höchstens 2:30 Stunden Bahnfahrt und vollständigen Meldungen führen nach Frankfurt oder München. Vier verloren bis zu einem Viertel ihrer Fluggäste. Auf München–Stuttgart stieg die Zahl um 9,4 %.</p>
-<figcaption>Jeder Punkt steht für eine der 32 Strecken. Auf der waagerechten Achse steht das aufgerundete Mittel der schnellsten Hin- und Rückfahrt. Die Linien in Schritt 3 markieren die Gruppenmediane. Die Grenzen bei 2:30 und 4:30 Stunden sowie −50 % dienen der Orientierung. Quellen: Eurostat (avia_par_de) und eigene Suche im DB-Fahrplan Juli 2024. Frankfurt–Friedrichshafen beruht teilweise auf einer Übertragung aus dem Fahrplan 2027.</figcaption>
+<figcaption>Jeder Kreis steht für eine Strecke mit vollständigen Meldungen. In Schritt 3 zeigen die Linien die Gruppenmediane. In Schritt 4 zählt jede Strecke für Spearmans ρ gleich. Ein positiver Wert entspricht der erwarteten Richtung. Die Gegenprobe ist explorativ. Die Grenzen bei 2:30 und 4:30 Stunden sowie −50 % dienen der Orientierung. Quellen: Eurostat (avia_par_de) und eigene Suche im DB-Fahrplan Juli 2024. Frankfurt–Friedrichshafen beruht teilweise auf einer Übertragung aus dem Fahrplan 2027.</figcaption>
 </figure>
 ```
 
-**Eine wichtige Lücke.** Die kürzeste Bahnverbindung der Auswahl, München–Nürnberg (1:00 h), fehlt im Diagramm. Für 2019 verzeichnet Eurostat 128.044 Fluggäste, für 2024 fehlt die Meldung. Bei angenommenem vollständigem Wegfall läge ihr Punkt links unten bei −100 %. Diese Annahme prüfe ich getrennt für alle sieben Lücken.
+**Eine wichtige Lücke.** Für München–Nürnberg (1:00 h), die kürzeste Bahnverbindung der Auswahl, meldete Eurostat 2019 noch 128.044 Fluggäste. Für 2024 fehlt die Meldung. Wenn Sie in der Gegenprobe den vollständigen Wegfall annehmen, erscheint links unten eine Raute bei −100 %. Ob tatsächlich niemand mehr flog, bleibt offen.
 
 ```{=html}
 <details class="pruefungen"><summary>Warum wäre eine positive Rangkorrelation zu erwarten?</summary>
@@ -83,7 +83,9 @@ Im Vergleich zählt **jede der 32 Strecken gleich**. Im Szenario zählt **jeder 
 
 **Die Erwartung wird nicht gestützt.** Die Rangkorrelation nach Spearman ist bei den 32 vollständigen Strecken negativ, während die Hypothese einen positiven Wert erwarten lässt. Sie beträgt ρ = −0,33 (95-%-Bootstrap-Intervall −0,61 bis +0,06). Setzt man die sieben fehlenden Werte für 2024 auf null, ergibt sich ρ = −0,20 für 39 Strecken. Für die erwartete Richtung müssten beide einseitigen p-Werte unter 0,05 liegen. Sie betragen 0,966 und 0,883. Auch für die Gegenrichtung liefern die beiden Hauptrechnungen keinen eindeutigen Beleg.
 
-**Welche Strecken sind vergleichbar?** Unter den 32 vollständigen Fällen führen alle sieben Strecken mit weniger als 3:10 Stunden Bahnfahrt nach Frankfurt oder München. In diesem Zeitbereich fehlt die Vergleichsgruppe ohne Drehkreuz. Ohne Frankfurt wechselt das Vorzeichen auf ρ = +0,22 (20 Strecken). Ohne München ergibt sich ρ = −0,62 (19 Strecken). Die Stärke und sogar die Richtung des Zusammenhangs hängen also davon ab, welche Flughäfen vertreten sind.
+**Welche Strecken sind vergleichbar?** Unter den 32 vollständigen Fällen führen alle sieben Strecken mit weniger als 3:10 Stunden Bahnfahrt nach Frankfurt oder München. In diesem Zeitbereich fehlt die Vergleichsgruppe ohne Drehkreuz.
+
+**Wie stabil ist das Ergebnis?** Ich lasse nacheinander jeden der 16 Flughäfen mit allen zugehörigen Strecken weg. Nur ohne Frankfurt wechselt das Vorzeichen (ρ = +0,22 bei 20 Strecken). Ohne München ist der Zusammenhang am stärksten negativ (ρ = −0,62 bei 19 Strecken). Auch bei angenommenem Wegfall aller fehlenden Verbindungen wechselt das Vorzeichen nur ohne Frankfurt. Die Auswahl der Strecken beeinflusst also das Ergebnis. Warum sich die Strecken unterscheiden, bleibt offen.
 
 ```{=html}
 <details class="pruefungen"><summary>Hauptrechnungen, Gegenproben und statistische Grenzen</summary>
@@ -194,7 +196,7 @@ Die französische Regelung von 2023 verlangte weniger als 2:30 Stunden je Richtu
 <figure class="grafik" aria-labelledby="g3-titel">
 <p class="g-titel" id="g3-titel">Anteil der Fluggäste 2024 auf Strecken, die ein Verbot treffen würde</p>
 <p class="g-unter">Wählen Sie „Nur Fahrzeit 2024“ und wechseln Sie von 3:53 auf 3:54 h. Welche Strecke kommt hinzu? Die Balken vergleichen alle Varianten. Kurve und Streckenliste zeigen die ausgewählte Variante.</p>
-<div class="vl-grafik" data-src="grafiken/szenario.json"></div>
+<div class="vl-grafik" data-src="grafiken/szenario.json?v=5"></div>
 <p class="g-text" data-szenario-text aria-live="polite" aria-atomic="true">Bei höchstens 2:30 Stunden entfallen im Fahrplan 2024 auf fünf Strecken 11,1 % des gemeldeten Verkehrs.</p>
 <figcaption>Die Schwelle schließt die angegebene Zeit ein. Der Regler arbeitet in Minutenschritten. Die Liste enthält nur Strecken mit gemeldeten Fluggästen 2024. Die gestrichelte Linie markiert 50 %. Bezugsgröße sind alle gemeldeten Inlandsfluggäste 2024. Quellen: Eurostat, Deutsche Bahn und gtfs.de/DELFI. Eigene Szenariorechnung.</figcaption>
 </figure>
@@ -248,5 +250,5 @@ Wozny, F. (2025). The impact of reduced railway travel time on air passenger num
 <script src="js/vega.min.js"></script>
 <script src="js/vega-lite.min.js"></script>
 <script src="js/vega-embed.min.js"></script>
-<script src="js/grafiken.js"></script>
+<script src="js/grafiken.js?v=5"></script>
 ```
