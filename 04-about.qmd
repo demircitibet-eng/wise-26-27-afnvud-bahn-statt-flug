@@ -36,12 +36,13 @@ title-block-banner: false
 <p>Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Datenwissenschaften</p>
 </div>
 <div><p class="rubrik">Bahn statt Flugzeug?</p>
-<p>Ich untersuche, ob die Fluggastzahlen von 2019 bis 2024 auf Strecken mit kurzer Bahnfahrzeit stärker zurückgingen. Dafür verbinde ich die Meldungen von Eurostat mit Fahrzeiten, die ich aus Zugfahrplänen berechnet habe.</p>
-<p>Ein zweiter Vergleich zeigt, wie viele der 2024 gemeldeten Fluggäste unter verschiedene Zeitgrenzen für ein mögliches Flugverbot fielen.</p>
+<p>Ich verbinde die Fluggastzahlen von Eurostat mit selbst berechneten Bahnfahrzeiten für 39 innerdeutsche Strecken.</p>
+<p>Für die <a href="03-data-exploration.html#bahnfahrzeit">32 Strecken mit vollständigen Meldungen</a> lässt sich kein stärkerer Rückgang der Fluggastzahlen bei kurzen Bahnfahrzeiten nachweisen.</p>
+<p>Das <a href="03-data-exploration.html#szenario">Szenario zum Flugverbot</a> zeigt, wie stark die Wahl der Bahnhöfe beeinflusst, welche Verbindungen unter die Regel fallen.</p>
 </div></div>
 <div class="projektlinks">
-<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb"><b>Analysenotebook</b><span>Berechnungen und Grafiken</span></a>
-<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug"><b>GitHub-Repository</b><span>Daten, Code und Quellen</span></a>
+<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb"><b>Analysenotebook</b><span>Auswertung ab Abschnitt 10, Grafiken ab Abschnitt 14</span></a>
+<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug"><b>GitHub-Repository</b><span>Daten, Quellen und Anleitung zum Nachrechnen</span></a>
 <a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/documentation/history.md"><b>Arbeitsprotokoll</b><span>Entscheidungen und Prüfungen</span></a>
 </div>
 ```

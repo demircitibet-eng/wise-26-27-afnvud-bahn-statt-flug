@@ -206,9 +206,10 @@
     regler.min = grenzen.min;
     regler.max = grenzen.max;
     regler.step = grenzen.step;
+    var start = 233, ende = start + 1;
     function setzen(s) { view.signal("schwelle", s).runAsync(); }
     regler.addEventListener("input", function () { setzen(+regler.value); });
-    var beispiele = [150, 233, 234, 240].map(function (s) {
+    var beispiele = [150, start, ende, 240].map(function (s) {
       var b = teil("button", kopf, uhr(s));
       b.type = "button";
       b.addEventListener("click", function () { setzen(s); });
@@ -230,16 +231,29 @@
       var spur = teil("span", zeile);
       spur.className = "anteil-spur";
       var balken = teil("span", spur);
+      var zuwachs = teil("span", spur);
+      zuwachs.className = "anteil-neu";
       var wert = teil("strong", zeile);
       var zahl = teil("span", zeile);
       var daten = new Map(kurve.filter(function (w) {
         return w.regel === regel;
       }).map(function (w) { return [w.s, w]; }));
-      return { radio: radio, zeile: zeile, balken: balken, wert: wert, zahl: zahl, daten: daten };
+      return { radio: radio, zeile: zeile, balken: balken, zuwachs: zuwachs, wert: wert, zahl: zahl, daten: daten };
     });
     var hinweis = teil("div", box);
     hinweis.className = "minuten-hinweis";
     hinweis.setAttribute("aria-live", "polite");
+    var vergleich = teil("div", box);
+    vergleich.className = "minuten-vergleich";
+    vergleich.setAttribute("aria-live", "polite");
+    vergleich.setAttribute("aria-atomic", "true");
+    var zahlen = teil("div", vergleich);
+    var von = teil("span", zahlen);
+    teil("span", zahlen, " → ");
+    var bis = teil("strong", zahlen);
+    var unterschied = teil("strong", vergleich);
+    var strecke = teil("span", vergleich);
+    var ganz = new Intl.NumberFormat("de-DE");
     function aktualisieren() {
       var s = +view.signal("schwelle");
       var regel = view.signal("regel");
@@ -251,7 +265,9 @@
         var w = z.daten.get(s);
         z.radio.checked = z.radio.value === regel;
         z.zeile.classList.toggle("gewaehlt", z.radio.checked);
-        z.balken.style.width = w.pct + "%";
+        var basis = s === ende ? z.daten.get(start).pct : w.pct;
+        z.balken.style.width = basis + "%";
+        z.zuwachs.style.width = (w.pct - basis) + "%";
         z.wert.textContent = prozent.format(w.pct) + " %";
         z.zahl.textContent = w.n === 1 ? "1 Strecke" : w.n + " Strecken";
       });
@@ -265,6 +281,21 @@
         " (+" + prozent.format(aktiv.pct - vorher.pct) + " Prozentpunkte)" : "";
       hinweis.textContent = sprung || (aktiv.n === 0 ? "Bei dieser Grenze ist keine Strecke mit gemeldeten Fluggästen erfasst." :
         "Die gestrichelte Linie markiert 50 % aller gemeldeten Inlandsfluggäste 2024.");
+      // Vorher und Nachher bleiben direkt vergleichbar, auch ohne Animation.
+      box.classList.toggle("mit-sprung", s === ende);
+      vergleich.hidden = s !== ende;
+      hinweis.hidden = s === ende;
+      if (s === ende) {
+        von.textContent = uhr(start) + " · " + prozent.format(vorher.pct) + " %";
+        bis.textContent = uhr(ende) + " · " + prozent.format(aktiv.pct) + " %";
+        unterschied.textContent = neu.length ? "+" + prozent.format(aktiv.pct - vorher.pct) + " Prozentpunkte" : "Unverändert";
+        strecke.textContent = neu.length ? neu.map(function (r) {
+          return r.strecke + " · " + ganz.format(r.pax24) + " Fluggäste";
+        }).join(", ") : "Keine weitere Strecke erfüllt die Bedingungen.";
+      } else if (s === start) {
+        hinweis.textContent = auswahl.labels[i] + " · " + prozent.format(aktiv.pct) +
+          " % bei 3:53 h. Was ändert sich bei 3:54 h?";
+      }
       text.textContent = auswahl.labels[i] + " · Bei " + uhr(s) + " entfallen " +
         prozent.format(aktiv.pct) + " % der gemeldeten Inlandsfluggäste 2024 auf " +
         (aktiv.n === 1 ? "eine Strecke." : aktiv.n + " Strecken.");
@@ -279,6 +310,7 @@
 
   // Die vorhandene Grafik bleibt im Dokument. So bleiben die Auswahl, die
   // aktuelle Stufe und die Vega-Tooltips beim Vergrößern erhalten.
+  var ursprung;
   function grossansicht(el) {
     var figur = el.closest("figure.grafik");
     if (!figur || !("inert" in HTMLElement.prototype)) return;
@@ -287,7 +319,34 @@
     knopf.className = "g-zoom";
     knopf.textContent = "Großansicht";
     knopf.setAttribute("aria-expanded", "false");
-    figur.prepend(knopf);
+    var galerie = reihenfolge;
+    var nr = galerie.indexOf(figur);
+    if (nr >= 0 && galerie.length > 1) {
+      var leiste = document.createElement("div");
+      leiste.className = "grafik-wechsel";
+      leiste.setAttribute("role", "group");
+      leiste.setAttribute("aria-label", "Grafik wechseln");
+      galerie.forEach(function (zielFigur, i) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = (i + 1) + " · " + zielFigur.dataset.kurz;
+        if (i === nr) b.setAttribute("aria-current", "true");
+        b.addEventListener("click", function () {
+          if (i === nr) { figur.scrollTop = 0; return; }
+          var zielKnopf = zielFigur.querySelector(".g-zoom");
+          if (!zielKnopf) return;
+          schliessen(true);
+          zielKnopf.click();
+          var neu = zielFigur.querySelector(".grafik-wechsel [aria-current]");
+          if (neu) neu.focus({ preventScroll: true });
+        });
+        leiste.appendChild(b);
+      });
+      leiste.appendChild(knopf);
+      figur.prepend(leiste);
+    } else {
+      figur.prepend(knopf);
+    }
     var ruhe = [];
     var platz, x, y;
 
@@ -295,7 +354,7 @@
       if (e.key === "Escape" && !e.defaultPrevented) schliessen();
     }
 
-    function schliessen() {
+    function schliessen(wechsel) {
       if (!platz) return;
       document.removeEventListener("keydown", taste);
       figur.classList.remove("gross");
@@ -306,13 +365,17 @@
       ruhe = [];
       knopf.textContent = "Großansicht";
       knopf.setAttribute("aria-expanded", "false");
-      knopf.focus({ preventScroll: true });
+      if (!wechsel) {
+        (ursprung || knopf).focus({ preventScroll: true });
+        ursprung = null;
+      }
       window.scrollTo({ left: x, top: y, behavior: "instant" });
       window.dispatchEvent(new Event("resize"));
     }
 
     knopf.addEventListener("click", function () {
       if (platz) { schliessen(); return; }
+      if (!ursprung) ursprung = knopf;
       x = window.scrollX;
       y = window.scrollY;
       platz = document.createElement("div");
@@ -328,6 +391,9 @@
       document.documentElement.classList.add("grafik-offen");
       figur.classList.add("gross");
       figur.scrollTop = 0;
+      if (leiste) galerie.forEach(function (g, i) {
+        leiste.children[i].disabled = !g.querySelector(".g-zoom");
+      });
       knopf.textContent = "Schließen · Esc";
       knopf.setAttribute("aria-expanded", "true");
       knopf.focus({ preventScroll: true });
@@ -338,6 +404,7 @@
 
   // Beim direkten Aufruf eines Abschnitts setzt der Browser die Position
   // bereits vor dem Zeichnen der Grafiken. Nur Grafiken davor verschieben das Ziel.
+  var reihenfolge = Array.from(document.querySelectorAll("main figure[data-kurz]"));
   var hash = window.location.hash;
   var ziel = document.getElementById(hash.slice(1));
   var davor = [];
@@ -371,6 +438,9 @@
           if (spec.usermeta && spec.usermeta.schritte && view) schritte(el, spec, view);   // Satz direkt unter der Grafik
           if (view && spec.vconcat) szenarioText(el, spec, view);
           grossansicht(el);
+          var offen = document.querySelector(".gross .grafik-wechsel");
+          var stelle = reihenfolge.indexOf(el.closest("figure"));
+          if (offen && stelle >= 0) offen.children[stelle].disabled = false;
           // Breite neu messen: Erscheint nach dem Zeichnen die Bildlaufleiste der Seite, wird der Platz schmaler.
           // Grafiken mit "container"-Breite passen sich beim Ereignis "resize" an (sonst Scrollbalken unter der Grafik).
           setTimeout(function () { window.dispatchEvent(new Event("resize")); }, 250);

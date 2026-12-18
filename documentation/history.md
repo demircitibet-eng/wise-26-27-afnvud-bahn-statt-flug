@@ -205,6 +205,12 @@
 - **Why:** Einzelne Flughäfen sind auf vielen Strecken vertreten. Die Gegenprobe zeigt, wie stark die Zusammensetzung der Stichprobe das Ergebnis beeinflusst.
 - **Result:** Abschnitt 14.2 berechnet 34 Kombinationen und gleicht die 16 Einzelausschlüsse der vollständigen Fälle sowie beide Hauptrechnungen mit Abschnitt 10 ab. Nur ohne Frankfurt wechselt das Vorzeichen bei beiden Behandlungen fehlender Meldungen. Die zusätzlichen Kombinationen sind explorativ.
 
+## 18.12.2026 – Paket 6 – Von der Datenauswahl zum Ergebnis
+
+- **What:** Die Datenseite verknüpft die 32 Strecken des Vergleichs und die 27 der Zeitreihe mit den jeweiligen Grafiken. In der Datenexploration lassen sich die vier Großansichten direkt wechseln. Schritt 3 zeigt, ab wann Strecken ohne Frankfurt oder München vertreten sind. Die Szenariografik vergleicht 3:53 und 3:54 Stunden. Das Fazit trennt Bahnfahrzeit, Zeitgrenze und Bahnhofswahl.
+- **Why:** Die Fallzahlen beantworten unterschiedliche Fragen. In der Präsentation sollen sich die Beispiele und ihre Grenzen direkt gegenüberstellen lassen. Die Einleitung bleibt bei Anlass, Frage und Vorgehen.
+- **Result:** Die inhaltlichen Ergebnisse bleiben gleich. Die 80 Codezellen liefen mit den bereits lokal vorliegenden Fahrplandaten durch. Die erzeugten CSV- und Grafikdateien stimmen mit dem Arbeitsstand überein. Alle 34 Gegenproben und die 1.324 Einstellungen des Szenarios wurden rechnerisch geprüft.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

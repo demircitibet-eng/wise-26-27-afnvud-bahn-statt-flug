@@ -187,3 +187,90 @@ details.pruefungen p { font-size: .9rem; color: #5f6b76; }
 .dw-ziel p { margin: 0; }
 .dw-ziel a { color: #fff; text-decoration: underline; }
 .datenweg > .g-titel { font-weight: 700; font-size: 1.12rem; color: #243447; margin: 0 0 .8rem; }
+
+/* Vergleich der Zeitgrenzen im Szenario. Die Mitte bezeichnet immer 50 %. */
+.szenario-wahl .anteil-spur { display: flex; position: relative; }
+.szenario-wahl .anteil-spur::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -.17rem;
+  bottom: -.17rem;
+  width: 1px;
+  background: #16384c;
+  box-shadow: 0 0 0 1px #fff;
+}
+.szenario-wahl .anteil-spur .anteil-neu {
+  background: repeating-linear-gradient(120deg, #16384c 0 3px, #92c7c7 3px 6px);
+  transform-origin: left;
+}
+.minuten-vergleich:not([hidden]) {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .22rem 1.15rem;
+  padding: .55rem .75rem;
+  border-left: 3px solid #086969;
+  background: #eff6f5;
+  line-height: 1.4;
+}
+.minuten-vergleich > div { font-size: 1.09em; white-space: nowrap; }
+.minuten-vergleich > strong { color: #075d5d; }
+.minuten-vergleich > span { flex-basis: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .szenario-wahl.mit-sprung .anteil-spur .anteil-neu { transition: width .45s ease-out; }
+}
+
+/* Direkter Wechsel zwischen den vier Abbildungen in der Großansicht. */
+.grafik:not(.gross) .grafik-wechsel { display: contents; }
+.grafik:not(.gross) .grafik-wechsel button:not(.g-zoom) { display: none; }
+.grafik.gross .grafik-wechsel {
+  display: flex;
+  gap: .35rem;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: -1.2rem;
+  background: white;
+  z-index: 4;
+  margin: -1.2rem 0 .75rem;
+  padding: .65rem 0;
+  border-bottom: 1px solid #cedcde;
+}
+.grafik.gross .grafik-wechsel .g-zoom { margin: 0 0 0 auto; position: static; }
+.grafik-wechsel button:not(.g-zoom) {
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  color: #355361;
+  border: none;
+  padding: .32rem .75rem;
+  border-radius: 4px;
+}
+.grafik-wechsel button:not(.g-zoom):hover { background: #eff6f5; }
+.grafik-wechsel button[aria-current]:not(.g-zoom) { background: #086969; color: white; }
+.grafik-wechsel button:focus-visible { outline: 3px solid #ad5400; outline-offset: 2px; }
+.grafik-wechsel button:disabled { opacity: .5; }
+main .grafik[id], main .datenweg[id], main .grenzen[id] { scroll-margin-top: 5.25rem; }
+main .lesewege {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.4rem;
+  align-items: baseline;
+  padding: .6rem 0;
+  margin: .75rem 0;
+  font-size: .94rem;
+}
+main .lesewege a, main .steckbrief a { color: #086969; font-weight: 600; }
+main .lesewege a:hover, main .steckbrief a:hover { color: #162f42; }
+main .dw-ziel .dw-wege { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; text-align: left; }
+.dw-wege a { padding: .3rem .6rem; text-decoration: none; }
+.dw-wege a + a { border-left: 1px solid #8197a3; padding-left: 1.35rem; }
+.dw-wege a strong { display: block; color: white; font-size: 1.08rem; margin-bottom: .15rem; }
+.dw-wege a span { color: #e2edf2; font-size: .92rem; }
+.dw-wege a:hover strong { text-decoration: underline; }
+main .dw-ziel .dw-wege a { text-decoration: none; }
+main .dw-ziel .dw-wege a:focus-visible { outline-color: #ffce75; }
+main .fazit-zeile { display: grid; grid-template-columns: minmax(9rem, 1fr) 3fr; align-items: baseline; gap: 1.2rem; padding: 1rem 0; border-top: 1px solid #cedcde; }
+main .fazit-zeile strong { color: #086969; font-size: 1.06rem; }
+main .fazit-zeile p { margin: 0; max-width: 67ch; }
