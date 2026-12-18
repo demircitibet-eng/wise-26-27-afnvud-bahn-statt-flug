@@ -94,7 +94,7 @@ Aus den planmäßigen Ankunfts- und Abfahrtszeiten einzelner Züge berechne ich 
 
 ## Fahrplan 2027 als Vergleich {#fahrplan-2027}
 
-Für den Fahrplan 2027 nutze ich die Zugverbindungen vom 15. bis 17. Dezember 2026 (DELFI e. V. / gtfs.de). Diese Daten enthalten zusätzliche Regionalzüge und Flughafenbahnhöfe. Damit lassen sich die berechneten Zeiten auf Plausibilität prüfen und zwei Szenarien mit demselben Fahrplan vergleichen.
+Für den Fahrplan 2027 nutze ich die Zugverbindungen vom 15. bis 17. Dezember 2026 (DELFI e. V. / gtfs.de). Diese Daten enthalten zusätzliche Regionalzüge und Flughafenbahnhöfe. Damit lassen sich die berechneten Zeiten auf Plausibilität prüfen und drei Szenarien mit demselben Fahrplan vergleichen.
 
 **Plausibilitätsprüfung.** Drei Zeiten der eigenen Suche im Fahrplan 2027 im Vergleich mit Angaben der Deutschen Bahn
 
@@ -108,7 +108,7 @@ Die Angaben stammen aus Presseinformationen der Deutschen Bahn zu den Fahrpläne
 
 Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 Strecken liegen sie mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Bei der sechsten, Bremen–Frankfurt, war die Bahn 2024 sogar 22 Minuten schneller als 2027. Dort wurde die Rechnung Zug für Zug nachgeprüft: An allen drei Tagen fuhren 2024 dieselben Züge wie im Beispiel oben.
 
-**Für das Szenario.** Im Datensatz von 2024 fehlen unter anderem die Flughafenbahnhöfe Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb vergleiche ich im Fahrplan 2027 zunächst die schnellsten Stadtverbindungen und prüfe dann zusätzliche Anforderungen an Bahnhof, Direktzüge und Aufenthalt. So lassen sich die Folgen der zusätzlichen Bedingungen getrennt vom Wechsel der Fahrplangrundlage ablesen. Die Fluggastzahlen stammen immer aus 2024. [Zum Szenario](03-data-exploration.qmd#szenario)
+**Für das Szenario.** Im Datensatz von 2024 fehlen unter anderem die Flughafenbahnhöfe Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb vergleiche ich im Fahrplan 2027 zunächst die schnellsten Stadtverbindungen und prüfe dann die Anforderungen an Direktzüge und Aufenthaltsdauer. Zum Schluss ändere ich nur die Bahnhofswahl. So lässt sich ablesen, wie stark das Ergebnis vom gewählten Bahnhof abhängt. Die Fluggastzahlen stammen immer aus 2024. [Zum Szenario](03-data-exploration.qmd#szenario)
 
 ## Größen in der Auswertung
 

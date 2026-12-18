@@ -8,6 +8,13 @@ Projekt im Kurs „Aktuelle Forschungsthemen Nachhaltige Verkehrssysteme und Dat
 
 **Website:** https://demircitibet-eng.github.io/wise-26-27-afnvud-bahn-statt-flug/ (wird bei jedem Push auf `main` automatisch neu erstellt, siehe `.github/workflows/publish.yml`).
 
+## Ergebnisse nachrechnen
+
+In einer Python-Umgebung aus dem Projektordner mit `python -m pip install -r requirements.txt` die verwendeten Paketversionen installieren. Für [current.ipynb](ipynb-collection/current.ipynb) diese Umgebung als Jupyter-Kernel wählen. Das Arbeitsverzeichnis des Kernels ist `ipynb-collection/`.
+
+- **Grafiken aus den vorliegenden Tabellen erstellen.** Die Abschnitte 13 und 14 in dieser Reihenfolge ausführen. Sie lesen die mitgelieferten CSV-Dateien und den Kartenumriss. Das erzeugt die beiden Tabellen zu Angebot und Erholung sowie die fünf Grafiken für die Website.
+- **Gesamte Auswertung wiederholen.** Alle Zellen von Anfang an ausführen. Abschnitt 9 lädt beim ersten Mal den [Fahrplan für Juli 2024](https://huggingface.co/datasets/piebro/deutsche-bahn-data/resolve/main/monthly_processed_data/data-2024-07.parquet) herunter (rund 62 MB). Eine vorhandene Datei unter `data/db_soll_2024/data-2024-07.parquet` wird wiederverwendet. Die Prüfsumme steht in [bahnfahrzeiten_2024_info.md](data/bahnfahrzeiten_2024_info.md).
+
 ## Übersicht der einzelnen Dateien 
 
 1. Archiv (archive.ipynb)

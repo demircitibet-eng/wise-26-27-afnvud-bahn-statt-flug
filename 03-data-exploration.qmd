@@ -41,7 +41,7 @@ title-block-banner: false
 </div>
 <div class="zaehlung"><p class="rubrik">Szenario · bis 2:30 h</p>
 <strong>11,1 %</strong>
-<p>der Inlandsfluggäste 2024 entfielen auf fünf Strecken. Mit Zusatzbedingungen sind es drei Strecken und 6,2 %.</p>
+<p>der Inlandsfluggäste 2024 entfielen auf fünf Strecken. Bei der Variante mit Flughafenbahnhöfen sind es drei Strecken und 6,2 %.</p>
 <a href="#szenario">Zum Szenario <span aria-hidden="true">↓</span></a></div>
 </div>
 ```
@@ -62,10 +62,10 @@ Im Vergleich zählt **jede der 32 Strecken gleich**. Im Szenario zählt **jeder 
 ```{=html}
 <figure class="grafik" aria-labelledby="g1-titel">
 <p class="g-titel" id="g1-titel">Veränderung der Fluggäste je Strecke und Bahnfahrzeit</p>
-<p class="g-unter">„Weiter“ zeigt die 32 Strecken und anschließend die Gruppen. Je größer der Punkt, desto mehr Fluggäste hatte die Strecke 2019. Details erscheinen beim Überfahren.</p>
+<p class="g-unter">„Weiter“ zeigt die 32 Strecken und anschließend die Gruppen. Vergleichen Sie im dritten Schritt die Verbindungen von Berlin nach Frankfurt und Köln. Je größer der Punkt, desto mehr Fluggäste hatte die Strecke 2019. Details erscheinen beim Überfahren.</p>
 <div class="vl-grafik" data-src="grafiken/streudiagramm.json"></div>
 <p class="g-text">Alle fünf Strecken mit höchstens 2:30 Stunden Bahnfahrt und vollständigen Meldungen führen nach Frankfurt oder München. Vier verloren bis zu einem Viertel ihrer Fluggäste. Auf München–Stuttgart stieg die Zahl um 9,4 %.</p>
-<figcaption>Jeder Punkt steht für eine der 32 Strecken. Auf der waagerechten Achse steht das aufgerundete Mittel der schnellsten Hin- und Rückfahrt. Die Linien in Schritt 3 markieren die Gruppenmediane. Die Grenzen bei 2,5 und 4,5 Stunden sowie −50 % dienen der Orientierung. Quellen: Eurostat (avia_par_de) und eigene Suche im DB-Fahrplan Juli 2024. Frankfurt–Friedrichshafen beruht teilweise auf einer Übertragung aus dem Fahrplan 2027.</figcaption>
+<figcaption>Jeder Punkt steht für eine der 32 Strecken. Auf der waagerechten Achse steht das aufgerundete Mittel der schnellsten Hin- und Rückfahrt. Die Linien in Schritt 3 markieren die Gruppenmediane. Die Grenzen bei 2:30 und 4:30 Stunden sowie −50 % dienen der Orientierung. Quellen: Eurostat (avia_par_de) und eigene Suche im DB-Fahrplan Juli 2024. Frankfurt–Friedrichshafen beruht teilweise auf einer Übertragung aus dem Fahrplan 2027.</figcaption>
 </figure>
 ```
 
@@ -81,7 +81,7 @@ Im Vergleich zählt **jede der 32 Strecken gleich**. Im Szenario zählt **jeder 
 </details>
 ```
 
-**Die Erwartung wird nicht gestützt.** Für die 32 vollständigen Strecken beträgt ρ = −0,33 (95-%-Bootstrap-Intervall −0,61 bis +0,06). Setzt man die sieben fehlenden Werte für 2024 auf null, ergibt sich ρ = −0,20 für 39 Strecken. Für die erwartete Richtung müssten beide einseitigen p-Werte unter 0,05 liegen. Sie betragen 0,966 und 0,883. Auch für die Gegenrichtung liefern die beiden Hauptrechnungen keinen eindeutigen Beleg.
+**Die Erwartung wird nicht gestützt.** Die Rangkorrelation nach Spearman ist bei den 32 vollständigen Strecken negativ, während die Hypothese einen positiven Wert erwarten lässt. Sie beträgt ρ = −0,33 (95-%-Bootstrap-Intervall −0,61 bis +0,06). Setzt man die sieben fehlenden Werte für 2024 auf null, ergibt sich ρ = −0,20 für 39 Strecken. Für die erwartete Richtung müssten beide einseitigen p-Werte unter 0,05 liegen. Sie betragen 0,966 und 0,883. Auch für die Gegenrichtung liefern die beiden Hauptrechnungen keinen eindeutigen Beleg.
 
 **Welche Strecken sind vergleichbar?** Unter den 32 vollständigen Fällen führen alle sieben Strecken mit weniger als 3:10 Stunden Bahnfahrt nach Frankfurt oder München. In diesem Zeitbereich fehlt die Vergleichsgruppe ohne Drehkreuz. Ohne Frankfurt wechselt das Vorzeichen auf ρ = +0,22 (20 Strecken). Ohne München ergibt sich ρ = −0,62 (19 Strecken). Die Stärke und sogar die Richtung des Zusammenhangs hängen also davon ab, welche Flughäfen vertreten sind.
 
@@ -155,17 +155,18 @@ Die Auslastung stieg in der ersten Gruppe von 70,6 auf 75,5 % und sank in der zw
 
 **Was wird gezählt?** Das Szenario zeigt, welche Strecken unter ein mögliches Flugverbot fallen würden. Wie viele Fluggäste zur Bahn wechseln oder wie viel CO₂ dadurch eingespart würde, bleibt offen. Für jede Zeitgrenze addiere ich die Fluggastzahlen der erfassten Strecken. Der Nenner bleibt gleich, nämlich 11.782.176 gemeldete Inlandsfluggäste im Jahr 2024. Für die 39 ausgewählten Strecken liegen Bahnfahrzeiten vor. Der übrige Verkehr (0,2 %) geht nur in den Nenner ein.
 
-**Was ändert sich durch den Fahrplan, was durch die Regel?** In den ersten beiden Varianten zählt die Bahnfahrzeit zwischen den Stadtbahnhöfen, auch mit Umstieg. Ich vergleiche die [Fahrplandaten 2024 und 2027](02-data-analysis.qmd#fahrplan-2027). Erst danach kommen beim gleichen Fahrplan 2027 zusätzliche Bedingungen hinzu.
+**Welche Rolle spielt der Bahnhof?** Ich vergleiche zuerst die schnellsten Verbindungen zwischen Stadtbahnhöfen in den [Fahrplänen 2024 und 2027](02-data-analysis.qmd#fahrplan-2027). Dabei sind Umstiege erlaubt. Dann prüfe ich im Fahrplan 2027 zwei Varianten mit denselben Zusatzbedingungen. Nur die Bahnhofswahl unterscheidet sie.
 
 | Variante | Bis 2:30 h | Bis 4:00 h |
 |:--|--:|--:|
 | Nur Fahrzeit 2024 | 11,1 % | 56,1 % |
 | Nur Fahrzeit 2027 | 11,1 % | 54,0 % |
-| Zusatzbedingungen 2027 | 6,2 % | 18,1 % |
+| 2027 mit Zusatzbedingungen an Stadtbahnhöfen | 11,1 % | 39,2 % |
+| 2027 mit Zusatzbedingungen und Flughafenbahnhöfen, wo verfügbar | 6,2 % | 18,1 % |
 
-Bei vier Stunden sinkt der erfasste Anteil beim Wechsel der Fahrplangrundlage um 2,1 Prozentpunkte. Mit den zusätzlichen Bedingungen sind es nochmals 35,9 Prozentpunkte weniger.
+**Zusatzbedingungen.** An jedem der drei Untersuchungstage müssen je Richtung mindestens zwei Direktzüge innerhalb der Zeitgrenze fahren. An beiden Zielen müssen mehr als acht Stunden Aufenthalt möglich sein. In der letzten Variante verwende ich den Flughafenbahnhof, wo im untersuchten Fahrplan Fernzüge am Flughafen halten. Diese Variante orientiert sich am französischen Vorbild.
 
-**Vereinfachtes Szenario nach französischem Vorbild.** Für beide Richtungen müssen an jedem der drei Untersuchungstage mindestens zwei Direktzüge innerhalb der Zeitgrenze fahren. An beiden Zielen müssen mehr als acht Stunden Aufenthalt möglich sein. Wo im untersuchten Fahrplan Fernzüge am Flughafen halten, verwende ich dessen Bahnhof.
+**Bei vier Stunden macht die Bahnhofswahl 21,1 Prozentpunkte aus.** Von zehn Strecken mit gemeldeten Fluggästen bleiben fünf in beiden Varianten erfasst. Fünf fallen beim Wechsel zum Flughafenbahnhof heraus, darunter Berlin–München. Frankfurt–Münster kommt neu hinzu. Damit sind es sechs Strecken.
 
 ```{=html}
 <details class="pruefungen"><summary>Wie unterscheidet sich das Modell vom französischen Vorbild?</summary>
@@ -182,8 +183,8 @@ Die französische Regelung von 2023 verlangte weniger als 2:30 Stunden je Richtu
 <p class="g-titel" id="g3a-titel">Betroffene Fluggäste 2024 bei einer Grenze von 2,5 Stunden Bahnfahrt</p>
 <p class="g-unter">100 Kästchen stehen für alle Fluggäste 2024 auf innerdeutschen Strecken; ein Kästchen ist etwa 1 %.</p>
 <div class="vl-grafik" data-src="grafiken/punktraster.json"></div>
-<p class="g-text">Bei 2:30 Stunden bleiben mit den Zusatzbedingungen drei der fünf Verbindungen übrig. Düsseldorf–Frankfurt und Frankfurt–Hannover haben an den gewählten Bahnhöfen zu wenige passende Direktzüge.</p>
-<figcaption>Gerundete Anteile am gemeldeten Inlandsverkehr 2024. Beide Fahrpläne erfassen bei 2:30 Stunden allein nach Fahrzeit dieselben fünf Strecken mit Verkehr. Die Zusatzbedingungen gelten hier für den Fahrplan 2027. Quellen: Eurostat, DB-Soll-Daten und gtfs.de/DELFI. Eigene Berechnung.</figcaption>
+<p class="g-text">Bei 2:30 Stunden erfüllen an den Stadtbahnhöfen alle fünf Verbindungen die Zusatzbedingungen. Mit den Flughafenbahnhöfen bleiben drei übrig. Düsseldorf–Frankfurt und Frankfurt–Hannover haben an den gewählten Bahnhöfen zu wenige passende Direktzüge.</p>
+<figcaption>Gerundete Anteile am gemeldeten Inlandsverkehr 2024. Beide Fahrpläne erfassen bei 2:30 Stunden allein nach Fahrzeit dieselben fünf Strecken mit Verkehr. Die dunklen Kästchen zeigen die Variante mit Flughafenbahnhöfen im Fahrplan 2027. Quellen: Eurostat, DB-Soll-Daten und gtfs.de/DELFI. Eigene Berechnung.</figcaption>
 </figure>
 ```
 
@@ -192,10 +193,10 @@ Die französische Regelung von 2023 verlangte weniger als 2:30 Stunden je Richtu
 ```{=html}
 <figure class="grafik" aria-labelledby="g3-titel">
 <p class="g-titel" id="g3-titel">Anteil der Fluggäste 2024 auf Strecken, die ein Verbot treffen würde</p>
-<p class="g-unter">Wählen Sie eine Variante und verschieben Sie die Zeitgrenze. Die Liste zeigt nur Strecken mit gemeldeten Fluggästen im Jahr 2024.</p>
+<p class="g-unter">Wählen Sie „Nur Fahrzeit 2024“ und wechseln Sie von 3:53 auf 3:54 h. Welche Strecke kommt hinzu? Die Balken vergleichen alle Varianten. Kurve und Streckenliste zeigen die ausgewählte Variante.</p>
 <div class="vl-grafik" data-src="grafiken/szenario.json"></div>
 <p class="g-text" data-szenario-text aria-live="polite" aria-atomic="true">Bei höchstens 2:30 Stunden entfallen im Fahrplan 2024 auf fünf Strecken 11,1 % des gemeldeten Verkehrs.</p>
-<figcaption>Die Schwelle schließt die angegebene Zeit ein. Der Regler arbeitet in Fünf-Minuten-Schritten. Die genauen Schwellenwerte stammen aus den einzelnen Streckenzeiten. Bezugsgröße sind alle gemeldeten Inlandsfluggäste 2024. Quellen: Eurostat, Deutsche Bahn und gtfs.de/DELFI. Eigene Szenariorechnung.</figcaption>
+<figcaption>Die Schwelle schließt die angegebene Zeit ein. Der Regler arbeitet in Minutenschritten. Die Liste enthält nur Strecken mit gemeldeten Fluggästen 2024. Die gestrichelte Linie markiert 50 %. Bezugsgröße sind alle gemeldeten Inlandsfluggäste 2024. Quellen: Eurostat, Deutsche Bahn und gtfs.de/DELFI. Eigene Szenariorechnung.</figcaption>
 </figure>
 ```
 
@@ -206,7 +207,7 @@ Oesingmann und Ennen (2025) untersuchen, wie sich der Flugverkehr zwischen 2002 
 ## Was heißt das?
 
 - **Die Zeitgrenze kann einzelne große Verbindungen einschließen.** Im Fahrplan 2024 steigt der erfasste Anteil von 44,1 % bei 3:53 Stunden auf 54,0 % bei 3:54 Stunden. Dann kommt Berlin–Frankfurt mit 1.166.945 Fluggästen hinzu. Der Sprung folgt aus der gewählten Grenze und dem aufgerundeten Fahrzeitmittel.
-- **Die Bedingungen entscheiden mit.** Nach reiner Fahrzeit wird die Hälfte in beiden Fahrplänen bei 3:54 Stunden überschritten. Mit den Zusatzbedingungen werden selbst bei 6:30 Stunden nur 21,2 % erreicht.
+- **Die Bedingungen entscheiden mit.** Nach reiner Fahrzeit wird die Hälfte in beiden Fahrplänen bei 3:54 Stunden überschritten. Mit den Zusatzbedingungen an Stadtbahnhöfen liegt die Schwelle im Fahrplan 2027 bei 4:16 Stunden. Mit Flughafenbahnhöfen werden selbst bei 6:30 Stunden nur 21,2 % erreicht.
 - **Die Anbindung der Drehkreuze verdient eine eigene Untersuchung.** Der Anteil der Fluggäste auf Strecken mit Frankfurt oder München stieg von 68,4 % auf 87,8 %. Für eine Verkehrsentscheidung wäre wichtig, wie viele Menschen dort weiterfliegen und welche Bahnverbindungen ihre gesamte Reise abdecken.
 
 ## Ausblick auf ein Verhaltensmodell

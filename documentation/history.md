@@ -187,6 +187,12 @@
 - **Why:** Beim Wechsel von der Datenseite zu „Zum Szenario“ verschoben zwei nachgeladene Diagramme das Ziel um etwa eine Bildschirmhöhe. Im sichtbaren Bereich stand noch „Sitzplätze und Nachfrage“.
 - **Result:** Die Korrektur berücksichtigt den Abstand der Überschrift zur Navigation. Sobald jemand selbst scrollt oder die Seite bedient, entfällt der automatische Sprung. Beim Neuladen und beim Zurückblättern bleibt die Position dem Browser überlassen.
 
+## 18.12.2026 – Paket 4 – Wie stark verändert die Bahnhofswahl das Szenario?
+
+- **What:** Vier Varianten lassen sich bei gleicher Zeitgrenze vergleichen. Die Kurve und die Liste der Strecken reagieren minutengenau. Das Streudiagramm zeigt zwei Beispiele ab Berlin und bezeichnet die Gruppierung als Streckentyp. Die Karte hat größere Ortsnamen.
+- **Why:** Ein Regler in Fünf-Minuten-Schritten übersprang den Wechsel von 3:53 auf 3:54 Stunden. Bei den Zusatzbedingungen war der Einfluss der Bahnhofswahl bisher nur im Notebook erkennbar.
+- **Result:** Für jede Grenze von 60 bis 390 Minuten nutzt Abschnitt 14 die Streckenwerte aus Abschnitt 11. Die Werte am bisherigen Fünf-Minuten-Raster werden mit der CSV-Datei abgeglichen. Bei vier Stunden und gleichen Zusatzbedingungen im Fahrplan 2027 entfallen je nach Bahnhofswahl 39,2 % oder 18,1 % der gemeldeten Inlandsfluggäste 2024 auf die erfassten Strecken.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

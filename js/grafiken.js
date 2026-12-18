@@ -86,35 +86,105 @@
     setze(0);
   }
 
-  // Text und Kurve verwenden dieselben Werte. Die beiden Vergleichswerte bleiben
-  // auch dann ablesbar, wenn gerade nur eine der drei Varianten gezeichnet wird.
+  // Der Regler, die Vergleichsbalken und die Kurve verwenden dieselben Minutenwerte.
   function szenarioText(el, spec, view) {
     var figur = el.closest("figure");
     var text = figur && figur.querySelector("[data-szenario-text]");
     if (!text || !spec.vconcat) return;
     var kurve = spec.vconcat[0].data.values;
+    var strecken = spec.vconcat[1].data.values;
     var auswahl = spec.params.find(function (p) { return p.name === "regel"; }).bind;
+    var grenzen = spec.params.find(function (p) { return p.name === "schwelle"; }).bind;
     var prozent = new Intl.NumberFormat("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-
-    function aktualisieren() {
-      var regel = view.signal("regel");
-      var s = +view.signal("schwelle");
-      var zeit = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
-      var werte = kurve.filter(function (w) { return w.s === s; });
-      var aktiv = werte.find(function (w) { return w.regel === regel; });
-      if (!aktiv) return;
-      var vergleich = werte.filter(function (w) { return w !== aktiv; }).map(function (w) {
-        return auswahl.labels[auswahl.options.indexOf(w.regel)] + " (" + prozent.format(w.pct) + " %)";
-      });
-      var anzahl = aktiv.n === 1 ? "eine Strecke" : aktiv.n + " Strecken";
-      text.textContent = "Bis " + zeit + " Stunden erfasst die gewählte Variante " + anzahl +
-        " mit " + prozent.format(aktiv.pct) + " % der gemeldeten Inlandsfluggäste 2024. " +
-        "Zum Vergleich bei gleicher Zeitgrenze: " + vergleich.join(" und ") + ".";
+    function uhr(s) { return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " h"; }
+    function teil(tag, parent, inhalt) {
+      var element = document.createElement(tag);
+      if (inhalt !== undefined) element.textContent = inhalt;
+      parent.appendChild(element);
+      return element;
     }
-
+    var box = document.createElement("div");
+    box.className = "szenario-wahl";
+    var kopf = teil("div", box);
+    kopf.className = "zeitgrenze";
+    var titel = teil("label", kopf, "Zeitgrenze ");
+    var zeit = teil("strong", titel);
+    var regler = teil("input", kopf);
+    regler.id = "bahn-minuten";
+    titel.htmlFor = regler.id;
+    regler.type = "range";
+    regler.min = grenzen.min;
+    regler.max = grenzen.max;
+    regler.step = grenzen.step;
+    function setzen(s) { view.signal("schwelle", s).runAsync(); }
+    regler.addEventListener("input", function () { setzen(+regler.value); });
+    var beispiele = [150, 233, 234, 240].map(function (s) {
+      var b = teil("button", kopf, uhr(s));
+      b.type = "button";
+      b.addEventListener("click", function () { setzen(s); });
+      return { element: b, s: s };
+    });
+    var gruppe = teil("div", box);
+    gruppe.setAttribute("role", "radiogroup");
+    gruppe.setAttribute("aria-label", "Variante für Kurve und Streckenliste");
+    var zeilen = auswahl.options.map(function (regel, i) {
+      var zeile = teil("label", gruppe);
+      var radio = teil("input", zeile);
+      radio.type = "radio";
+      radio.name = "bahn-variante";
+      radio.value = regel;
+      radio.addEventListener("change", function () {
+        if (radio.checked) view.signal("regel", regel).runAsync();
+      });
+      teil("span", zeile, auswahl.labels[i]);
+      var spur = teil("span", zeile);
+      spur.className = "anteil-spur";
+      var balken = teil("span", spur);
+      var wert = teil("strong", zeile);
+      var zahl = teil("span", zeile);
+      var daten = new Map(kurve.filter(function (w) {
+        return w.regel === regel;
+      }).map(function (w) { return [w.s, w]; }));
+      return { radio: radio, zeile: zeile, balken: balken, wert: wert, zahl: zahl, daten: daten };
+    });
+    var hinweis = teil("div", box);
+    hinweis.className = "minuten-hinweis";
+    hinweis.setAttribute("aria-live", "polite");
+    function aktualisieren() {
+      var s = +view.signal("schwelle");
+      var regel = view.signal("regel");
+      zeit.textContent = uhr(s);
+      regler.value = s;
+      regler.setAttribute("aria-valuetext", uhr(s));
+      beispiele.forEach(function (b) { b.element.setAttribute("aria-pressed", String(b.s === s)); });
+      zeilen.forEach(function (z) {
+        var w = z.daten.get(s);
+        z.radio.checked = z.radio.value === regel;
+        z.zeile.classList.toggle("gewaehlt", z.radio.checked);
+        z.balken.style.width = w.pct + "%";
+        z.wert.textContent = prozent.format(w.pct) + " %";
+        z.zahl.textContent = w.n === 1 ? "1 Strecke" : w.n + " Strecken";
+      });
+      var i = auswahl.options.indexOf(regel);
+      var aktiv = zeilen[i].daten.get(s);
+      var vorher = zeilen[i].daten.get(s - 1);
+      var feld = ["ab_haupt", "ab_2027", "ab_stadt", "ab_frz"][i];
+      var neu = strecken.filter(function (r) { return r[feld] === s; });
+      var sprung = vorher && neu.length ? "Neu bei " + uhr(s) + " · " +
+        neu.map(function (r) { return r.strecke; }).join(", ") +
+        " (+" + prozent.format(aktiv.pct - vorher.pct) + " Prozentpunkte)" : "";
+      hinweis.textContent = sprung || (aktiv.n === 0 ? "Bei dieser Grenze ist keine Strecke mit gemeldeten Fluggästen erfasst." :
+        "Die gestrichelte Linie markiert 50 % aller gemeldeten Inlandsfluggäste 2024.");
+      text.textContent = auswahl.labels[i] + " · Bei " + uhr(s) + " entfallen " +
+        prozent.format(aktiv.pct) + " % der gemeldeten Inlandsfluggäste 2024 auf " +
+        (aktiv.n === 1 ? "eine Strecke." : aktiv.n + " Strecken.");
+    }
+    aktualisieren();
+    el.insertAdjacentElement("beforebegin", box);
+    // Fällt die Erweiterung aus, bleiben die ursprünglichen Vega-Regler verfügbar.
+    el.classList.add("mit-vergleich");
     view.addSignalListener("regel", aktualisieren);
     view.addSignalListener("schwelle", aktualisieren);
-    aktualisieren();
   }
 
   // Die vorhandene Grafik bleibt im Dokument. So bleiben die Auswahl, die

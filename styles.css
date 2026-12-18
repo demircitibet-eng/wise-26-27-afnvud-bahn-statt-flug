@@ -173,3 +173,31 @@ body > figure.grafik.gross {
   .g-zoom { display: none; }
   .pruefungen { break-inside: auto; }
 }
+
+/* Vier Varianten auf einer gemeinsamen Skala von 0 bis 100 Prozent. */
+.grafik .mit-vergleich .vega-bindings { display: none !important; }
+.szenario-wahl { font-size: .94rem; font-variant-numeric: tabular-nums; color: var(--tinte); margin: .65rem 0; }
+.zeitgrenze { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; padding: .5rem .3rem; border-block: 1px solid var(--linie); }
+.zeitgrenze label, .szenario-wahl [role=radiogroup] label { margin: 0; cursor: pointer; }
+.zeitgrenze strong { font-size: 1.18em; margin-left: .35rem; }
+.zeitgrenze input { flex: 1 1 135px; min-width: 90px; margin: 0 .45rem; cursor: pointer; }
+.zeitgrenze button { padding: .18rem .58rem; background: white; color: var(--petrol); font-weight: 650; border: 1px solid #9bb9b9; border-radius: 4px; }
+.zeitgrenze button:hover { background: var(--papier); }
+.zeitgrenze button[aria-pressed=true] { background: var(--petrol); color: white; border-color: var(--petrol); }
+.szenario-wahl [role=radiogroup] { margin: .4rem 0; }
+.szenario-wahl [role=radiogroup] label { display: grid; grid-template-columns: 1rem minmax(0,19em) minmax(3rem,1fr) 4.7em 5.7em; align-items: center; gap: .6rem; padding: .22rem .4rem; line-height: 1.35; }
+.szenario-wahl label.gewaehlt { background: var(--papier); }
+.szenario-wahl label:hover { box-shadow: inset 3px 0 var(--petrol); }
+.szenario-wahl input { accent-color: var(--petrol); }
+.szenario-wahl input[type=radio] { margin: 0; }
+.szenario-wahl :focus-visible { outline: 3px solid #ad5400; outline-offset: 2px; }
+.szenario-wahl [role=radiogroup] strong, .szenario-wahl label > span:last-child { text-align: right; }
+.anteil-spur, .anteil-spur > span { display: block; height: .58rem; background: #e1eaec; }
+.anteil-spur > span { background: #7893a3; }
+.gewaehlt .anteil-spur > span { background: var(--petrol); }
+.minuten-hinweis { color: var(--petrol); font-weight: 600; }
+.grafik.gross .szenario-wahl { font-size: 1.05rem; }
+@media (min-width: 1280px) and (min-height: 850px) {
+  .grafik.gross .vl-grafik.vega-embed:is([data-src*="streudiagramm"],[data-src*="angebot_nachfrage"]) { zoom: 1.2; }
+  .grafik.gross .vl-grafik.vega-embed.kartengrafik > svg { max-height: min(74vh, 810px); }
+}
