@@ -181,6 +181,12 @@
 - **Why:** Auf breiten Monitoren blieb viel Platz neben der Untersuchung frei. Im Vortrag sollen die wichtigsten Ergebnisse sofort lesbar und die Grafiken auch einzeln bedienbar sein.
 - **Result:** Zentrierte Spalten, kompaktere Überschriften, aufklappbare Methodendetails und eine Großansicht für die fünf interaktiven Grafiken. Auf der Ergebnisseite stehen die Mediane je Streckengruppe neben dem fluggastgewichteten Szenario. Der Link von der Datenseite zum Szenario wurde korrigiert. Berechnungen und Datensätze bleiben unverändert.
 
+## 18.12.2026 – Paket 3.1 – Direkteinstieg ins Szenario
+
+- **What:** Beim Aufruf eines Abschnitts über einen direkten Link wird die Position nach dem Laden der darüberliegenden Grafiken einmal korrigiert.
+- **Why:** Beim Wechsel von der Datenseite zu „Zum Szenario“ verschoben zwei nachgeladene Diagramme das Ziel um etwa eine Bildschirmhöhe. Im sichtbaren Bereich stand noch „Sitzplätze und Nachfrage“.
+- **Result:** Die Korrektur berücksichtigt den Abstand der Überschrift zur Navigation. Sobald jemand selbst scrollt oder die Seite bedient, entfällt der automatische Sprung. Beim Neuladen und beim Zurückblättern bleibt die Position dem Browser überlassen.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

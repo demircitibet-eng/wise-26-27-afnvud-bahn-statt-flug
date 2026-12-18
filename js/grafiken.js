@@ -176,8 +176,13 @@
     });
   }
 
+  // Beim direkten Aufruf eines Abschnitts setzt der Browser die Position
+  // bereits vor dem Zeichnen der Grafiken. Nur Grafiken davor verschieben das Ziel.
+  var hash = window.location.hash;
+  var ziel = document.getElementById(hash.slice(1));
+  var davor = [];
   document.querySelectorAll(".vl-grafik").forEach(function (el) {
-    fetch(el.dataset.src)
+    var fertig = fetch(el.dataset.src)
       .then(function (r) { return r.json(); })
       .then(function (spec) {
         if (spec.vconcat) {
@@ -212,5 +217,34 @@
         });
       })
       .catch(function (e) { el.textContent = "Die Grafik konnte nicht geladen werden."; console.error(e); });
+    if (ziel && (el.compareDocumentPosition(ziel) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+      davor.push(fertig);
+    }
+  });
+
+  // Den eigenen Lesefortschritt und die Zurück-Navigation respektieren.
+  var navigation = performance.getEntriesByType("navigation")[0];
+  if (!davor.length || (navigation && navigation.type !== "navigate")) return;
+  var abbruch = new AbortController();
+  ["wheel", "touchstart", "pointerdown", "keydown", "hashchange", "pagehide"].forEach(function (typ) {
+    window.addEventListener(typ, function () { abbruch.abort(); }, {
+      passive: true, signal: abbruch.signal
+    });
+  });
+  if (document.readyState !== "complete") {
+    davor.push(new Promise(function (resolve) {
+      window.addEventListener("load", resolve, { once: true });
+    }));
+  }
+  Promise.all(davor).then(function () {
+    return document.fonts.ready;
+  }).then(function () {
+    requestAnimationFrame(function () {
+      if (abbruch.signal.aborted) return;
+      abbruch.abort();
+      if (window.location.hash === hash) {
+        ziel.scrollIntoView({ block: "start", behavior: "instant" });
+      }
+    });
   });
 })();
