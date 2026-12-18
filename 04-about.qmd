@@ -41,7 +41,7 @@ title-block-banner: false
 <p>Das <a href="03-data-exploration.html#szenario">Szenario zum Flugverbot</a> zeigt, wie stark die Wahl der Bahnhöfe beeinflusst, welche Verbindungen unter die Regel fallen.</p>
 </div></div>
 <div class="projektlinks">
-<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb"><b>Analysenotebook</b><span>Auswertung ab Abschnitt 10, Grafiken ab Abschnitt 14</span></a>
+<a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/ipynb-collection/current.ipynb"><b>Analysenotebook</b><span>Auswertung ab Abschnitt 10, Grafiken ab Abschnitt 14</span></a>
 <a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug"><b>GitHub-Repository</b><span>Daten, Quellen und Anleitung zum Nachrechnen</span></a>
 <a href="https://github.com/demircitibet-eng/wise-26-27-afnvud-bahn-statt-flug/blob/main/documentation/history.md"><b>Arbeitsprotokoll</b><span>Entscheidungen und Prüfungen</span></a>
 </div>

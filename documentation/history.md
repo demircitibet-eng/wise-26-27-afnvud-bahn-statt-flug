@@ -211,6 +211,12 @@
 - **Why:** Die Fallzahlen beantworten unterschiedliche Fragen. In der Präsentation sollen sich die Beispiele und ihre Grenzen direkt gegenüberstellen lassen. Die Einleitung bleibt bei Anlass, Frage und Vorgehen.
 - **Result:** Die inhaltlichen Ergebnisse bleiben gleich. Die 80 Codezellen liefen mit den bereits lokal vorliegenden Fahrplandaten durch. Die erzeugten CSV- und Grafikdateien stimmen mit dem Arbeitsstand überein. Alle 34 Gegenproben und die 1.324 Einstellungen des Szenarios wurden rechnerisch geprüft.
 
+## 18.12.2026 – Paket 7 – Bahnhofswahl und Grenzen der Auswertung
+
+- **What:** Das Punktraster vergleicht bei 2:30 Stunden zwei Bahnhofsvarianten im Fahrplan 2027. Die Grafik und ihre Tabelle zeigen die gemeinsamen und die zusätzlichen Strecken. Auf flachen Bildschirmen benötigen die Bedienelemente in der Großansicht weniger Platz.
+- **Why:** Ein Vergleich bei gleichem Fahrplan und gleichen Zusatzbedingungen macht den Unterschied durch die Bahnhofswahl sichtbar. Das Fazit trennt die beobachtete Entwicklung der Fluggastzahlen von der Frage, wer zur Bahn gewechselt ist.
+- **Result:** Auf Düsseldorf–Frankfurt und Frankfurt–Hannover entfielen 2024 zusammen 583.390 Fluggäste. Bei 2:30 Stunden sinkt der erfasste Anteil durch die Wahl der Flughafenbahnhöfe von 11,1 % auf 6,2 %. Das Notebook prüft die Teilmenge für diese Grenze. Die zugrunde liegenden Daten und die Einleitung bleiben unverändert.
+
 ## Markdown syntax:
 
 **Bold text** – Make text bold.

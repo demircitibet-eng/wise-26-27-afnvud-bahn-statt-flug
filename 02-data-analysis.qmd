@@ -38,7 +38,7 @@ title-block-banner: false
 <p class="dw-kopf"><svg viewBox="0 0 26 14" aria-hidden="true" focusable="false"><path d="M1 7 L9.5 6.2 L14 1 H16.4 L14.6 6 L20.8 5.6 L23.3 3 H24.8 L23.6 7 L24.8 11 H23.3 L20.8 8.4 L14.6 8 L16.4 13 H14 L9.5 7.8 Z" fill="#3d5a80"/></svg>Flugdaten <span class="dw-quelle">· Eurostat, 2019–2024</span></p>
 <ol class="dw-trichter">
 <li style="--b:100%;--f:#243447"><span class="dw-zahl">48</span><span>Inlandsstrecken mit Fluggastzahlen im Ausgangsjahr 2019</span></li>
-<li style="--b:88%;--f:#33496a"><span class="dw-zahl">39</span><span>mit mindestens 100.000 Fluggästen 2019, zusammen 99,8 % der Fluggäste 2024</span></li>
+<li style="--b:88%;--f:#33496a"><span class="dw-zahl">39</span><span>mit mindestens 100.000 Fluggästen 2019, zusammen 99,8 % der Fluggäste 2024</span></li>
 <li style="--b:76%;--f:#3d5a80"><span class="dw-zahl">32</span><span>mit Zahlen für 2019 und 2024: die Hauptrechnung</span></li>
 </ol>
 <p class="dw-notiz">Für sieben der 39 Strecken fehlt die Meldung für 2024. Wie viele Fluggäste dort reisten, bleibt offen.</p>
@@ -47,7 +47,7 @@ title-block-banner: false
 <p class="dw-kopf"><svg viewBox="0 0 46 14" aria-hidden="true" focusable="false"><path d="M2 1 H36 C40 1 44 5 45 11 H2 Q0 11 0 9 V3 Q0 1 2 1 Z" fill="#1d6b72"/><g fill="#fff" opacity=".9"><rect x="4" y="3.5" width="6" height="3" rx="1"/><rect x="12" y="3.5" width="6" height="3" rx="1"/><rect x="20" y="3.5" width="6" height="3" rx="1"/><rect x="28" y="3.5" width="6" height="3" rx="1"/></g><g fill="#243447"><circle cx="8" cy="12.3" r="1.5"/><circle cx="37" cy="12.3" r="1.5"/></g></svg>Bahnfahrzeit <span class="dw-quelle">· selbst berechnet</span></p>
 <ol class="dw-kette">
 <li><b>Fahrplan Juli 2024</b>108 Bahnhöfe, rund 29.000 Zugfahrten am Tag</li>
-<li><b>Suche je Strecke</b>2. bis 4. Juli, Abfahrt 6 bis 20 Uhr, höchstens 3 Umstiege, 7 Minuten zum Umsteigen</li>
+<li><b>Suche je Strecke</b>2. bis 4. Juli, Abfahrt 6 bis 20 Uhr, höchstens 3 Umstiege, 7 Minuten zum Umsteigen</li>
 <li><b>Bahnfahrzeit</b>Mittelwert der schnellsten Hin- und Rückfahrt, auf volle Minuten aufgerundet</li>
 </ol>
 <p class="dw-notiz">38 Fahrzeiten stammen aus dem Fahrplan 2024. Für Frankfurt–Friedrichshafen ist eine Schätzung nötig.</p>
@@ -89,7 +89,7 @@ Aus den planmäßigen Ankunfts- und Abfahrtszeiten einzelner Züge berechne ich 
 <li><span class="fp-zeit">07:22</span><span class="fp-ort">Hannover Hbf</span><span class="fp-zug">ICE 1097</span></li>
 <li><span class="fp-zeit">09:28</span><span class="fp-ort">Frankfurt (Main) Hbf</span><span class="fp-zug fp-ziel">3 Std. 16 Min.</span></li>
 </ol>
-<p class="g-text">Das ist die schnellste Fahrt hin. Die schnellste Fahrt zurück dauert etwas länger. Im Mittel beider Richtungen ergibt das 3 Stunden 25 Minuten. Das ist die Bahnfahrzeit 2024 dieser Strecke. Das Beispiel zeigt auch, wie viel die angenommene Umsteigezeit ausmachen kann: Mit 5 statt 7 Minuten wären es 3:23 Stunden, mit 10 Minuten 3:46 Stunden, weil der Anschluss in Hannover dann nicht mehr reicht.</p>
+<p class="g-text">Das ist die schnellste Fahrt hin. Die schnellste Fahrt zurück dauert etwas länger. Im Mittel beider Richtungen ergibt das 3 Stunden 25 Minuten. Das ist die Bahnfahrzeit 2024 dieser Strecke. Das Beispiel zeigt auch, wie viel die angenommene Umsteigezeit ausmachen kann: Mit 5 statt 7 Minuten wären es 3:23 Stunden, mit 10 Minuten 3:46 Stunden, weil der Anschluss in Hannover dann nicht mehr reicht.</p>
 </figure>
 ```
 
@@ -103,13 +103,13 @@ Für den Fahrplan 2027 nutze ich die Zugverbindungen vom 15. bis 17. Dezember 20
 
 | Strecke | eigene Suche, hin / zurück | Angabe der Deutschen Bahn |
 |----------|----------|--------------|
-| Berlin–Stuttgart | 4:45 / 4:44 | ICE-Sprinter in 4:45 Stunden |
-| Hamburg–München | 5:22 / 5:22 | ICE-Sprinter in 5:20 Stunden |
+| Berlin–Stuttgart | 4:45 / 4:44 | ICE-Sprinter in 4:45 Stunden |
+| Hamburg–München | 5:22 / 5:22 | ICE-Sprinter in 5:20 Stunden |
 | Berlin–München | 3:54 / 3:53 | stündlich in knapp vier Stunden |
 
 Die Angaben stammen aus Presseinformationen der Deutschen Bahn zu den Fahrplänen 2026 und 2027 (Links im Notebook, Abschnitt 7.7).
 
-Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 Strecken liegen sie mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Bei der sechsten, Bremen–Frankfurt, war die Bahn 2024 sogar 22 Minuten schneller als 2027. Dort wurde die Rechnung Zug für Zug nachgeprüft: An allen drei Tagen fuhren 2024 dieselben Züge wie im Beispiel oben.
+Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 Strecken liegen sie mehr als 20 Minuten auseinander. Für fünf davon nennt die Deutsche Bahn den Grund, etwa einen neuen, schnelleren ICE. Bei der sechsten, Bremen–Frankfurt, war die Bahn 2024 sogar 22 Minuten schneller als 2027. Dort wurde die Rechnung Zug für Zug nachgeprüft: An allen drei Tagen fuhren 2024 dieselben Züge wie im Beispiel oben.
 
 **Für das Szenario.** Im Datensatz von 2024 fehlen unter anderem die Flughafenbahnhöfe Frankfurt, Köln/Bonn und Leipzig/Halle. Deshalb vergleiche ich im Fahrplan 2027 zunächst die schnellsten Stadtverbindungen und prüfe dann die Anforderungen an Direktzüge und Aufenthaltsdauer. Zum Schluss ändere ich nur die Bahnhofswahl. So lässt sich ablesen, wie stark das Ergebnis vom gewählten Bahnhof abhängt. Die Fluggastzahlen stammen immer aus 2024. [Zum Szenario](03-data-exploration.qmd#szenario)
 
@@ -120,7 +120,7 @@ Außerdem wurden die beiden Fahrpläne Strecke für Strecke verglichen. Auf 6 St
 | Fluggäste | Beförderungen zwischen zwei Flughäfen, beide Richtungen zusammen | Fluggäste je Jahr | Eurostat |
 | Flüge, Sitzplätze | Passagierflüge und angebotene Sitzplätze | Anzahl je Jahr | Eurostat |
 | Veränderung 2019 → 2024 | (Fluggäste 2024 / Fluggäste 2019 − 1) × 100 | % | eigene Berechnung |
-| Prozentpunkte | Differenz zweier Prozentwerte, z. B. 76 % minus 71 % ergibt 5 Prozentpunkte | Prozentpunkte | eigene Berechnung |
+| Prozentpunkte | Differenz zweier Prozentwerte, z. B. 76 % minus 71 % ergibt 5 Prozentpunkte | Prozentpunkte | eigene Berechnung |
 | Median je Gruppe | Mittlerer Wert der sortierten Veränderungen, bei gerader Anzahl Mittel der beiden mittleren Werte | % | eigene Berechnung |
 | Summe je Gruppe | Veränderung aller Fluggäste einer Gruppe zusammen (große Strecken zählen stärker) | % | eigene Berechnung |
 | Auslastung | Fluggäste geteilt durch Sitzplätze | % | eigene Berechnung |
@@ -152,7 +152,7 @@ Eurostat (2025). [*Air passenger transport between the main airports of Germany 
 
 fredlockheed (o. J.). [*db-fv-gtfs*](https://github.com/fredlockheed/db-fv-gtfs), Version 2019.0.0 [Datensatz], GitHub. Lizenz CC BY 4.0, auf Grundlage der DB-Fahrplan-API (DB Vertrieb GmbH).
 
-Natural Earth (o. J.). [*Admin 0 – Countries*](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/), Maßstab 1:50 Mio. [Datensatz], über das Paket world-atlas 2.0.2. Gemeinfrei.
+Natural Earth (o. J.). [*Admin 0 – Countries*](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/), Maßstab 1:50 Mio. [Datensatz], über das Paket world-atlas 2.0.2. Gemeinfrei.
 
 OurAirports (o. J.). [*airports.csv*](https://github.com/davidmegginson/ourairports-data/blob/main/airports.csv) [Datensatz]. Gemeinfrei. Abgerufen am 10.12.2026.
 :::
